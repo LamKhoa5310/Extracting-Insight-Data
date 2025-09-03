@@ -1,0 +1,4 @@
+Customer: alo  
+Agent: dạ em chào anh em gọi từ VPBank ạ  
+Customer: ừ  
+Agent: bên em đang hỗ trợ anh khoản vay 100 triệu...

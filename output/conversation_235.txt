@@ -1,0 +1,254 @@
+Customer: alo ai gọi điện thoại làm phiền anh em chuyển về ngân hàng agribank á  
+Agent: vâng vâng tối hôm đó anh  
+Customer: để xe nhưng mà hôm đấy là cuối tuần em nghỉ  
+Agent: à em thấy trên này của anh thì đang được vay thêm hạn mức là ba tư triệu  
+Customer: thế là mình có nhu cầu vay không anh  
+Agent: ờ có à à vâng khoản này của anh thì em thấy trên này của hồ cái hợp đồng của anh là ngày trước anh vay có khoảng một trăm rồi đúng không à  
+Customer: quay hợp đồng thế chấp mùng cc bệnh bệnh mình mua xe trả góp á à một trăm một trăm triệu đâu ạ có khoản này ba tư triệu ba tư ba tư triệu này của anh thì anh thanh toán cho kỳ hạn là em thấy trên này của anh có cái hợp đồng là vay trong kỳ hạn ba mươi ba mươi sáu tháng  
+Agent: vâng và mỗi tháng anh thanh toán thêm một triệu ba thôi một triệu ba trăm năm tư nghìn dạ  
+Customer: vâng thế thì  
+Agent: nếu trong trường hợp anh vay thì em hướng dẫn anh đăng ký luôn  
+Customer: à đăng ký  
+Agent: vâng sức khỏe này của anh  
+Customer: thì nó sẽ đăng ký trực tiếp trên cái app chuyển tiền qua agribank nào  
+Agent: mắt là tầm ba phút năm phút thôi  
+Customer: à ý là mình mình làm qua app luôn phải không đúng rồi qua luôn bởi vì hồ sơ này là hồ sơ phê duyệt trước anh ạ đấy  
+Agent: nếu mà bây giờ nha bây giờ anh ấn loa đi xong thì em hướng dẫn anh nạp vào vào để xác nhận thông tin đồ thực ra là xác nhận để nhận tiền thôi  
+Customer: đúng rồi đấy  
+Agent: dạ anh ẩn loa đi rồi anh ra agribank nhau thôi mà  
+Customer: payoo  
+Agent: bạc liêu đúng không đúng rồi  
+Customer: anh vào đi ban email  
+Agent: ạ  
+Customer: alo rồi ạ à anh chọn anh chọn vào phần khoản vay  
+Agent: tiền tiền gửi cái thẻ khoản vay đấy của khoản vay khoản vay rồi rồi rồi rồi  
+Customer: ở bên dưới có từ là đăng ký khoản mở khoản vay online dạ dạ dạ  
+Agent: vâng đúng rồi xuống dòng thứ tư thì anh chọn giúp em là vay tiêu dùng không tài sản đảm bảo  
+Customer: thôi thôi  
+Agent: vay tiêu dùng  
+Customer: à được rồi  
+Agent: vay tiêu dùng  
+Customer: vay tiêu dùng trong tài sản đảm bảo  
+Agent: không không cái này  
+Customer: vâng không tài sản đảm bảo dòng thứ tư á  
+Agent: à đúng rồi vay tiêu dùng không thì nó báo là đúng rồi mở ngay  
+Customer: cái dòng đầu tiên là giải ngân ba mươi tư triệu online đấy thì anh ấn vào cái đường link  
+Agent: đúng rồi ba mươi lăm triệu thì anh ấn vào đăng ký ngay  
+Customer: rồi giao văn bản anh ấn đồng ý  
+Agent: dạ dạ rồi  
+Customer: nó ra cái số tiền là ba mươi lăm triệu rồi đúng không anh dạ  
+Agent: cái này là xã hội  
+Customer: sửa lại cho em anh chạm vào sáu mươi anh sửa lại cho em là ba sáu tháng đi  
+Agent: ba mươi sáu vâng  
+Customer: anh sửa lại xem ba sáu tháng làm sao vâng tối  
+Agent: một tháng chỉ có là sao  
+Customer: vâng  
+Agent: qua gói theo mẫu rồi bên dưới là thu nhập thu nhập chưa  
+Customer: vâng thu nhập dạ dạ rồi rồi em điền cho em là thu nhập là sáu mươi triệu tầm sáu bảy mươi triệu vào đây ạ  
+Agent: năm sáu năm triệu ha  
+Customer: mười triệu à mười triệu là quyết  
+Agent: tuần sau mười chín đúng không hai sáu  
+Customer: số sáu bảy văn phong lần nào đâu  
+Agent: đúng rồi  
+Customer: alo cái gì vậy anh  
+Agent: đầu tiên là về lãi suất lãi suất biên hòa phần lãi suất linh hoạt thì anh vui lòng là không không tham gia đâu  
+Customer: rồi rồi nhấn tiếp tục cho em với  
+Agent: ừ tao đàn gtt  
+Customer: rồi thông tin cá nhân của anh đúng không  
+Agent: anh bắt đầu anh điền cho em là nơi cấp nơi cấp căn cước công dân  
+Customer: vâng  
+Agent: ngày cấp  
+Customer: nơi cấp là nơi cấp anh chọn nơi cấp căn cước công dân rồi  
+Agent: rồi nơi cấp là đâu đá đâu phan thiết đấy dạ dạ  
+Customer: alo ba đúng thuận  
+Agent: vâng  
+Customer: vâng  
+Agent: ừ rồi ok nhé  
+Customer: ừ bình thuận  
+Agent: vâng sao thế là địa chỉ mail địa chỉ email anh thấy có thông tin chưa  
+Customer: ờ suốt từ sáng  
+Agent: nhưng chưa mail mail anh điền mail của anh vào  
+Customer: vâng  
+Agent: alo sao vậy em  
+Customer: mau  
+Agent: dạ dạ  
+Customer: atm novo nhiều lắm  
+Agent: đây là mẹ của anh anh điền mail của anh vào có mail chưa ạ  
+Customer: dạ có dùng gmail thì có à rồi  
+Agent: anh quỳnh như vào mail anh thế nào đấy rồi đúng không  
+Customer: alo  
+Agent: à rồi em nói đi  
+Customer: rồi  
+Agent: alo  
+Customer: email thì anh gửi mail điểm nào em em đừng lo nào cũng được anh ạ không quan trọng  
+Agent: dạ biết  
+Customer: anh điền email nào cũng được mà  
+Agent: thế là là là tôi  
+Customer: romario đâu đâu có thắc mắc gì đó mà  
+Agent: thôn mỹ đó rồi  
+Customer: để em đọc cho  
+Agent: tiến nguyễn việt tiến nhá nguyễn tiến chín mốt a còng gmail chấm com  
+Customer: một chín chín mốt  
+Agent: vâng đúng không đúng rồi a còng gmail chấm com  
+Customer: alo  
+Agent: không  
+Customer: gmail tiêu thượng  
+Agent: gmail email gmail mail mail gma il gm  
+Customer: alo đúng hông  
+Agent: gắn vô gma ý chị gái hả vâng ngắn lò cao  
+Customer: lille cao á  
+Agent: rồi rồi chấm com rồi tranh thủ tục và địa chỉ thường trú anh  
+Customer: ừ đúng địa chỉ thường trú thì anh dùng đúng đúng đúng đúng đúng  
+Agent: đúng rồi anh nhìn thấy cái phần quận huyện thị xã tương ứng  
+Customer: vâng đấy là tỉnh tỉnh thành phố nào ạ  
+Agent: đúng rồi anh chọn lại cho an tỉnh thành phố xa dữ vậy  
+Customer: alo  
+Agent: alo  
+Customer: ừ sao  
+Agent: rồi xong bắt đầu là anh điền cho em  
+Customer: rồi địa chỉ hiện tại thì anh địa chỉ hiện tại anh tích vào cho em là trùng với địa chỉ thường trú  
+Agent: đúng rồi  
+Customer: rồi đúng rồi  
+Agent: đúng rồi ạ vâng tình trạng hôn nhân  
+Customer: vâng xã kinh doanh  
+Agent: thân  
+Customer: độc thân hả anh  
+Agent: vâng ạ  
+Customer: rồi rồi rồi  
+Agent: thông tin liên  
+Customer: đúng rồi anh điền cho em hai người bất kỳ  
+Agent: vâng vâng  
+Customer: mười một là mình ghi bốn  
+Agent: rồi sao không bạn bè anh chuyển hết cho em bạn bè đi tại vì à  
+Customer: vâng  
+Agent: vinmart+ nhá vầng vầng  
+Customer: alo  
+Agent: alo  
+Customer: đúng rồi  
+Agent: vâng  
+Customer: đúng rồi ạ  
+Agent: alo ừ  
+Customer: alo  
+Agent: đúng rồi thông tin người liên hệ thứ hai  
+Customer: alo vâng  
+Agent: ừ nhỉ  
+Customer: vâng vâng  
+Agent: alo  
+Customer: alo  
+Agent: dạ rồi chị ạ  
+Customer: có gì không ạ  
+Agent: ạ  
+Customer: ạ  
+Agent: chờ chờ chờ em xíu  
+Customer: vâng  
+Agent: alo  
+Customer: alo  
+Agent: alo  
+Customer: alo  
+Agent: vâng  
+Customer: alo ạ  
+Agent: alo alo alo  
+Customer: rồi  
+Agent: vâng mã người giới thiệu em là con gái mà rồi  
+Customer: mà mã người giới thiệu  
+Agent: anh nhập giúp em mã nhân viên của em là hai sáu không bốn ba  
+Customer: à ngày mai gửi mã gửi kiểu sao anh anh đọc lại hai sáu không bốn ba hai  
+Agent: hai sáu không bốn ba rồi rồi ạ đúng rồi  
+Customer: rồi đúng rồi còn gì nữa rồi sao cô  
+Agent: cũng nhập cho em là hai sáu không bốn ba  
+Customer: hai ba  
+Agent: vâng  
+Customer: dạ không  
+Agent: vâng vâng  
+Customer: còn trường hợp mà tôi không biết  
+Agent: trường hợp vpbank cho vay rồi  
+Customer: rồi tiếp tục không anh đúng rồi tiếp tục ạ tiếp tục cho anh ấn trạm xem là cam cam kết coffee đi mua bảo hiểm  
+Agent: ừ  
+Customer: cái này bắc liên tục đào cam lâm nguyễn bảo hiểm có wifi rồi  
+Agent: xã vĩnh lộc cam kết cam kết cổ tự cam kết đấy  
+Customer: em cứ vòng cuối cùng của tụi cam kết bên mua bảo hiểm à rồi rồi rồi rồi  
+Agent: rồi  
+Customer: nhấn tiếp tục  
+Agent: rồi rồi  
+Customer: và xác nhận khoảng vay không anh đúng rồi anh  
+Agent: xác nhận đấy ạ  
+Customer: tôi đồng ý chấp nhận đúng không đúng rồi  
+Agent: xác nhận nhập mã pin xác nhận có dòng hoàn thành là được rồi  
+Customer: của mình đúng không đúng rồi  
+Agent: điều hòa hai vùng ba số bốn số đó  
+Customer: bốn số vâng  
+Agent: ờ đăng ký thành công luôn ạ chờ em tí  
+Customer: không  
+Agent: em ở lại cái khoản này của anh thì nó giải ngân rất là nhanh nó sẽ không thẩm định gọi điện cho anh nha dạ  
+Customer: trưa nay mình vay mình vay giữ  
+Agent: thị trấn cái cái hợp đồng cũ rồi đúng không  
+Customer: đúng rồi dựa theo cái hợp đồng mua xe của anh thôi ưu đãi  
+Agent: vâng  
+Customer: vâng khoản này nó sẽ ưu đãi ưu đãi hơn so những khoản khác ví dụ như khoản này của anh là ba mươi a ba mươi lăm triệu  
+Agent: là lãi suất  
+Customer: hai hai mươi ba phần trăm năm vâng đúng rồi lãi suất này của anh thì hai ba  
+Agent: tâm nha thì tương đương với lãi suất khoảng của anh đang là một phẩy không chín một tuần sau quay là một một một một một một chấm chín tháng một phẩy không chín không chín một phẩy một ấy  
+Customer: mỗi tháng chín chị cũng cũng cũng cũng cũng nghĩ hả vâng đúng rồi ạ thì mỗi tháng anh thanh toán một triệu ba thôi một triệu ba trăm năm mươi tư nghìn  
+Agent: vâng vâng nhưng mà cái khoản này của anh thì nó sẽ mất cái phí bảo hiểm khoản vay đợt trước anh mua xe anh biết rồi đấy thì phí bảo hiểm khoản vay nói chung nói chung  
+Customer: mình vay mình vay khoản nào mình vay tiền nó tự hủy  
+Agent: à vâng đúng rồi chị bảo hiểm này của anh thì nó sẽ trừ một lần duy nhất thôi là trừ tổng của anh mất ba triệu hai trăm chín mươi ba lăm triệu mà trừ triệu hai  
+Customer: nãy nói bao nhiêu ba triệu  
+Agent: hai ba ba ba ba lăm triệu đến ba triệu hai  
+Customer: vâng bây giờ cái bảo hiểm của anh bên em thì bây giờ cái khoản này nhưng mà lo chị đóng duy nhất một lần duy nhất thôi thì nếu  
+Agent: anh đóng lâu thứ thứ thì biết rồi nhưng mà tiền bên tui hướng là còn lại là ba mươi ba cây nhận về của anh là anh nhận về gần sắp tới ba mươi hai triệu à  
+Customer: vâng  
+Agent: của anh thì anh nhận thì anh sẽ giảm tưởng là nó cũng giống như bảo hiểm theo mua xe nó bảo vệ cả những hai món nào thì nếu trong trường hợp mà mình không may mình bị làm sao ấy thì có công ty bảo hiểm đứng ra thanh toán toàn bộ cho bên đấy em biết rồi  
+Customer: dạ alo ạ mọi khi nó báo ạ đúng rồi  
+Agent: thanh toán toàn bộ cho bên em thì cái khoản này của anh thì ví dụ như là vay bốn smartphone  
+Customer: năm mười phút thôi là bên em đã xác nhận khoản vay rồi đấy  
+Agent: bs nhận đăng ký thành công mà không biết có gì chị  
+Customer: nguyệt chứ anh có vấn đề gì không anh từ ngày xưa anh bị chậm trả không  
+Agent: không từ ngân hàng này thứ sáu  
+Customer: một hai ngày thôi có nghĩa là anh cũng chậm đúng không dạ  
+Agent: là sao  
+Customer: hình như anh có chậm không ạ có có có chậm một hai ngày có lần trả chậm lần này á  
+Agent: à cũng chậm một hai ngày đúng không  
+Customer: chậm nhưng mà anh đóng xong là khoảng bao nhiêu ngày thì các bạn ấy ạ  
+Agent: ừ  
+Customer: thôi thôi mình đóng online  
+Agent: tháng sau đóng bình thường mà cũng mới đến  
+Customer: muốn báo được luôn  
+Agent: ừ  
+Customer: ừ  
+Agent: ừ  
+Customer: à chậm một hai ngày có sao không  
+Agent: dạ tức là chậm một hai ngày mình đóng  
+Customer: vâng ạ  
+Agent: nói chung là nó cũng không dính nợ xấu hay cái điểm tín dụng của anh rất là tốt  
+Customer: ừ ừ vinmart hổng biết tại vì không biết tại vì mình cũng  
+Agent: ừ tam kiểu chậm một hai ngày cũng không có gì không vậy đó thực ra thì đó ở ngân hàng để nguyên tắc giảm tối đa là mười ngày à  
+Customer: tối đa mười ngày vâng tối đa mười ngày nữa chắc chắn anh mà không mà anh nói chung là  
+Agent: là là là là không có lúc nào mà quá mười ngày rồi nói chung là dưới mười ngày vâng  
+Customer: nếu mà anh chậm quá thì nó sẽ chuyển sang gọi là  
+Agent: gọi là cái gì nhở  
+Customer: căn bản là nó gọi là cái khoản này vâng không phải nợ xấu nhóm hai đấy cho em bảo lái xe ngày trước anh giải ngân anh đủ tiền vào tài khoản nào ấy em thấy trên thẻ của anh  
+Agent: à hai tài khoản một tài khoản là một chín chín hai một tài khoản nào không tám không bảy anh dùng tài khoản nào alo năm ba đuôi á  
+Customer: năm ba đuôi á  
+Agent: alo alo alo alo alo alo ba ba chín bảy bảy chín  
+Customer: phải ạ  
+Agent: nhưng mà cái hồ sơ giải ngân xe mà xe của anh là cái tài khoản nào cơ mà tài khoản  
+Customer: alo xê thừa bên tài khoản thứ hai  
+Agent: rồi  
+Customer: cái tài khoản xe về tài khoản bên chín hai đúng không alo  
+Agent: im im chán nửa nửa bến xe hiểu chấm hai còn còn còn còn nó giải ngân ở bên tài khoản thẻ đầu chín bảy không à không anh ơi em gọi lại tất cả là tài khoản chín em đọc lại cho anh nhá  
+Customer: ba chín hai hai nè  
+Agent: một một một này đấy  
+Customer: chín chín hai dạ  
+Agent: dạ dạ  
+Customer: anh có cái tài khoản này rồi  
+Agent: à cái cái cái tài khoản để thành công nữa ừ  
+Customer: rồi rồi anh bây giờ anh hơi bận gì không  
+Agent: à không ạ à vâng em thấy trên hồ sơ thì khoảng tầm ba đến bốn phút nữa thì em sẽ gọi lại cho anh để xác nhận giải ngân nha  
+Customer: dạ mẹ con qua tài khoản nào thì nó sẽ giải ngân  
+Agent: số tài khoản một chín chín hai  
+Customer: à mà tài khoản đó  
+Agent: không thế mà mà cái cái cái tài khoản đấy thì anh có thể tự chuyển đi lại mà anh chạm vào tài khoản anh chuyển qua tài khoản khác hoặc chuyển tài khoản kia  
+Customer: ba mươi ba ngõ khi nào rảnh  
+Agent: thì anh có thể tự động chuyển được mà đâu có liên quan gì đâu  
+Customer: rồi rồi sẽ không anh bận lắm  
+Agent: alo

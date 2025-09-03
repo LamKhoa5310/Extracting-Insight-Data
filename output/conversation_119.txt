@@ -1,0 +1,118 @@
+Customer: alo  
+Agent: dạ em chào anh anh dương nghe máy đúng không anh đúng rồi  
+Agent: dạ anh dương ơi em ngân hàng vpbank việt nam thịnh vượng á chỗ mà anh dương có tài khoản thanh toán  
+Agent: tại bên em á thì đợt này bên em có cấp cho anh thêm cái khoản vay và thẻ tín dụng vi sẵn á thì anh dương  
+Agent: sau này cần hỗ trợ chưa anh ha  
+Customer: ok có bao nhiêu em dạ  
+Agent: mình được ba mươi tư triệu  
+Agent: ba mươi tư triệu hả dạ đúng rồi  
+Agent: anh có cần em tính cho anh biết cái khoảng bao nhiêu không  
+Customer: em nói đi  
+Agent: chị giữ giữ máy giùm em khoảng một phút nha  
+Customer: dạ  
+Customer: ừ  
+Agent: à  
+Agent: a muốn góp ba lăm ba sáu tháng ạ nghe  
+Agent: ba năm ba sáu tháng ba năm tháng là tối thiểu ba sáu tháng thì còn ba năm đó anh  
+Agent: à ba mấy tháng ba  
+Agent: sáu tháng là tròn ba năm  
+Customer: ừ  
+Agent: dạ em tính cho anh thử ba sáu  
+Agent: à dạ thì cái lãi  
+Agent: mình là hai lăm chấm tám mốt phần trăm một năm tức là một tháng là tầm khoảng hai phần trăm  
+Agent: thì cái số tiền đóng hàng tháng của mình á là một triệu sáu trăm bảy mươi sáu ngàn một triệu sáu trăm bảy mươi sáu ngàn bao gồm gốc lãi và trong suốt quá trình mình vay á nếu như mà anh có tiền thì anh cũng có thể được thanh lý tại bất kỳ thời điểm nào  
+Agent: à khi mà thanh lý thì bên em không có tính lại những tháng sau đó nữa thì vào đó thì mình chỉ có phí thanh lý  
+Agent: biết rồi nó tầm khoảng là nếu mà dưới mười hai tháng và năm phần trăm trên cái dư nợ gốc còn lại còn từ mười hai tới hai mươi tư tháng thì là ba phần trăm còn nếu mà anh thanh lý sau hai mươi tư tháng á thì cái phí thanh lý chỉ còn có một phần trăm và tối thiểu là hai triệu đồng  
+Agent: thì nếu như khách hàng tạm thời gian dài mà sau này khách hàng bất kỳ thời điểm nào có tiền thì mình có thể thanh lý hợp đồng trước thời hạn  
+Agent: cộng là cái số tiền này nó sẽ giải quyết được cho anh dương tức là những cái việc chút hiện tại  
+Agent: và nếu mà bây giờ anh vay á thì  
+Agent: bên em cũng hỗ trợ cho anh á là có thể nhận tiền trong chiều nay luôn trước năm  
+Agent: giờ em dạ vâng  
+Agent: đợt này anh dương có dự định làm lưu chưa em hỗ trợ cho anh  
+Customer: em đóng một triệu sáu trăm ba mươi sáu tháng tại anh còn cái khoản vay nữa  
+Agent: em biết rồi là anh  
+Agent: sáu mươi triệu được nữa rồi đúng không  
+Agent: đúng không anh anh khoảng năm  
+Agent: à rồi thì á  
+Agent: tháng bảy tháng tám năm hai không hai lăm là anh kết thúc thì cái khoản góp đó vẫn khoản góp này là hai cái khoản tách biệt nhau nó không liên quan tới nhau  
+Agent: ha thì à khoảng kia thì vẫn góp bình thường khoảng này anh cũng tự góc riêng anh có để tiền trong tài khoản tới ngày bên em tự trừ  
+Agent: y như cái hồ sơ cũ vậy đó  
+Customer: ừ bên em  
+Agent: đó là hỗ trợ cho khách cũ uy tín thôi anh khách mà có lịch sử thanh toán tốt thì được vay thêm loại thậm chí có khách hàng có ba bốn khoảng vay miễn sao người ta thanh toán tốt và cái số tiền này có thể giúp khách hàng giải quyết được trong cái thời điểm hiện tại này những cái công việc cần thiết  
+Agent: trong vòng mười hai tháng đóng bao nhiêu  
+Agent: vâng ba mươi năm tháng là tối thiểu đối  
+Agent: khoản vay này bên em hỗ trợ cho khách hàng tối thiểu ba lăm tháng như hồi nãy em nói nếu như mà khách hàng có đủ điều kiện để mình thanh lý hợp đồng trước thời hạn thì vẫn được  
+Agent: thanh lý thì mặc dù có cái phí thanh lý nhưng mà cái phí thanh lý đó nó vẫn rẻ hơn so với việc anh đóng lãi trong khoảng thời gian sáu rất là nhiều cho nên là nếu mà sau này anh muốn thì anh cứ thanh lý trước hợp đồng cũng được  
+Agent: ví dụ anh a  
+Agent: khoảng bao giờ sử dụng nha anh  
+Agent: dạ tầm khoảng hai ba tháng sau anh trả  
+Agent: anh trả bao nhiêu tiền  
+Agent: à cái này em chỉ tính ước lượng trăm thôi chứ không có tính chính xác được ha  
+Agent: à ha đó thì em tính ước lượng cho anh ví dụ như  
+Agent: ba mươi tư triệu à anh đóng hai tháng còn ba triệu mấy tháng thì còn ba chục triệu đi ha  
+Agent: dạ ba chục thì nó đang dưới mười hai tháng  
+Agent: dưới mười hai tháng thì là năm phần trăm  
+Agent: ba chục nhân năm phần trăm tầm triệu rưỡi à  
+Agent: tầm triệu rưỡi  
+Agent: à anh trả được hai tháng ba tháng còn chị gửi ạ à dạ và cái phí thanh lý thì tại thời điểm nào cũng vậy hết nó tối thiểu là hai triệu cho nên nếu mình ở dưới hai triệu thì nó sẽ mặc nhiên là hai triệu  
+Agent: à thì nó vẫn rẻ rẻ hơn cái lãi anh đóng về sau rất là nhiều cái khoản cũ anh chưa thanh lý mà anh cứ đóng bình thường đi khi nào có thì anh thanh lý  
+Agent: cái đó mình tính sẵn sẵn thôi chứ chưa chắc anh thanh lý mà  
+Agent: alo được thì em hỗ trợ cho anh luôn chiều nay anh nhận tiền luôn  
+Agent: ủa anh nhận tiền qua thẻ của anh nhận qua  
+Agent: khoản thanh toán của anh á em thấy  
+Agent: à hiện tại anh đang có một cái tài khoản  
+Agent: à tài khoản tám ba bảy đuôi đó thì em có thể cấp vào tài khoản đó  
+Agent: hoặc là nếu anh không muốn thì em có thể mở cho anh tài khoản theo số điện thoại để riêng vào trong đó để  
+Agent: hằng tháng á tại vì khi mà bên em giải ngân vào tài khoản nào thì anh sẽ nhận tiền trên tài khoản đó luôn  
+Agent: thì anh sẽ nhận tiền trên tài khoản đó và anh sẽ thanh toán hàng tháng số tiền vào trong tài khoản đó luôn ví dụ ngày đóng tiền của anh là ngày mùng năm đi em ví dụ vậy thì  
+Agent: tới ngày năm anh cứ để tiền trong đó bên em tự quyết mồng mười sẵn có đến mồng mười anh để tiền trong tài khoản đó bên em tự quyết  
+Customer: ừ  
+Agent: được thì em hỗ trợ luôn tại vì cái này bên em là dựa trên uy tín của hồ sơ cũ anh góp tốt á không có chứng minh thu nhập không có sao kê lương hợp đồng lao động xã lắm mà sẽ hoàn toàn làm trực tiếp trên app vpbank của anh và tiền liền tài khoản thanh toán của anh luôn đợt trước thì hình như anh có ra ngoài chi nhánh ký không anh  
+Customer: có có à cái sáu mươi triệu anh có ra chi nhánh ký đúng không  
+Agent: bên em dựa trên hồ sơ cũ của anh á đợt này anh không cần đăng ký luôn anh giải ngân và nhận tiền trên app luôn  
+Agent: vpbank  
+Agent: không có mất  
+Agent: không có mất thời gian đi đâu cả  
+Agent: số nhà thôi là xong  
+Customer: tôi muốn chuyển qua tài khoản khác được không  
+Agent: được mở tài khoản khác á hả  
+Agent: được em hỗ trợ anh mở tài khoản khác luôn mà tài khoản đâu mất gì đâu một khách hàng có hai tài khoản miễn phí tại vpbank em mở  
+Agent: tài khoản theo số điện thoại của anh được luôn  
+Agent: anh còn có một số tài khoản theo số điện thoại thì hàng tháng anh cứ để tiền trong đó là được  
+Customer: ừ  
+Agent: đường vào và hỗ trợ cho anh luôn chắc khoảng năm phút là xong một khoảng mười lăm  
+Agent: ba chục phút sau anh nhận tiền rồi đó  
+Agent: không ý là anh muốn chuyển qua tài khoản khác còn khoản sacombank  
+Agent: còn không được phải là tài khoản của vpbank  
+Agent: anh đưa cái thẻ anh không có thẻ đó thì anh giải ngân xong anh chuyển khoản vào agribank chuyển khoản qua tài khoản sacombank của anh thôi  
+Agent: đúng không nó cũng giống như cái tài khoản của anh thôn chuyển khoản đâu cũng được mà  
+Customer: ừ cáp  
+Agent: quanh giờ tự nhiên quên mật mã bill anh có thẻ atm không hay là thẻ tín dụng gì không  
+Customer: không không anh không xài nữa  
+Agent: phải xài thẻ thì đâu có lấy được mật khẩu đâu lâu rồi anh không xài hay sao anh thông qua hay sao anh mới vào một lần bắn quân  
+Agent: nhưng mà hàng tháng anh bỏ tiền vào thì như nào  
+Customer: ừ sao tháng cuối tháng anh đóng vào tài khoản thẻ khác của anh  
+Agent: anh anh anh anh vào thử coi vào app được không  
+Agent: dạ còn lại thôi  
+Agent: đang đi ngoài đường không có mạng  
+Customer: sao ta  
+Customer: ừ  
+Agent: à anh không có dùng thẻ agribank á anh mỗi tháng anh chỉ cần  
+Agent: chi nhánh vpbank không  
+Customer: không  
+Agent: chỗ anh ra chi nhánh vpbank khoảng bao xa  
+Agent: khu trục trặc hồ sơ  
+Agent: vậy hả vậy giờ sao tức là anh không có nhớ mật khẩu không có lưu vào chỗ nào hả ừ  
+Agent: quên mật khẩu đó cô  
+Agent: không có mật khẩu đâu có làm được đâu hoặc là anh phải gọi lên tổng đài hay sao đó  
+Agent: gọi lên tổng đài thì người ta cũng yêu cầu mình cung cấp cái thông tin thẻ làm được không hai lăm đi  
+Agent: nhưng mà quan trọng là anh có xin được mật khẩu không  
+Agent: có gì anh điện lên trên hộ khẩu luôn  
+Agent: à nếu mà chiều tối anh về anh điện cũng được tổng đài bên em vẫn làm buổi tối  
+Agent: dạ để ngày mai là dễ hơn ha  
+Agent: à cái này là số zalo của anh luôn hả  
+Customer: ờ alo em là nữ á em gởi lời mời cho anh á  
+Agent: thì có gì anh đồng ý zalo giùm em xong rồi  
+Agent: ngày mai sẽ được mật khẩu nói em ha với lại nếu mà có bạn nhân viên nào bên em gọi qua hỏi anh dương là vay hay gì đó thì anh nói có em tối nữ hỗ trợ rồi nhé  
+Agent: à em gửi qua zalo nha  
+Customer: rồi rồi em cám ơn em chào

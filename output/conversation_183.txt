@@ -1,0 +1,11 @@
+Customer: alo alo ạ ai vậy  
+Agent: à chào anh ạ em có liên hệ với anh tú từ vpbank ngân hàng việt nam thịnh vượng ấy ạ  
+Agent: dạ ngân hàng bên em hiện tại đang hỗ trợ một khoản vay vốn anh có nhu cầu vay vốn trong thời gian tới không ạ  
+Customer: ừ muốn cho vay bao nhiêu  
+Agent: bên em hỗ trợ khoản vay vốn tín chấp tám mươi tư triệu anh ạ  
+Customer: thôi để lúc khác  
+Agent: vâng  
+Agent: anh dùng zalo số này không ạ  
+Customer: đúng rồi em  
+Agent: bằng tính qua cho anh nhá mình cân nhắc nếu có nhu cầu thì anh có thể nhắn lại em hỗ trợ anh  
+Agent: vâng vâng cảm ơn anh nhá colombia khương ngày ạ

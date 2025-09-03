@@ -1,0 +1,179 @@
+Customer: alo ạ dạ đúng rồi  
+Agent: hiền ở bên vpbank đây  
+Agent: dạ dạ vâng em kiểm tra thấy thì tháng này anh đang được duyệt khoản vay là năm mươi chín triệu ấy nhưng mà tháng trước em hỗ trợ anh đăng ký khoản vay thì thấy báo nó có khoản vay quá hạn thì anh đã check lại anh anh trả vào đấy chưa  
+Customer: anh đâu có khoản nào đâu ta  
+Agent: thế thì khó lắm tại vì em sợ nên hồ sơ sẽ bị từ chối thôi  
+Customer: anh đâu có đâu  
+Agent: ừ kiểm tra lại cho kỹ đi  
+Agent: mai sơn  
+Agent: năm chín triệu này thì mình cũng đăng ký giống như lần trước thôi cũng đăng ký online ngay trên app banking của anh thôi ạ  
+Customer: nhưng mà ý là điền thông tin sao chứ em  
+Agent: cái mã giao á đâu biết mà giờ đâu bây giờ của em á  
+Customer: không  
+Customer: ừ  
+Agent: quay lại đó  
+Agent: tháng trước  
+Agent: được duyệt thấu chi nghe em tư vấn mãi năn nỉ mà anh chẳng đăng ký  
+Customer: đâu có tư vấn gì đâu sao anh biết được có tháng trước em  
+Agent: có tư vấn cho anh cái thu thôi anh  
+Customer: cho anh xe taxi thấp nên là anh lúc mà anh chưa có sử dụng nên anh có đăng ký đâu bao nhiêu  
+Agent: nhưng mà tóm lại  
+Agent: à hình như là tháng tháng trước được duyệt mười mấy triệu hay sao  
+Customer: em bảo là anh không đủ  
+Customer: ok  
+Agent: mình nhập hàng á  
+Customer: ạ hôm qua anh mới làm cái hồ sơ bên thẻ bên em ạ thẻ tín dụng  
+Agent: đúng rồi  
+Agent: đăng ký thử cái thẻ tín dụng á  
+Customer: dạ  
+Agent: dạ báo chụp ảnh ạ  
+Customer: nhưng mà em  
+Customer: anh thấy anh thấy chụp à  
+Agent: chứng minh nhân dân mà anh anh chụp không được á  
+Customer: khó chụp á  
+Agent: capital trôm gì đó  
+Customer: lương văn trường đâu anh chưa mà  
+Agent: vâng  
+Customer: nhưng mà cái này là anh đăng ký được nhưng mà đăng ký trên app hay là được rồi  
+Agent: rồi sao đăng ký được tại vì em thấy là anh đâu có được duyệt hạn mức trước đâu  
+Customer: có hạn mức mười triệu hay sao á  
+Agent: mười triệu á  
+Agent: em thấy trên hệ thống đâu có được duyệt  
+Customer: thế  
+Agent: đăng ký ở đâu em  
+Customer: hôm qua em không thấy có được duyệt hay không  
+Agent: john chưa rõ hòn đất mà  
+Agent: cái a cái bước cuối cùng là chụp căn cước công  
+Customer: vâng  
+Agent: ừ  
+Customer: ạ  
+Agent: rồi qua hai  
+Agent: dạ em em em em coi  
+Agent: cái khoản mà năm chín hử alo ok không  
+Agent: à cái này thì phải lên hồ sơ thì mới biết được tại vì em nhìn cái này thì em thấy anh đăng ký thẻ tín dụng nhưng nó vẫn không nó không đổi trạng thái nên là em không biết được  
+Customer: không nữa  
+Agent: ừ  
+Customer: vâng  
+Agent: a không thì cứ lên hồ sơ cho anh nha  
+Customer: ok thì còn phải xem  
+Agent: vâng anh đang cần  
+Agent: wifi hay bốn gờ đấy  
+Customer: vâng wifi  
+Agent: vâng vâng thế anh đăng nhập vào app vpbank nào đi em hướng dẫn  
+Customer: ạ  
+Agent: rồi  
+Agent: à vâng anh vào cái phần khoản vay cho em với  
+Customer: rồi  
+Agent: rồi  
+Agent: xong rồi anh ấn mở khoản vay online  
+Customer: rồi  
+Agent: vâng  
+Agent: xong rồi là anh chọn vay tiêu dùng không tài sản đảm bảo vay đấy ạ  
+Customer: rồi  
+Agent: vâng  
+Agent: à xong rồi là anh chọn  
+Agent: anh anh chọn vay tiêu dùng không tài sản đảm bảo được đúng không  
+Customer: đúng rồi  
+Agent: vâng anh anh giữ máy thêm vài giây  
+Customer: vâng  
+Agent: ờ xong rồi  
+Agent: chọn cho em cái lương là đăng ký một trăm phần trăm  
+Agent: online đăng ký ngày năm  
+Agent: triệu đúng không anh  
+Customer: rồi rồi xong nó ra cái phần giới thiệu  
+Agent: tổ thành phi  
+Agent: anh ấn đồng ý xong nó sẽ hiện ra thông tin khoản vay cho anh  
+Customer: rồi  
+Agent: rồi thông tin khoản vay thì anh nhìn cho em này số tiền đề nghị vay là năm mươi chín triệu này và kỳ hạn trả góp  
+Agent: anh sửa lại cái thời hạn vay nó đang để mình đóng mỗi tháng em sửa lại thành ba sáu cho em với  
+Customer: ba sáu đúng không đúng rồi  
+Agent: đại thành số ba sáu  
+Customer: rồi  
+Agent: rồi xong rồi là ở bên dưới cùng ý là thu nhập thu nhập anh  
+Agent: điền cho em là năm trăm triệu  
+Customer: bao nhiêu em năm trăm triệu  
+Agent: dạ tám số không nha em nha  
+Customer: số không  
+Agent: năm mươi triệu  
+Customer: dạ đúng rồi  
+Agent: vâng  
+Agent: xong rồi là ở đây nó có phần lãi suất giải ngân anh chọn không tham gia cho em  
+Customer: rồi  
+Agent: lãi suất giải ngân không tham gia được không ạ  
+Customer: vâng xong rồi  
+Agent: à anh sang  
+Agent: sang đến phần thông tin khách hàng cho anh chưa ạ và tiếp tục sang phần khách hàng cho khách hàng nha rồi rồi  
+Agent: thông tin khách hàng ấy ở phần nơi cấp anh chọn giúp em là cục cảnh sát quản lý hành chính về trật tự xã hội  
+Customer: alo  
+Agent: xong rồi ạ bên dưới này email đấy nó đã có huyện sẵn email cá nhân của anh chưa  
+Customer: rồi xong rồi ở bên dưới là địa chỉ thường trú  
+Agent: anh chọn cho em thành phố quận huyện phường xã theo giống địa chỉ trên căn cước công dân với địa chỉ hiện tại anh cũng chọn cho em cái chỗ mà tỉnh  
+Agent: nam huyện xã theo cái địa chỉ bây giờ anh đang sinh sống  
+Customer: vâng ạ  
+Agent: ạ  
+Customer: ạ  
+Agent: rồi  
+Agent: rồi xong rồi là ở bên dưới  
+Agent: là thông tin người liên hệ tình trạng hôn nhân anh để cho em là độc thân  
+Customer: southampton được  
+Agent: trời ơi tranh tranh hồ sơ bên máy của anh còn lắm ạ vâng  
+Customer: không liên quan đâu ạ tại vì cái khoản vay khoản vay khác mình đăng ký  
+Agent: trên hệ thống nó sẽ không quan trọng là cái tình trạng hôn nhân của mình như thế nào đâu ạ mình cứ đề là độc thân cho em nó giảm ngược lại các thông tin mình cần điền thôi không còn vấn đề gì  
+Customer: rồi  
+Agent: rồi anh chọn độc thân rồi đó  
+Agent: xong rồi thông tin người liên hệ một và hai  
+Agent: anh điền cho em với họ tên số điện thoại  
+Agent: mối quan hệ  
+Customer: vâng ạ  
+Agent: a số điện thoại bất kỳ được vâng  
+Customer: số điện thoại bất kỳ  
+Agent: ạ cái khoản vay đang trả góp bên ngân hàng em có tháng nào anh trả chậm lắm  
+Customer: không không em  
+Agent: trước đây anh có lịch sử bị thỏa thuận hay là nợ xấu ở bên ngân hàng hay tổ chức tín dụng nào khác không anh  
+Customer: không có  
+Agent: anh cũng không hiểu vì sao đợt trước  
+Customer: dạ  
+Agent: dạ hầu giờ anh chưa anh chưa  
+Customer: alo  
+Agent: alo  
+Customer: alo  
+Agent: alo  
+Customer: sao chị  
+Agent: ma đau mã support anh điền cho em là ba sáu không hai năm  
+Agent: hai dòng đều giống nhau cho em với  
+Customer: ba sáu không hai năm  
+Agent: vâng ba sáu không hai năm  
+Agent: atm  
+Customer: dạ đúng ạ vâng đúng rồi cả hai  
+Agent: bằng mã đau mã code đều là ba sáu không hai năm cho anh với nhé  
+Customer: rồi  
+Agent: vâng tích cho em một cái ô mà trường hợp  
+Agent: tôi được vpbank đồng ý cho vay tiếp tục  
+Customer: vâng  
+Agent: anh ấn tiếp tục được không  
+Customer: tiếp tục rồi rồi  
+Agent: xong rồi sang đến cái phần bảo hiểm khoản vay anh nhìn cho em cái thời hạn là ba sáu tháng đúng chưa ạ  
+Customer: vâng phí bảo hiểm khoản vay là bao tiền à  
+Agent: dạ dạ  
+Agent: à hai tám ba hai  
+Agent: dạ vâng ba sáu  
+Customer: vâng vâng à anh kéo  
+Agent: cuối cùng anh tích cho em vào cái ô màu cam kết của bên mua bảo hiểm xong ấn tiếp tục  
+Customer: rồi  
+Agent: rồi rồi  
+Agent: xong rồi làm  
+Agent: sang đến phần xác nhận cho anh ấy thì nhìn kỹ lại thông tin cá nhân của anh cho em với nha số tiền đề nghị vay năm chín triệu nè thời hạn ba sáu tháng  
+Customer: rồi rồi  
+Agent: với lại các thông tin cá nhân khác đúng hết  
+Agent: nếu mà đúng hết rồi thì tích cho em vào cái ô mà tôi đã hiểu rõ về các nội dung trên xong ấn tiếp tục  
+Customer: rồi  
+Agent: alo nhập mã pin  
+Agent: à xác nhận giao dịch  
+Agent: nó hiện ra màn hình đăng ký thành công  
+Customer: rồi  
+Agent: và gửi thành công á  
+Customer: dạ vâng  
+Agent: bấm gửi kết quả ấy không không cần không cần đâu để nguyên thế thôi ạ thế là xong rồi đó xong rồi  
+Agent: em nhá và năm đến mười phút có kết quả em a em báo lại cho anh sau nhé  
+Customer: vâng  
+Agent: vâng

@@ -1,0 +1,14 @@
+Customer: alo alo  
+Agent: dạ chào anh tuấn đang nghe máy đúng không anh  
+Customer: đúng rồi à dạ rồi anh tuấn ơi  
+Agent: em gọi cho mình bên ngân hàng việt nam thịnh vượng vpbank đó anh tuấn cho ngày trước mình có báo kết tài khoản mới đang sử dụng cái hạn mức thẻ tín dụng một trăm triệu bên em á em thấy cũng gần hết hạn mức rồi đó anh thì trong cái đầu tháng năm này bên ngân hàng có cấp cho một cái khoản vay lãi suất ưu đãi được bốn mươi ba triệu anh vay  
+Customer: à tính chấp thủ tục hồ sơ đơn giản á thì không biết là mình có nhu cầu dùng thêm khoảng vốn vay  
+Customer: jonathan robot à lãi  
+Customer: bao nhiêu em à  
+Agent: cái này bên em hỗ trợ cho nó nếu như mà chia trung bình cố định trên cái dư nợ gốc của anh đâu đó tầm khoảng chỉ có một chấm hai phần trăm trên một tháng thôi và giấy ra tầm khoảng là gần mười lăm phần trăm trên một năm và lãi suất cố định thôi ạ  
+Customer: em có thông tin chi tiết em gửi qua zalo hả tại vì anh đang ngoài  
+Agent: dạ dạ vâng vậy anh có xài zalo số này đúng không anh đúng rồi đúng rồi anh có tìm kiếm  
+Customer: chặn người lạ vậy  
+Agent: dạ có gì zalo tân sĩ kết bạn zalo với anh ha ok  
+Customer: à dạ rồi ok anh tuấn từ các bạn đó gửi thông tin  
+Agent: dạ em chào anh

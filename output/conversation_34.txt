@@ -1,0 +1,12 @@
+Customer: alo alo  
+Agent: em chào chị thảo ạ chị bên ngân hàng agribank  
+Customer: nghe máy không ạ alo chị đang ngoài đường ạ ờ đúng rồi chị ơi  
+Agent: em ở bên vpbank việt nam thịnh vượng đấy ạ à vâng chị ơi hiện tại thì agribank có đang cấp thêm chị cái khoản vay vốn tính sắp xếp không chứng minh tài chính công việc thu nhập không biết hiện tại chị đang có nhu cầu vay vốn tham gia  
+Customer: à nếu mà đợt này đợt này vay được nhiêu hiện tại bên em  
+Agent: cấp thêm cho chị là tám mươi tám triệu ạ à tám tám triệu trong kỳ hạn là ba mươi sáu tháng ạ  
+Customer: à khoan đi từ từ đi  
+Agent: thế thì để em gọi lại sau nhé chị nhé chị đang ngoài đường không nghe rõ chị dùng zalo  
+Customer: new nhé thì tầm trưa được không em gọi lại tư vấn sau hoặc có gì tin nhắn zalo cho em  
+Agent: rồi rồi ok vâng vâng có gì chút phan phương thảo em nhé  
+Customer: rồi  
+Agent: chị

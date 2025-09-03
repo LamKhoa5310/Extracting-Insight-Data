@@ -1,0 +1,79 @@
+Customer: alo  
+Agent: dạ em chào anh em có liên hệ với mình từ bên ngân hàng vpbank đó anh đại ạ  
+Agent: dạ anh ơi hiện tại trong thời điểm này vpbank có cập nhật á hp duyệt cho mình một cái hồ sơ vay vốn tiêu dùng ở bên ngân hàng em á anh cái khoảng hai trăm bốn mươi lăm triệu mình được phê duyệt trước nè  
+Agent: biết là trong thời gian sắp tới anh có dự định gì cần sử dụng thêm vốn á thì em hỗ trợ thêm thông tin qua cho anh  
+Customer: à nhưng mà anh nghe  
+Agent: dạ thế nhưng mà cái cái cái cái cái đấy thì ví dụ như mà ấy thì tính như nào chị nhở  
+Agent: à vay thì hồ sơ đợt này mình vay tính chất nha anh à mình  
+Agent: sẽ đăng ký hoàn toàn ở trên cái app banking của mình và mình sẽ chia ra nếu mà anh muốn vay hết hai trăm bốn mươi lăm triệu á thì bên em sẽ chia ra ba bộ hồ sơ tại vì giải ngân á anh thì mình sẽ lên hồ sơ thì mình sẽ lên ba lần và mình giải ngân mình  
+Agent: ngõ một lần là mình nhận về là hai trăm bốn mươi lăm triệu đủ hồ sơ thôi nhưng mà cái vấn đề là ý em đang hỏi là cái lãi suất ấy  
+Customer: dạ rồi lãi suất đợt này  
+Customer: lãi suất của nó là bao nhiêu tiền  
+Agent: dạ thì cái lãi suất mà theo dư nợ giảm dần năm bên em sẽ duyệt của mình là hai mươi mốt phần trăm nha anh tương ứng với lãi cố định theo năm của mình là mười một phẩy tám mươi tám phần trăm anh ạ  
+Customer: triệu mấy rồi chị ơi  
+Agent: một phẩy tám tám anh ơi  
+Agent: còn thiếu một phẩy tám tám phần trăm dạ chia ra cố định theo tháng của mình là không chấm chín chín ngàn gần một phần trăm đó anh  
+Customer: không chấm chín chín giờ tôi đưa  
+Customer: cũng như là một trăm triệu chứ gọi là bằng ni là một triệu một tháng  
+Agent: dạ đúng rồi anh ạ  
+Customer: đúng rồi  
+Customer: nhưng mà cái lãi  
+Customer: thế là tính lãi theo điều hay như nào hả chị  
+Agent: vâng nghĩ là do anh đang vay cái hồ sơ thế chấp á nên anh cảm thấy cái hồ sơ đợt này thì lãi nó sẽ cao thì chắc chắn là  
+Agent: cao hơn thế chấp của anh rồi  
+Agent: mình vay thì hàng tháng mình sẽ đóng góp lãi cho bên phía ngân hàng nha anh tại vì  
+Customer: à cái này mình sẽ đóng góp  
+Customer: có nghĩa là một tháng là mình phải bao bao bao bao bao nhiêu tiền gốc chị nhỉ  
+Agent: à nếu mà em tính trước cái khoảng một trăm triệu cho anh á  
+Agent: thì mỗi tháng mình sẽ đóng là ba triệu bảy trăm sáu mươi tám ngàn cái này là bao gồm tiền gốc tiền lãi của mình luôn hàng tháng mình sẽ đóng hầu như là giùm em nha  
+Customer: ba sáu tháng á  
+Agent: thanh lan ba sáu tháng và mỗi một tháng là bận đi ba  
+Customer: à  
+Customer: ba triệu mấy gì nhỉ  
+Agent: ba triệu bảy trăm sáu mươi tám ngàn đó anh ba triệu bảy trăm sáu mươi tám ngàn  
+Customer: a bảy trăm sáu mươi tám ngàn nên là tương đương là lãi suất của ấy đúng không  
+Agent: dạ cái tiền gốc và tiền lãi của mình nó sẽ giao động nha anh có nghĩa là gốc nó sẽ tăng  
+Agent: còn lãi nó sẽ giảm dần đến tháng cuối cùng  
+Customer: ba triệu bảy trăm sáu mươi tám ngàn chưa một tháng như vậy nó sẽ không cố định là bao nhiêu góc bao nhiêu lãi anh ha  
+Agent: anh hiểu rồi nhưng mà bây giờ chị muốn vay thất đi là hai trăm bốn mươi lăm triệu ấy dạ  
+Customer: ừ  
+Customer: một triệu chín chị tính lãi là mỗi một tháng là phải gửi vào đấy bao tiền trả gốc  
+Agent: anh muốn trả hết dạ  
+Agent: rồi ok anh giữ máy đợi em xíu nha nếu mà anh muốn tính trong thời gian là à  
+Agent: ba mươi sáu tháng đúng không anh  
+Customer: ba lăm này ví dụ như  
+Customer: mà ai  
+Agent: nam thôi ví dụ như tính trong vòng hai năm thì mỗi tháng mình chỉ bảo bao tiền à bên em hỗ trợ phê duyệt hồ sơ tối thiểu là ba năm anh ơi chứ học khách hàng ạ dạ  
+Customer: chị chị tính giùm em ba lăm xem nào  
+Agent: rồi anh đợi em xíu nha  
+Customer: rồi  
+Agent: anh vay hết hai trăm bốn mươi lăm triệu đi thì mỗi tháng thì anh sẽ đóng cho bên em là chín triệu hai trăm  
+Agent: ba mươi hai ngàn  
+Agent: trong vòng ba lăm đúng không dạ đúng rồi mình cứ đóng số tiền là chín triệu hai trăm ba mươi hai ngàn cố định giúp em chồng  
+Customer: chị triệu ba trăm hai mươi là hai mươi lăm ngàn dạ đúng rồi  
+Agent: dạ đó tại vì cái này là bên phía ngân hàng đã duyệt trước tại vì anh cũng đang có cái lịch sử bên phía ngân hàng vpbank bên em rồi lại cái hồ sơ thế chấp anh vừa mới vay năm ngoái á  
+Agent: rồi nên là đợt máy bên em lên hồ sơ nếu mà hồ sơ một trăm triệu đầu tiên thì mình chỉ cần thao tác ở trong cái app banking giúp em á là  
+Agent: em giải ngân liền còn cái bộ hồ sơ mà một trăm bốn mươi lăm triệu còn lại thì em sẽ tiến hành lên hồ sơ cho anh thì tầm khoảng hai đến ba ngày sau thì mình sẽ ra ngoài chi nhánh để mình ký giấy tờ và mình nhận cái khoản đó tại vì bên em hỗ trợ hồ sơ cho mình là hồ sơ tín chấp á một lần  
+Agent: mình vay tối đa đăng ký là một trăm triệu thôi  
+Agent: mình đăng ký một trăm triệu xong rồi thì còn một trăm bốn mươi lăm triệu còn lại thì em  
+Agent: để hỗ trợ lên hồ sơ tiếp cho anh  
+Customer: vâng thế là ví dụ như mà mình vay song kết quả hai trăm bốn mươi lăm triệu này thì ví dụ như mình trả hết trong vòng ba năm rồi chị hiểu chưa thì là ví dụ như mình muốn vay nhiều nhiều  
+Customer: cao hơn có được không nhỉ  
+Agent: cái đó thì tùy theo cái chương trình vào cái đợt đó thôi anh thôi chứ còn mình không không có biết trước được nha cũng như chị nha chị  
+Customer: số điện thoại cá nữa đâu nhở chị kết bạn qua  
+Customer: cái cái cái zalo số này của em để về em  
+Customer: trừ ra để em về em bàn với cả vợ em với cả gia đình xem như thế nào thì mới mới quyết định được chứ  
+Customer: chị chưa tham khảo thêm  
+Agent: alo vâng  
+Agent: có có gì thì em sẽ nhắn tin cho chị  
+Customer: ừ nếu được thì em đại mình tham khảo sớm thì bên em sẽ hỗ trợ hồ sơ một trăm triệu có nghĩa hồ sơ một trăm triệu đó đăng ký nhận tiền ngay luôn còn cái một triệu một trăm bốn lăm triệu còn lại thì em sẽ hỗ trợ cho anh sau đó một tí xíu vài ngày thì mình mới nhận được tiền  
+Agent: dạ vâng vâng em hỏi thăm tí xíu á đợt anh đăng ký  
+Agent: cái tài khoản bên em á là mấy bạn có hỗ trợ cho anh cấp cái app về không hay là mình chỉ để cái số tài khoản mình chuyển tiền rồi  
+Customer: em chủ yếu là cái số tài khoản chuyển tiền thôi à  
+Customer: không có tải cái app về máy hả để em không trả góp về máy  
+Agent: à dạ rồi tại vì cái này mình phải có app thì bên em mới hỗ trợ mình đăng ký hồ sơ chị là nếu mà ví dụ như mà chị biết kết bạn qua zalo với em ấy có gì thì em ấy thì chị gửi qua đường link qua cho em là em  
+Agent: đường link qua đường à à chỉ cần tại agribank new về thôi nhưng mà em khỏi trước anh có đăng ký rồi đó nó không có nó có cái tên đăng nhập mật khẩu gửi về rồi anh không đăng nhập lâu quá nó khóa chứ còn mất công anh phải ra ngoài chi nhánh mà nhưng mà để cái đó em hỗ trợ sau bây giờ anh cứ tham khảo được thì báo lại để em hỗ trợ tiếp nha ok ok ok dạ rồi zalo kim rỏ  
+Customer: nguyễn anh đại ơi  
+Agent: rồi  
+Agent: rồi có gì anh chắc giùm em dạ rồi dạ dạ ok em chào anh  
+Customer: alo

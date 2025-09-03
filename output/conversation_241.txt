@@ -1,0 +1,93 @@
+Customer: alo  
+Agent: alo anh cả em dũng bên vpbank ạ  
+Customer: alo à  
+Agent: dạ anh anh giữ máy anh đăng nhập vào cái agribank lưu giúp em với nhé  
+Customer: ok  
+Agent: alo mình vào rồi đấy à dạ vâng anh nhìn ở trên kế thanh google ấy ạ nó sẽ có cái mục là chuyển tiền tiền gửi thẻ khoản vay khoản vay không ạ  
+Customer: ờ rồi rồi anh ấn một khoản vay ạ sau đấy anh chọn giúp em ghé mở khoản vay online phía dưới nhé  
+Agent: nhưng mà online rồi ok  
+Customer: rồi  
+Agent: tôi dùng không tài sản đảm bảo  
+Customer: anh chọn mục thứ tư nhé vay tiêu dùng không năm ba  
+Customer: ừ  
+Agent: sau khi anh  
+Customer: chọn xong thì nó sẽ hiện lên hai cái luôn đăng ký đúng không ạ và khi online đi đúng rồi anh sẽ chọn cái là đăng ký một trăm phần trăm online đăng ký ngày nhé  
+Customer: rồi ok  
+Agent: sau khi anh ấn vào chữ đăng ký ngay thì nó sẽ hiện lên văn bản giới thiệu sản phẩm anh  
+Customer: ừ ok anh  
+Agent: đồng ý xong thì nó sẽ hiện lên cái số tiền đề nghị là năm mươi triệu đúng ạ đúng ạ rồi cái số đến cái thời hạn vay ở dưới số tiền đình nghĩ có cái thời hạn vay nó đang để mặc định là sáu tháng anh chạm vào số sáu mươi anh sửa thành ba sáu ạ  
+Customer: rồi sau đấy anh kéo xuống luôn thu nhập giúp em ạ một trả nợ là tương đương thu nhập anh để là năm mươi triệu luôn ạ ba mươi triệu năm phẩy bẩy suyệt công nhé đủ đủ số giúp em nhé ok  
+Agent: vâng  
+Customer: rồi rồi rồi sau đấy là anh chọn cái phần cái phần lãi suất linh hoạt anh chọn là không tham gia xong ấn tiếp tục ạ vâng ạ  
+Agent: dạ vâng đúng rồi  
+Customer: ok ok  
+Agent: nhấn tiếp tục thì nó sẽ chuyển bước đến các phần là thông tin khách hàng à cái thứ nhất là ngày cấp căn cước công dân sau đến nơi cấp là nơi cấp là cục cảnh sát quản lý hành chính về trật tự xã hội ạ  
+Customer: ừ ok cục cảnh  
+Agent: sát quản lý hành chính về trật tự xã hội  
+Customer: dạ được chị ạ  
+Agent: cảnh sát sát quản lý hành chính về trật tự xã hội viết tắt tbxh đấy ạ  
+Customer: rồi rồi  
+Agent: đúng rồi sau đấy địa chỉ email của anh có sẵn có sẵn  
+Customer: rồi rồi địa chỉ thường trú ở dưới  
+Agent: phần vị trí tiết sẽ có ba mục sống là tỉnh thành phố quảng hiệp phước xã anh chọn đủ giúp em ba một đấy á  
+Customer: thành phố đúng không  
+Agent: tỉnh thành phố anh ninh bình quân huyện  
+Customer: huyện yên khánh phường xã  
+Agent: vâng  
+Customer: rồi ok rồi rồi  
+Agent: đấy là đến cái phần địa chỉ hiện tại anh chọn vào cái ô là trùng với địa chỉ thường trú á  
+Customer: rồi rồi rồi rồi  
+Agent: cái phần là tình trạng hôn nhân anh lộc sơn thôi ạ  
+Customer: dạ vâng anh đọc thêm giúp em  
+Customer: rồi rồi  
+Agent: sau khi để độc thân xong thì đến cái phần là thông tin liên hệ anh gửi  
+Customer: thiếu thì anh điện cho em tên và số điện thoại hay là bất kỳ một cái này anh chọn bạn bè hết nhá  
+Customer: rồi ok ok  
+Agent: anh có cần em đọc thông tin người tham chiếu cũ không ạ  
+Customer: có cần em đọc hộ cho cái thông tin tham chiếu cũ không có đọc luôn cũng được à  
+Agent: chị nhé  
+Customer: ừ để bạn bè được dạ vâng  
+Agent: đúng rồi để bạn bè là được ạ  
+Customer: đầu tiên em lộc ạ người đầu tiên là chị của chị nhà của anh luôn là thị dung ạ anh chỉ cần nhập thị dung là được ạ rồi ok rồi bố anh chọn bạn bè giúp em nhé  
+Customer: rồi rồi rồi rồi à số điện thoại là không chín một hai  
+Agent: có rồi có rồi  
+Customer: ờ anh nhập được luôn rồi đúng không ạ đúng rồi  
+Agent: người thứ hai  
+Customer: à ba thảo ạ ai cơ  
+Agent: phan thảo tântạo à khoan khoan khoan  
+Customer: dạ  
+Agent: số điện thoại là không ba tám sáu ạ không ba tám sáu  
+Customer: chín năm ba chín  
+Agent: năm ba năm bẩy tám  
+Customer: năm bảy phải không  
+Agent: dạ được chị ạ được rồi được rồi  
+Customer: rồi sau đó là những thông tin thông tin gửi giới thiệu anh nhập giúp em là hai sáu không bốn ba nhé  
+Agent: hải phòng ạ à sáu không bốn ba  
+Customer: hài lòng  
+Agent: đúng rồi đúng rồi siêu cute cũng là hai sáu không bốn ba  
+Customer: phường bốn ba rồi  
+Agent: anh thích là trường hợp đồng anh đồng ý cho vay tiêu dùng nhé  
+Customer: rồi ok cứ tiếp tục  
+Agent: thì sau khi anh ấn tiếp tục thì nó sẽ chuyển bước đến là thông tin bảo hiểm khoản vay đúng không ạ  
+Customer: đúng rồi đúng rồi đúng rồi thì cái phần này  
+Agent: thì anh sẽ không điền thêm bất cứ thông tin gì đâu ạ anh là người thụ hưởng chính luôn và cái bảo hiểm khoản vay của anh hiện tại là một chấm tám phần trăm trên một năm thì đúng  
+Customer: mình vay năm mươi triệu trong ba sáu tháng thì phí bảo hiểm đó là hai triệu bảy trăm nghìn bảo hiểm gửi đi  
+Agent: hay là một triệu bốn trăm nghìn và cái này thì nó sẽ trừ một lần duy nhất khi mà anh nhận tiền giải ngân  
+Customer: rồi rồi và suốt quá trình anh vay chẳng may mà có phát sinh vấn đề về sức khỏe anh có vấn đề đi khám chẳng may thôi nhé  
+Agent: có có hỗ trợ cho mình hoàn tiền miễn phí lên đến một triệu và tối đa năm phí là nằm viện là năm trăm nghìn  
+Customer: thì nó sẽ có một cái chứng từ gửi về email hoài anh anh nhớ cái này  
+Agent: điền thông tin gì đâu anh chỉ thích cam kết trong vòng tiếp đúng ạ xong rồi  
+Customer: vâng thế anh chuyển đến phần là xác nhận thông tin khoản vay đúng không ạ  
+Agent: nói chuyện bước để xác nhận đúng không ạ  
+Customer: rồi rồi rồi rồi anh kiểm tra đúng ba  
+Agent: thái ạ ba sáu tháng ba sáu tháng  
+Customer: ba phần trăm nhở đúng không  
+Agent: không ba sáu tháng thì anh tích là cam kết mua âm tôi đã đọc hiểu rõ sản xuất đấy ạ  
+Customer: rồi rồi rồi  
+Agent: alo này anh chỉ xác nhận thôi ạ khi nào  
+Customer: nên đăng ký khoản vay thành công là đăng ký thành công ạ rồi em thấy cái hồ sơ của anh trên hệ thống duyệt hồ sơ trong vòng vài phút anh nhá thì máy nước khoảng tầm năm mười phút nữa có kết quả thì em sẽ chủ động gọi điện báo kết quả cho anh luôn ạ vâng alo gửi vào số tài khoản nào  
+Customer: cái số tài khoản thì em hiện tại em thấy là anh  
+Agent: à đang nhận vào hai một trong hai số là hai chín không số điện thoại này hoặc là đuôi là chín sáu tám anh ạ đúng rồi  
+Customer: một trong hai cái đấy tí nữa khi mà được xét duyệt giải ngân thì nó sẽ hiện lên cho anh được chọn cái tài khoản nhận giải ngân đấy ạ alo  
+Agent: rồi tí nữa có gì anh chú ý điện thoại nha em sẽ gọi điện báo kết quả ok  
+Customer: ừ

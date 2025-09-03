@@ -1,0 +1,102 @@
+Customer: alo à rồi anh ơi  
+Agent: em đang có cái gói thấu chi là ba mươi tư triệu á mình đang thanh toán lại đúng hạn cho ngân hàng á nên là đợt này là bên em bên chị là có hỗ trợ cho em thêm cái gói vay là sáu mươi sáu triệu nha cho đủ một trăm em ha sáu mươi sáu triệu đợt này thì bên chị sẽ chia nhỏ cho em góp trong thời gian là ba mươi sáu tháng mỗi tháng thì em sẽ góp  
+Agent: cho bên chị á bao gồm có gốc lãi thì một tháng anh góp là hai triệu à đợi chút xíu  
+Agent: à mỗi tháng thì em sẽ góp lãi thì bên chị hỗ trợ lãi rẻ hơn thấu chi rất là nhiều luôn và mỗi tháng em chỉ cần góp gốc lãi là hai triệu sáu trăm sáu mươi lăm ngàn đồng giùm chị em nha  
+Customer: ừ sáu  
+Customer: tổ mười sáu triệu hả chị  
+Customer: được  
+Agent: mỗi tháng em góp gốc lãi luôn là hai triệu sáu trăm sáu mươi lăm ngàn đồng đó anh nha  
+Customer: ờ trong vòng bao nhiêu tháng bao nhiêu còn mấy kỳ  
+Agent: kỳ hạn góp này sẽ trong vòng là ba mươi sáu tháng nhưng mà anh yên tâm trong quá trình em vay em trả bớt cái gốc nha em muốn tất toán hợp đồng sớm hơn trước hạn  
+Agent: kỳ thời điểm nào cũng được anh nha ví dụ trong thời gian em đang vay mình có tiền mình muốn trả luôn một lần thì bên chị không tính lãi của em nữa anh chỉ cần trả lại cái số dư nợ gốc còn lại cho bên chị kèm theo các phí tất toán hợp đồng trước hạn là được anh nha  
+Customer: dạ vâng dạ vâng rồi bây giờ em đăng nhập vpbank chị hướng dẫn cho em đăng ký nha  
+Agent: ngân hàng của em đấy ạ đúng rồi ngân hàng vpbank mà em đang sử dụng cái thấu chi á anh à dạ vâng  
+Customer: alo  
+Agent: được rồi chị ạ rồi em nhấn vô chữ khoản vay cái hàng đầu tiên nó sẽ có những khoản vay em nhấn vào khoản vay giùm chị ha  
+Customer: khoản vay  
+Customer: rồi  
+Agent: rồi ạ em chọn là một mở khoảng vay online ở dưới nó chỉ có một mình mở khoảng vay online nha em chọn một là vay tiêu dùng không tài sản đảm bảo giùm chị  
+Customer: rồi vậy  
+Customer: vay tiêu dùng cái gì không tài sản  
+Agent: bảo nha em nha  
+Customer: rồi được chưa  
+Agent: rồi rồi xong rồi em kéo xuống dưới nó sẽ có cái mục là ở bấm vay tiêu  
+Agent: dùng không thì sẽ đảm bảo bấm mở ngay bấm đồng ý dùm chị  
+Customer: ừ ừ  
+Customer: rồi rồi rồi xong rồi bây giờ nó để để cho em kỳ hạn quay thành sáu mươi tháng em sửa giúp chị thành ba mươi sáu tháng giùm chị nha  
+Agent: nó có nó có  
+Agent: hai cái một cái túi hông em  
+Agent: chọn cái trên đăng ký ngay giùm chị em chọn ở dưới mắc em đem hồ sơ quầy ký hồ sơ đó em chọn trên đăng ký ngay ở trên là đăng ký lại giùm chị  
+Customer: vâng đăng ký ngay rồi bấm đồng ý nha  
+Customer: rồi rồi rồi xong rồi nó sẽ hiện ra cho mình đồng ý xong đúng không xong rồi bây giờ em sửa kỹ thuật anh thấy kỳ hạn vay là sáu mươi không em có đi em sửa thành số ba mươi sáu giùm chị  
+Agent: rồi em kéo xuống cái phần thu nhập an điền vô giùm chị là ba trăm triệu nha là số ba với lại tám số không giùm chị  
+Agent: ba trăm triệu khu  
+Agent: vâng  
+Agent: thu nhập em thấy phần thu nhập vô  
+Customer: à đây rồi trong điện vô đóng vào số ba ba số tám  
+Agent: ba phẩy tám số không giùm chị ha  
+Customer: rồi rồi  
+Agent: ở dưới nó sẽ có cái mục là lãi suất linh hoạt nó có chữ chọn em nhấn vào chữ chọn em chọn không tham gia giùm chị ha  
+Customer: rồi rồi em bấm tiếp tục đi  
+Customer: bấm tiếp tục  
+Agent: rồi rồi bây giờ em chọn giùm chị cái phần là nơi cấp chứng minh nhân dân nha anh chọn giúp chị nơi cấp là ở thái bình  
+Customer: không chị ạ  
+Agent: nơi cấp em chọn thái bình rồi em kéo xuống cái phần địa chỉ email á điền sẵn trên chưa anh  
+Agent: em đọc giùm chị cái địa chỉ email của em vô giùm chị nha  
+Customer: vâng rồi cái phần mềm rồi cắt thì em chọn thái bình xong rồi em đọc giùm chị cái địa chỉ email giùm chị  
+Agent: nghe  
+Agent: dạ rồi ạ rồi bây giờ ngay chỗ cái phần địa chỉ thường trú ở đó sẽ có chữ chọn ngay chỗ tỉnh á em tích vô chữ chọn em chọn thái bình giùm chị ha  
+Customer: huyện em chọn là tiền tiền hải phường  
+Agent: em chọn năm phú  
+Agent: dạ  
+Customer: ừ rồi rồi em thích em  
+Agent: giờ chị phần là địa chỉ thường trú trùng với địa chỉ hiện tại giùm chị ha  
+Customer: rồi sau đó qua tình trạng hôn nhân em chọn độc thân nha chọn độc thân để không có thẩm định thông tin của chồng thôi chứ không gì hết trơn á  
+Customer: tình trạng hôn nhân em chọn độc thân đi em  
+Agent: rồi em điện hai số điện thoại liên hệ người liên hệ một người liên hệ hai giùm chị ha  
+Agent: người liên hệ một người liên hệ hai  
+Customer: rồi  
+Agent: em định họ và tên nè rồi số điện thoại còn cái mối quan hệ thì em chọn bạn bè giùm chị ha  
+Agent: cái này có cần viết cả trả đủ các kiểu không mình không cần ghi họ giấu đâu mình ghi họ và tên không dấu giùm chị ghi cái khoảng cách em nha ví dụ như bên em là bùi thị oanh kim oanh đi chị bùi cách thị kim oanh nhưng em ghi tên bạn bè người thân gia đình ghi tên em vô nha vậy thôi em có rồi đó  
+Customer: ạ  
+Customer: alo  
+Agent: dạ  
+Agent: vâng ạ  
+Agent: dạ  
+Customer: ạ rồi được chưa em  
+Agent: ừ đợi em một tí em đang lấy số điện thoại đó  
+Agent: ạ  
+Customer: ừ  
+Agent: dạ  
+Agent: dạ  
+Agent: dạ  
+Agent: dạ  
+Customer: rồi được không em ơi  
+Agent: đúng rồi chị ạ rồi cái chỗ mã đau điền giùm chị là ba chín sáu năm bốn giùm chị nha  
+Agent: cái chỗ mã đau em điền là ba chín sáu năm bốn  
+Customer: ừ rồi em kéo xuống dưới em tích vào ô vuông bấm tiếp tục ủa em ơi hồi nãy em sửa kỳ hạn thành ba mươi sáu được rồi phải không em em để sáu mươi nó lâm dạ cho em á  
+Agent: có em có sửa thành ba sáu rồi em  
+Agent: tích vào ô vuông bấm tiếp tục đi ha em kéo xuống dưới chỗ trường hợp đồng ý vay á bấm tiếp tục dùm chị nha  
+Agent: vâng rồi sau đó em kéo xuống khoảng bảo hiểm tích vô bấm tiếp tục giùm chị luôn nha  
+Customer: rồi tiếp tục được chưa em  
+Agent: bấm vào cái ô vuông bấm tiếp tục nó load nó đổi kỳ vậy là em điền chưa đủ thông tin bây giờ anh kéo lên trên thử cái chỗ  
+Agent: nó hiện màu đỏ em điền chưa có đủ á em điền cái mã đó của chị là ba chín sáu năm bốn nó hiện ra tên của chị chưa  
+Agent: thế trân lan phương chị đóng rồi bây giờ anh kéo lên cái phần địa chỉ thường trú nè địa chỉ hiện tại em điền đủ nè em ha em điền địa chỉ thường trú xong rồi ở dưới nó khoảng địa chỉ hiện tại em cũng chọn giùm chị cho đủ nha  
+Customer: chị ơi cái chỗ  
+Customer: địa chỉ hiện tại ấy ừ  
+Agent: tôi vô em tích  
+Agent: chọn luôn tích vô cái chỗ tỉnh thành phố em chọn giùm chị luôn  
+Agent: thái bình  
+Agent: chọn em chọn địa chỉ hiện tại thường tú sai em chọn địa chỉ hiện tại vậy em ha  
+Customer: rồi  
+Agent: rồi sau đó em coi thử cái tờ tiếp tục có lý do nó đi được chưa  
+Agent: được được rồi tiếp tục  
+Agent: em kéo xuống cái phần bảo hủy mất tích vô bấm tiếp tục luôn đừng có điện gì hết trơn á nhờ chị tích vô bấm tiếp tục thôi  
+Customer: rồi  
+Agent: rồi kéo xuống chỗ tôi đọc hiểu  
+Agent: đồng ý tick vô bấm tiếp tục giùm chị luôn ha  
+Customer: rồi  
+Agent: sao xong chưa em ha xong rồi kéo xuống dưới này bác sĩ có một  
+Agent: bấm đồng ý xác nhận rồi em nhập mã pin bốn số bấm xác nhận về cho chị thành công em ha  
+Customer: rồi rồi báo thành công chưa are you  
+Agent: rồi rồi đợi chị khoảng năm mười phút nha để chị tính cái hồ sơ cho em khoảng năm mười phút sau chị liên hệ lại với anh nha em dạ vâng dạ vâng rồi chị cảm ơn ha

@@ -1,0 +1,51 @@
+Customer: alo  
+Agent: dạ alo phải số điện thoại của chị vinh đang nghe máy không chị phải  
+Customer: dạ em chào chị em gọi từ bên ngân hàng vpbank đó chị vinh  
+Agent: vâng  
+Agent: dạ bên ngân hàng á thì hiện tại thì bên em có cấp cho mình một gói vay tính chấp á chị hôm trước thì bên ngân hàng bên em cũng có gọi rồi thì ba mươi lăm triệu em thấy mình cũng có quan tâm về khoản vay á thì bên em mới gọi lại cho em để tư vấn kỹ cho mình hơn khoảng này chị vân  
+Customer: như nào hả bạn dạ cái này thì nó đã được duyệt sẵn trên hệ thống rồi ha thì mình sẽ không cần phải thẩm định xét duyệt lại hồ sơ hình thức trả thì mình sẽ trả góp hàng tháng ha  
+Agent: alo alo dạ cái này thì kỳ hạn của nó sẽ là từ ba mươi sáu tới sáu mươi tháng là có nghĩa là từ ba tới năm năm á nếu chị chọn mấy năm  
+Customer: ngắn nhất ha ba sáu tháng ha  
+Agent: thế là như thế nào em chưa hiểu ý là nó sẽ trả góp và trả góp theo kỳ hạn thì ví dụ như trong trường hợp mà em tính cho mình ha ba mươi lăm triệu mình đóng trong vòng ba mươi sáu tháng  
+Agent: thì mỗi tháng mình sẽ góp cho bên em cả gốc và lãi là một triệu ba trăm chín mươi nghìn  
+Customer: lãi suất là bao nhiêu  
+Agent: trung bình là tầm một chấm hai đó chị  
+Agent: tương đương có nghĩa là ba mươi lăm triệu này một tháng chỉ mất khoảng bốn trăm hai chục ngàn tiền lãi  
+Customer: bây giờ phải làm như thế nào  
+Agent: dạ cái này thì mình sẽ đăng ký online trên cái vpbank email của mình á  
+Customer: như nào ạ đúng rồi bây giờ em hướng dẫn cho chị vinh luôn được không ạ  
+Agent: ừ  
+Agent: nam phương hướng dẫn là như thế nào  
+Agent: ý là bây giờ cái app của chị đúng không rồi em sẽ hướng dẫn mình mình tên là mình tự thao tác sau khi thao tác xong hết á thì đăng ký xong thì bên em sẽ duyệt cho mình sau khi duyệt xong thì em sẽ bên em sẽ gọi lại chốt các khoản vay được duyệt và giải ngân cho chị đó nó có nhiêu đó thôi  
+Agent: dạ bây giờ chị đang có tiện không em hướng dẫn cho mình luôn ha năm mười phút thôi ha  
+Customer: dạ dạ  
+Agent: vâng ý là chị không  
+Agent: biết rồi em chỉ cho chị cái này dễ lắm nên là ở trên app nó có sẵn hết rồi em chỉ hướng dẫn cho chị thôi không có cung cấp thông tin giấy tờ cho em hết đâu  
+Customer: a chị biết xài app đúng không  
+Agent: alo dạ thì đúng rồi trước giờ chị chưa có vay bên em mờ chị mở tài khoản từ năm hai không hai mươi mốt tới nay ở tp bank bắc giang đúng không mà chị chưa có vay bên em lần nào thì đâu chưa vay lần nào làm sao mà biết làm được  
+Agent: mình cũng chưa biết nữa  
+Agent: dạ thì em hướng dẫn cho anh nè bây giờ chị đăng nhập vào app đi từng bước từng bước nó dễ lắm  
+Customer: hic  
+Customer: cái vpbank new của chị á cái mà  
+Agent: nếu mà mình chuyển tiền thanh toán á chị  
+Customer: không biết không biết chuyển khoản  
+Agent: đi vào đi  
+Customer: vâng để em chỉ cho chị nhấn ở đâu vậy chị nhấn ở đây  
+Agent: em mờ tài khoản  
+Agent: số số cũ  
+Agent: dạ vậy chừng nào chồng chị mới về  
+Customer: khoảng nửa tiếng nữa  
+Agent: ok em có nhắn tin qua tin nhắn cho chị em tên đức á chị khi nào ông xã chị về chị nhắn lại cho em đi rồi em hướng dẫn cho làm  
+Customer: không biết không biết  
+Agent: vâng chiều nay việt nam thôi rồi rồi  
+Agent: ok có gì thì thì chị đã chồng chị về đi rồi em hướng dẫn cho đơn giản lắm cái này nó đã có sẵn ở trên app rồi  
+Customer: ừ cảm ơn bạn nhé tầm nửa tiếng nữa  
+Agent: dạ có gì chị về chị nhắn lại cho em á thì tầm khoảng mười giờ rưỡi em gọi lại cho chị ha  
+Customer: dạ đúng rồi  
+Agent: fpt  
+Agent: dạ dạ  
+Agent: sao chị chị nói lại giúp em  
+Agent: anh là chồng  
+Agent: mình có nhà chồng về không được gọi nhắn tin khuyến mại ok ok ok ok  
+Customer: vâng ạ  
+Agent: dạ

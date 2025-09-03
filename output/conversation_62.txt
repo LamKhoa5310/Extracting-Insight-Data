@@ -1,0 +1,89 @@
+Agent: dạ dạ em gọi anh qua bên này  
+Customer: ừ  
+Customer: alo  
+Agent: alo  
+Agent: rồi anh vào lại trên cái app vào lại trên cái app anh điện lại cho em cái chỗ mà  
+Agent: dạ có  
+Agent: rồi anh chọn cho em cái chỗ hình thức là một trăm phần trăm online á  
+Agent: tối đa hai mươi tám triệu mấy em  
+Agent: dạ  
+Customer: ủa hình thức  
+Customer: của anh trên trên cái màn hình của anh nó đang là bao nhiêu  
+Customer: một cái hạn mức tối đa là hai tám triệu ba trăm  
+Customer: đăng ký một trăm phần trăm online à  
+Customer: ba triệu wifi  
+Customer: chị gái  
+Customer: còn cái bên dưới nó đẩy bốn ba hả anh  
+Customer: hai tám  
+Agent: à dạ rồi vậy anh chọn theo cái trên cái online á  
+Agent: dạ  
+Agent: chợ online  
+Agent: rồi anh bảo  
+Agent: xong rồi anh bấm đồng ý trước anh đồng ý  
+Agent: rồi rồi nó vô phần thông tin sản phẩm á ở trên cái chỗ mà thời hạn vay á anh sửa lại về cho em là ba mươi sáu tháng ạ ok  
+Agent: dạ thời hạn là ba sáu tháng rồi xong rồi đến  
+Agent: chỗ mà thu nhập có thu nhập thì anh điền cho em đâu đó khoảng một trăm triệu đi  
+Customer: xê bốn trả góp ấy hả không không  
+Agent: cái chỗ thu nhập cảnh anh nhìn qua bên đó để nguồn trả nợ tương đương với thu nhập anh điện cho em cao cao một trăm năm mươi triệu luôn cũng được nha tại vì giờ mình đang có gói kia  
+Agent: ờ dạ  
+Agent: rồi xong rồi cái chỗ mà lãi suất giải ngân linh hoạt không tham gia anh chọn trên  
+Agent: không tham gia  
+Agent: ừ dạ không  
+Agent: tham gia  
+Agent: vâng vâng ạ xong tiếp tục thì nó sẽ chạy sang còn thông tin cá nhân ấy thì cái căn cước của anh là nó có hiển thị sẵn rồi ngày cấp cũng có sẵn rồi giờ anh chỉ chọn trên chỗ nơi cấp thôi  
+Agent: vâng vâng  
+Agent: nơi cấp  
+Agent: nơi cấp cho mình địa chỉ anh là nghệ an  
+Agent: vâng ạ ok rồi sao đấy  
+Agent: địa chỉ anh hỏi cái ô mà địa chỉ thường trú và địa chỉ hiện tại á thì có cái phần thành phố huyện xã anh cũng nhập lại luôn là nghệ an  
+Agent: họ thanh chưa thanh dương á  
+Agent: dạ  
+Agent: vâng ạ địa chỉ hiện tại  
+Agent: dạ địa chỉ hiện tại  
+Agent: cũng tương tự luôn anh cũng để nghệ an thanh chương dương  
+Agent: ừ tích vào địa chỉ hiện tại trùng với địa chỉ thường trú ạ được anh tích vào đó cũng được anh nhưng mà anh tích xong á anh xem có cái chỗ cái chỗ mà thành phố huyện xã nó có hiện lên không nha không  
+Customer: hiện tại bây giờ nó vẫn đang hiện lên địa chỉ chi tiết là ép một hồng giang huyện lục ngạn bắc giang à  
+Agent: à nếu mà anh tích vào cái ô mà ô và địa chỉ thường trú trùng với địa chỉ hiện tại của ta  
+Agent: thì cái chỗ đó là anh phải anh xem anh kích hoạt anh xem cái chỗ bên dưới nó có hiện lên đâu nha cái thành phố huyện xã có gì anh lên đóng  
+Agent: dạ rồi nếu mà huyện nên anh cứ giữ nguyên như vậy là được ạ  
+Agent: dạ ý là mình tích vào cái ô mà địa chỉ thường trú trùng với địa chỉ hiện tại ok ok  
+Agent: rồi ok xong rồi thì ở trên cái cái chỗ mà tình trạng hôn nhân và anh cứ chọn độc thân trước nha  
+Agent: à dạ rồi dạ rồi nó sẽ có thông tin liên hệ một và người liên hệ hai á anh điền cho em hai số người thân  
+Agent: kỳ nha  
+Agent: dạ ba mẹ anh chị em cũng được cái này bên em cũng không có gọi điện xanh  
+Agent: alo  
+Agent: ạ  
+Agent: ạ  
+Agent: ạ  
+Agent: alo ừ  
+Agent: thế giới thiệu  
+Agent: rồi anh nhập cho em cái mã là ba tám năm ba chín ạ  
+Agent: cái gì alo hay là kêu con bé  
+Agent: chi ạ đau quá anh đào á huyện bình thường  
+Agent: đúng rồi đúng rồi cái chỗ bắt buộc ạ ba tám năm ba chín  
+Agent: ba tám năm ba chín dạ đúng  
+Agent: đúng không thì nó sẽ hiện họ tên em đóng chị ạ  
+Agent: dạ rồi xong rồi anh kéo xuống dưới anh tích cái ô mà trường hợp khách hàng đồng ý  
+Agent: rồi tiếp tục à dạ vâng ạ tiếp tục  
+Agent: rồi xong rồi nó ra cái chỗ mà bảo hiểm khoản vay á anh  
+Agent: kéo xuống dưới cùng á anh tích cho em cái chỗ mà cam kết của bên mua bảo hiểm á  
+Agent: dạ dạ  
+Agent: cái này nó  
+Agent: anh thấy nó hiện anh thấy nó có hiện lên để kiểm tra bảo hiểm hay là nó không cho qua shop  
+Agent: có  
+Agent: rồi tiếp tục  
+Agent: rồi rồi tiếp tục  
+Agent: nó ra cái bảng xác nhận đúng không ạ nó ra cái trang xác nhận  
+Agent: anh dạ anh dò lại giúp em một chút ở trên cái trang á cái thời gian là ba sáu tháng đúng không ạ  
+Agent: rồi ok xong rồi anh kéo xuống dưới anh tích vào cái ô mà tôi đã đọc và hiểu nội dung trên app  
+Agent: dạ xong mình bấm tiếp tục  
+Agent: rồi điện lại cho em cái mã pin với lại xác nhận giao dịch đó anh  
+Agent: ạ ok thành công  
+Agent: à cái này mình đợi hệ thống bên em duyệt thông tin một chút nha  
+Agent: à được rồi  
+Agent: đúng rồi mình ý là mình điền thông tin xong rồi bây giờ  
+Agent: mình sẽ đợi hệ thống nó phê duyệt khoản vay với lại nếu mà hồ sơ của anh được duyệt thì sẽ có thông báo qua sms là khoản vay được duyệt xong em gọi lại em xác nhận lại thông tin một lần em trao đổi  
+Agent: tại vì những cái khoản thanh toán và phí này kia xong rồi thì nếu mà anh thấy ok thì mình vào xác nhận giải ngân về liền luôn  
+Agent: ok dạ dạ  
+Agent: rồi vậy anh đợi em khoảng năm mười phút nha em kiểm tra lại có gì em báo nha  
+Agent: dạ dạ dạ vậy em xin phép ngắt cuộc gọi trước nha dạ

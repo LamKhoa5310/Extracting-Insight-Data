@@ -1,0 +1,11 @@
+Customer: alo ạ anh trường đã nghe máy hả anh dạ đúng rồi  
+Agent: vâng  
+Agent: vâng ạ em gọi cho anh ở bên ngân hàng việt nam thịnh vượng vpbank á  
+Agent: dạ vâng trong tháng này thì ngân hàng em đang có chương trình mời anh đăng ký vay vốn tín chấp nha  
+Agent: không biết là anh có nhận được thông tin này chương trình này chưa ạ  
+Customer: à dạ rồi nhưng mà anh không có muốn tham gia á chị  
+Agent: à để thời gian tới có quan tâm anh báo bên em hỗ trợ tư vấn thêm nhé  
+Customer: số này luôn hay sao chị  
+Agent: nhắn cho anh cái số cá nhân được không tại vì số này em gọi lại thì nó cũng hơi khó nói số tổng đài á  
+Customer: vâng có gì chị nhắn qua gì dạ vâng em gửi thông tin thì anh báo lại cho em ạ rồi cám ơn  
+Agent: em chào chị ạ dạ em chào anh ạ

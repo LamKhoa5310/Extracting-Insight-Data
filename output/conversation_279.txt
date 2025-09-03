@@ -1,0 +1,111 @@
+Customer: alo  
+Agent: dạ alo chị thúy ạ em đang gọi cho chị bên hội sở vpbank mình chị thúy rồi  
+Customer: alo gì có giải ngân cho chị được cái khoản vay này trên cái agribank này cho chị chưa  
+Agent: alo chị nghe được không chị thúy  
+Customer: alo alo  
+Agent: à chị nghe em nói rõ không ạ tự nhiên nó bị mất tín hiệu của bên chị á  
+Customer: dạ tức là bên vpbank mình là chị có một cái tài khoản và chị dùng chị giao dịch thường xuyên trên cái tài khoản của mình từ tháng năm hai nghìn hai hai á  
+Agent: khoảng chị dùng theo số điện thoại  
+Customer: dạ thì trên cái tài khoản này chị giao dịch á thì ngân hàng đã thấy được cái lịch sử tín dụng của mình rất là tốt đó là cái khả năng tài chính mình rất là tốt á chị thì đầu tháng  
+Agent: năm vừa rồi là gì cho chị một cái khoản vay là được một trăm tư tức là một trăm bốn mươi triệu á và  
+Customer: mình không có cần phải thẩm định bổ sung hồ sơ tức là mình lấy khoản vay này là em duyệt hồ sơ trực tiếp ở trên app á là mình được giải ngân luôn chị thúy ạ  
+Agent: à sao đợt này cái lãi suất mình nó rẻ và không có cần phải thẩm định làm hồ sơ á chị không lấy bổ sung thêm cái vốn để mình kinh doanh hoặc là chị có công việc chị dùng thêm  
+Customer: ờ  
+Agent: chị con chưa có kế hoạch gì để chị dự định chị bổ sung hay sao em thấy đợt này lãi suất nó rất là rẻ  
+Customer: một trăm tư  
+Agent: một trăm bốn mươi triệu á chị  
+Customer: và mình trả góp hàng tháng  
+Agent: cái khoản vay này là mình sẽ được trả góp  
+Customer: tháng vừa gốc vừa lãi khoản vay đó chị thúy  
+Agent: hàng tháng nhiêu  
+Customer: dạ ví dụ như đối với trường hợp các khoản vay này của chị một trăm ha thì  
+Agent: mỗi tháng chị đóng tầm khoảng ba triệu chín bốn triệu á chị  
+Customer: mình cứ nói làm sao vàng nhiêu  
+Agent: nếu vay một trăm triệu vay được một trăm triệu chứ không phải là trên app vpbank email của chị là nó hỗ trợ cho chị được một trăm triệu á trên ứng dụng ngân hàng mình á  
+Customer: một trăm triệu  
+Agent: mình trả lời có lợi  
+Customer: đóng vừa gốc vừa lãi luôn chị chị vay cái này là chị đóng vừa gốc vừa lãi hàng tháng luôn nha  
+Agent: dạ mỗi tháng chị đóng là ba triệu chín bảy lăm ngàn á  
+Customer: tính của mình lại có chừng nào mình đóng tới chừng nào về cái thời gian mình đóng là ba sáu tháng đó chị  
+Agent: tức là mình sẽ có thời gian là ba dạ ba năm  
+Customer: ba năm này thì mình tất toán lúc nào cũng được ví dụ  
+Agent: bây giờ chị cần bốn chị vay nhưng mà sau ba tháng sáu tháng mình có tiền thì mình có thể tất toán lúc nào cũng được chị  
+Customer: dạ  
+Agent: dạ cho nên cái gói này nó rất là phù hợp với mình  
+Customer: bây giờ chị ngân hàng mình lên ngân hàng mình xã hả  
+Agent: dạ không cái cái app vpbank email của mình á  
+Customer: ra chi nhánh cũng được nhưng mà trên cái app vpbank email của mình á cái app mà chị chuyển khoản chuyển tiền online á là chị đã dùng được rồi đúng không nó gọi là cái băng cái internet banking á là chị dùng được rồi đúng ạ  
+Agent: dạ thì trên cái app này nè là em đã cập nhật hồ sơ xong hết trên này rồi  
+Customer: dành cho những khách hàng mà thay vì ở xa chi nhánh không có ghé chi nhánh mình được hoặc là chị đi làm chị bận không có thời gian chị ra chi nhánh á thì em  
+Agent: cập nhật cái hồ sơ này cho mình luôn chị vào chị kiểm tra lại hồ sơ đầy đủ hết rồi thì em cho mình giải ngân thôi mình không có cần phải thẩm định phê duyệt qua người nhà chị thúy  
+Customer: à à có gì  
+Agent: số này có gì chị cần chị  
+Customer: thì chị điện lại em nha dạ  
+Agent: sao đợt này cái lãi suất nó rẻ với lại mình không làm hồ sơ nè chị sao chị không lấy luôn đi để nó  
+Customer: và cái chương trình là mình phải sao kê bảng lương rồi  
+Agent: để mai đi  
+Customer: ừ  
+Agent: đi ngoài đường à buổi chiều khoảng mấy giờ chị về em gọi lại em hỗ trợ cho chị còn giải ngân thì chắc phải qua ngày mai vì chiều khoảng bốn giờ là bên hội sở đang nghỉ rồi  
+Customer: về chị vẫn dùng zalo số này luôn đúng không hay là chỉ có đổi thông tin zalo gì không  
+Agent: số này luôn dạ vậy em giang vpbank em vừa gửi qua cho mình á chị thúy kết bạn với em rồi ngày mai khoảng mấy giờ chị nghe được máy  
+Customer: mời khoảng  
+Agent: tám giờ đi dạ  
+Customer: xóm robot hội sở chưa làm đâu chị phải làm tám rưỡi hội sở làm tám rưỡi mới làm đi chín giờ đi dạ được khoảng chín giờ em hỗ trợ mà trước khi mình hỗ trợ là chị có thắc mắc thêm khoản vay này nữa không chị hỏi đi ạ chị có thắc mắc gì em hướng dẫn  
+Agent: dạ biết rồi vậy đi  
+Customer: cũng có nói với chị à dạ nhưng mà đợt trước mình chưa cần thơ đúng không đúng rồi đúng rồi  
+Agent: ừ  
+Customer: rồi rồi  
+Agent: làm nha  
+Customer: ừ  
+Agent: ừ  
+Customer: nha chị nếu mà về  
+Agent: nhưng mà cái gói này chị lấy được nè bởi vì cái chương trình này là dành cho khách hàng ưu tiên với lại cán bộ công nhân viên ngân hàng á cho nên  
+Customer: cái lãi suất nó rẻ chứ bình thường chỗ vay theo bảng lương hiện tại lãi suất nó tăng như vàng vậy đó  
+Agent: một trăm một trăm rồi em trai  
+Customer: ba năm tính lãi bao nhiêu tháng tổng tổng lãi nhiều vậy  
+Agent: dạ đúng  
+Customer: ví dụ như cái của một trăm triệu này đúng không  
+Agent: tính ra trung bình lãi của chị á là  
+Customer: à một triệu mốt chín tám ngàn một tháng mình cho nó là khoảng một triệu hai một tháng rồi  
+Agent: thì lãi trung bình một năm của một trăm triệu là khoảng mười bốn triệu chị  
+Customer: khoảng mười bốn triệu tiền lãi là một triệu hai một tháng một tháng  
+Agent: triệu hai  
+Customer: dạ trung bình một tháng một triệu hai tiền lãi  
+Agent: là em hỏi để em biết em hỗ trợ cho mình thôi nha em hỏi để em hỗ trợ cho chị thôi giống như là hiện tại là chị định lấy cái số vốn vay này là chị về chị làm cái gì  
+Customer: vậy hả dạ bỏ  
+Agent: số tài khoản đó rồi bên  
+Customer: để dành mình trăm thôi chứ thiếu hụt mình lấy phần trăm thôi chứ  
+Agent: có nghĩa là chị bổ sung cái bốn đó chị kinh doanh đúng không nói chung là chị kinh doanh ở nhà chứ chị không có đi làm hưởng lương cho tụi em đúng không ừ đúng  
+Customer: à à dạ dạ em biết rồi để em biết cái tính chất công việc của mình em hỗ trợ cho chị nó phù hợp á  
+Agent: dạ có nghĩa là chị bổ sung thêm cái vốn ví dụ như nhiều khi cái nguồn tiền nó chưa về thì mình lấy mình bổ sung do vậy đúng không để mình  
+Customer: wifi wifi đó chứ  
+Agent: đúng đúng đúng đúng rồi đúng rồi để đồng vốn bản vẽ mình mới vay chứ cao quá  
+Customer: ừ đúng em hiểu ý của chị ví dụ như đi làm công ăn lương hay nhiều khi mình kẹt tiền mình làm cái công việc cá nhân với  
+Agent: dạ  
+Customer: doanh nghiệp nha chị thì mình mua bán kinh doanh thì chị muốn đồng vốn nó rộng rãi ra để mình lấy hàng rồi mình nhập hàng cho nó dễ nhiều khi có đồng vốn cục thì nó khó khăn vậy thôi em em hiểu rồi dạ  
+Agent: nhưng mà cái khoản này chị lấy được nhé  
+Customer: gì một trăm triệu này nè  
+Agent: một trăm triệu này nè trung bình mỗi tháng chị đóng gốc lãi á nó chỉ có ba triệu chín em cho là ba triệu chín bảy lăm ngàn là chưa tới bốn triệu ha  
+Customer: như vậy là trung bình lãi của một tháng lãi nó tính trên dư nợ lại giảm dần ví dụ những cái kỳ đầu tiên á có thể cái tiền lãi của chị nó nhiều hơn một chút vì lý do lãi nó tính trên một trăm triệu ban đầu của mình thì nó sẽ nhiều những cái kỳ đầu tiên  
+Agent: những tháng tiếp theo thì cái lãi của chị nó sẽ giảm dần xuống vì cái lãi nó giảm bớt đi á nhưng cái số tiền hàng tháng chị đóng nó vẫn là ba triệu chín bảy lăm ngàn này  
+Customer: thì em nói với chị rằng là nếu một trăm triệu triệu này về ha chị lấy bốn chị kinh doanh làm ăn đi thì một tháng ít ra là chị vẫn dư ra hơn bốn triệu sáu tháng  
+Agent: coi như vậy một trăm triệu mà một tháng chị phải kiếm dư ra hơn bốn triệu  
+Customer: chắc chắn là như vậy vì cái lãi  
+Agent: của mình nó rẻ thế cho nên chị  
+Customer: mạnh dạng chị lấy với lại cái thứ hai á tiền thì nó hay lĩnh tiền lắm thật thật sự mình không phải tinh nữa tiền đang định tiền lắm cái vốn của mình nó nhiều quá cái vốn của chị nó mạnh á mình kinh doanh mua bán gì nó cũng dễ nói thật  
+Agent: và chị há dạ còn cái vốn nó ít thì mình thấy nó hơi hơi bị eo hẹp thôi nhiều khi mình muốn nhập hàng cho nó nhiều một chút mình không dám nhập nha chị  
+Customer: cái gói này là được vì cái gói này là hỗ trợ cho khách hàng kinh doanh đó chị cho nên  
+Agent: với lãi suất nó nhẹ nè dạ  
+Customer: à để có gì chị coi chị tính lại có gì chị mai có gì chị  
+Agent: còn giải ngân là giải ngân trực tiếp ở trên cái app gmail chị luôn thay vì ví dụ như bây giờ chị làm chủ doanh nghiệp nè mà yêu cầu chị sao kê lương thì chị không thể chị sao kê được hết á tại vì lương của chị đâu có chuyển khoản cho nên  
+Customer: mà nếu như hình thức của chị bây giờ vay đi mà làm theo cán bộ công nhân viên cho tụi em thì tháng tới tháng có lương chứ còn chị kinh doanh ở nhà nhiều khi cái thu nhập của chị nhiều hơn tụi em luôn nhưng mà mình không có chứng minh bằng qua cái  
+Agent: giấy tờ được đúng không ạ cho nên là  
+Customer: nếu trong trường hợp mà nó hết cái chương trình ưu tiên này nè nó chuyển qua các chương trình sao kê lương thì chị rất là khó vay nó khó vay ở chỗ là chị không có chứng minh được cái nguồn thu nhập của chị á chứ không gì hết đúng rồi đó còn trong quá  
+Agent: chương trình này nó đang dành riêng cho khách hàng là doanh nghiệp những khách hàng mình kinh doanh ở nhà chứ không phải là công ty gì hết á  
+Customer: cái gói này là chị lấy á nó mới dễ nó không có thẩm định nó không có bị hồ sơ chứ còn bây giờ chị vay theo hình thức doanh nghiệp là kể cả cán bộ công nhân viên thì cũng phải xuống tận nơi để thẩm định thực địa đúng cái cửa hàng chị có mua bán hay không ông dân còn chương trình này khách hàng thì bỏ qua những cái bước này luôn cho nên là chị không có bốn trăm đồng hồ sơ vài ba triệu gì đó nó cứ duyệt auto như vậy nó trừ bảo hiểm khoản vay  
+Agent: rồi còn chị nhận đầy đủ của mình thôi chứ mình không có phải đóng phí và hồ sơ gì cả ha chị chị thúy nha cho nên  
+Customer: cái gói này á chị vay nó rất là tốt đó chị lấy đi bổ sung cái vốn  
+Agent: à dạ rồi vậy ha chị đi ạ dạ  
+Customer: dạ em có kết bạn zalo với mình á chị lưu lại zalo của em  
+Agent: dạ  
+Customer: dạ dạ kết bạn zalo với em rồi mai em hỗ trợ lại cho chị chị lấy thôi ạ dạ dạ dạ

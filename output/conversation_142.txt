@@ -1,0 +1,89 @@
+Customer: alo à em chào anh ạ em đang gọi cho anh từ bên ngân hàng vpbank ạ trong tháng thì ngân hàng cà phê duyệt cho anh cái khoản vay tín chấp á không biết anh có nhu cầu vay bốn mấy  
+Agent: vâng vâng  
+Agent: đây nè em đọc lại thông tin cho anh nhé  
+Customer: rồi anh chờ em một chút để em nhập bàn tính em đọc lại thông tin cho anh  
+Agent: a có thế chấp ạ vâng cái khoản này là khoảng không phần hành chính sách trang thế chấp tài sản  
+Customer: có ừ  
+Agent: vâng thế anh chờ em một chút để em nhập cái bản tính em đặt lên thanh nhé  
+Customer: alo ạ  
+Agent: alo chào em nhé  
+Agent: khoản vay này của anh thì được vay là một trăm triệu này kỳ hạn vay là năm mươi bẩy tháng lãi suất là hai tám phần trăm một năm  
+Agent: theo dư nợ gốc giảm dần anh ạ  
+Customer: hai tám phần trăm  
+Agent: cho nên để em tính luôn cho anh nhá  
+Agent: một trăm triệu vay trong vòng năm bẩy tháng này  
+Agent: ngách hai tám phần trăm  
+Agent: mỗi tháng cần thanh toán cho ngân hàng là ba triệu một trăm chín mươi nghìn nếu mà anh vay anh ạ  
+Agent: à cái này thì thực ra là nó hỗ trợ cái khoản vay trước của anh thôi chắc là khoản vay trước anh có vay tại ngân hàng đúng không ạ  
+Customer: trước anh vay hai trăm triệu của ngân hàng đây vâng  
+Agent: chờ em chút em kiểm tra lại cho anh nhé  
+Customer: à anh trả xong rồi đấy xong rồi  
+Agent: đúng ạ à anh trả xong rồi  
+Customer: alo vâng ạ  
+Agent: không nếu mà anh hỏi là nếu mà có tín chấp shop của mình có cái tài sản  
+Agent: thì có vẻ nhiều không  
+Agent: bao nhiêu phần trăm  
+Agent: chẳng hạn như là anh  
+Agent: ngoài tín chấp không phải thế chấp đúng không ờ ờ  
+Customer: rồi  
+Agent: muốn có tài sản thế chấp thì  
+Agent: thế chấp thì nó còn tùy lắm anh ạ  
+Agent: chắc chắn là lãi suất nó sẽ rẻ khoản này sao dao động  
+Agent: từ khoảng tầm mười phần trăm cho đến khoảng tầm trung bình lãi cho mình tầm khoảng mười mười đến mười lăm phần trăm thôi mười đến mười ba phần trăm đổ lại thôi đấy nói chung là  
+Agent: còn phụ thuộc vào tài sản của anh xem là định giá tài khoản là bao nhiêu tiền anh mới vay được  
+Agent: anh đang mua đất  
+Agent: ví dụ anh có nhà sổ đỏ  
+Agent: cái này thì nói chung là có vay bên bộ phận nếu mà anh muốn vay thế chấp tài sản ấy thì anh sẽ phải ra quầy sau đó thì anh báo với các bạn ấy thì các bạn sẽ cường thẩm định  
+Agent: để hỗ trợ dạ ví dụ  
+Agent: anh vay tín chấp này có bảo hiểm bảo hiếc có nhiều tiền không  
+Customer: không được toàn bảo hiểm nhiều lắm có chưa  
+Agent: bởi vì là tính chất ra là  
+Agent: anh vay thế chấp thì nó cũng có phát sinh cái phí bảo hiểm thôi còn thế này  
+Agent: tính chất mà em tư vấn cho anh khoảng một trăm triệu này thì anh sẽ có phát sinh thêm phí bảo hiểm khoản vay đấy phí bảo hiểm  
+Agent: nó sẽ kéo dài trong vòng năm mươi bẩy tháng anh vay thì phí bảo hiểm này rất là bảy triệu sáu thực nhận của anh sẽ là chín mươi hai triệu bốn trăm nghìn  
+Customer: nhiều thế  
+Agent: nói chung là vay thủ tục  
+Agent: chào em thủ tục thì  
+Agent: điền hồ sơ trực tiếp trên cái ứng dụng eahleo của anh ấy tầm khoản vay anh  
+Agent: rồi đấy nếu mà hồ sơ khi mà anh điền xong hồ sơ nha hồ sơ sẽ có mười phút được phê duyệt nếu mà anh đủ điều kiện để vay á thì ngân hàng sẽ hỗ trợ anh giải ngân nhận tiền luôn đọc  
+Agent: nói chung là tư vấn sẽ đọc lại thông tin cho anh anh đồng ý hỗ trợ anh giải ngân nhận tiền luôn ạ  
+Customer: ừ  
+Customer: ừ vào vào chỗ nào nhở khoảng vay vào trong khoản vay  
+Agent: ừ thì em hỗ trợ anh vào anh kiểm tra luôn nè  
+Agent: lúc sau thì lần sau mà anh có nhu cầu anh cứ vào để kiểm tra  
+Agent: bây giờ anh đăng nhập vào app em hướng dẫn nhé  
+Customer: vâng  
+Agent: rồi em chốt khoản vay cho anh  
+Customer: dạ  
+Customer: alo  
+Agent: alo  
+Agent: khoản vay được không  
+Customer: vâng ạ đăng ký khoản vay online  
+Customer: rồi sao nữa em là vay tiêu dùng không tài sản đảm bảo in ở ngay  
+Agent: vay tiêu  
+Agent: dùng ạ  
+Customer: vâng chiều ùm  
+Agent: không  
+Agent: đảm bảo vâng ạ ấn vào ngay ạ sau đó mình sẽ mất là hình thức vay đấy anh  
+Customer: ạ  
+Agent: đều là quý khách không thuộc đối tượng  
+Agent: anh đang dùng tài khoản của ai ạ  
+Customer: đường từ từ tháng một chút nhé  
+Agent: chị ơi vẫn chưa có banner vay hả chị  
+Customer: à anh ơi chưa có banner vay đâu  
+Agent: vẫn chưa có banner vay anh ạ  
+Customer: vâng vâng bây giờ em gọi em  
+Agent: anh đã chắc là tầm khoảng chiều em gọi hỗ trợ anh nhá  
+Agent: bây giờ nói chung mở mở  
+Agent: tức là sau khi nghỉ lễ bọn em sẽ chạy lại data của chương trình tháng năm thì hôm nay là ngày đầu tiên của tháng năm ấy nên là bây giờ vẫn đang chạy chương trình nên là hệ thống nó vẫn đang chưa update thành công ấy thì anh chờ em một chút nhá em sẽ gửi thông tin qua zalo cho anh nhá và khoản vay này thì lãi suất phí bảo hiểm cho anh để anh nắm rõ nha anh  
+Agent: em tên là quỳnh fe kết bạn zalo với anh nhá  
+Agent: có bạn nào gọi điện tới cho anh thì anh bảo là tất cả các bạn hỗ trợ rồi nhé  
+Customer: dạ vâng vâng ạ em cảm ơn nhé em chào anh ạ  
+Agent: ạ  
+Customer: alo  
+Agent: chị nghe zalo anh tên là trung quốc  
+Customer: nguyễn văn trung  
+Agent: dạ em thấy thông tin em vừa gửi lời mời kết bạn nhé mình xác nhận zalo giúp em quỳnh đúng không  
+Customer: dạ vâng vâng đúng rồi anh ạ hoặc là tí nữa em sẽ gửi anh các bước em có thể kiểm tra luôn nhé  
+Agent: vâng vâng ạ em cảm ơn em chào anh ạ  
+Customer: vâng

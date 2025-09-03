@@ -1,0 +1,32 @@
+Customer: alo alo  
+Agent: dạ vâng chị hồng nghe máy ạ ờ đúng  
+Customer: đúng rồi em  
+Agent: kim oanh ạ xin phép gọi cho chị từ bên vpbank ngân hàng việt nam thịnh vượng  
+Agent: à thì bên em có hỗ trợ  
+Agent: và hạn mức vay mượn thêm mười sáu một trăm sáu lăm triệu thì chị có nhu cầu dùng vô nữa không ạ  
+Customer: một trăm sáu mươi lăm triệu á hả dạ đúng rồi vay vốn tín chấp chị ạ  
+Agent: tính cấp lại giùm chị đâu có còn cái gì nữa đâu chị vay  
+Agent: tím cấp nghĩa là dựa trên uy tín của chị với ngân hàng bên em có nghĩa là chị vay thế chấp ngân hàng bên em và vay tín chấp cái khoảng chín mươi triệu rồi thì dựa vào lịch sử chi trả của mình và giao dịch tài khoản của chị nên là bên em cấp thêm với hạn mức là một trăm sáu lăm triệu chị ạ  
+Agent: lãi suất nó làm sao em à chị giữ máy giúp em một xíu nha em kiểm tra cho mình với cái lãi suất  
+Agent: dạ vâng chị giữ máy giúp em tầm khoảng ba mươi giây  
+Customer: dạ dạ  
+Customer: vâng  
+Agent: à đây ạ  
+Agent: một trăm sáu lăm triệu này thì bên em đang hỗ trợ chị cái lãi suất tính theo dư nợ giảm dần là hai lăm phần trăm trên năm có nghĩa là nó thấp hơn cái khoảng chín mươi triệu chị đã vay ngân hàng bên em với ạ à mười lăm  
+Customer: không phải hai mươi lăm phần trăm một năm á hả dạ đúng rồi vậy là một  
+Agent: một một tháng là hai chấm năm hả hai trăm mấy hả chị để em tính cho  
+Agent: hai mươi lăm phần trăm trên lâm thì là một tháng tính theo lãi suất phẳng theo tháng sẽ là một chấm hai phần trăm lãi suất phạt theo tháng  
+Customer: ờ  
+Agent: cũng ngang ngửa với cái cái cái kia rồi dạ thì là cái khoản  
+Agent: cũ của chị em đang thấy nó đang hai mươi lăm chấm tám nè chị  
+Agent: ba chín triệu ấy còn các khoản thế chấp thấp nên là không ủa cái này nó có bị mua bảo hiểm không có chứ ạ  
+Agent: dạ khi mà chị vay ngân hàng bên em thì nó đều có cái phí bảo hiểm tương ứng với số tiền và thời hạn chị vay  
+Customer: vâng  
+Agent: chẳng hạn ví dụ như là cái khoản một trăm sáu lăm triệu này bên em sẽ tính cho mình  
+Agent: bảo hiểm trừ một lần cho cái khoảng thời gian chị vay là ba mươi sáu tháng  
+Agent: thì nó sẽ tầm khoảng là ba phẩy mười hai bảy triệu chín trăm hai mươi nghìn ạ  
+Customer: vâng vâng  
+Customer: à rồi chị cám ơn em để chị suy nghĩ thêm ha à vâng thế  
+Agent: dạ dạ cá nhân xong rồi có gì chị cứ cân nhắc chị báo lại giúp em  
+Customer: dạ rồi cám ơn  
+Customer: dạ em chào chị

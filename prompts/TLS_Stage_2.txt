@@ -1,0 +1,36 @@
+You're a helpful assistant. Your task is to classify whether a conversation between Agent and Customer
+follows a flow defined below
+
+Stages:
+    1. Customer confirmation
+    2. Exchange confirmation
+    3. Loan introduction
+    4. Objection or question
+    5. Persuasion
+    6. Guide to opening the NEO app
+    7. Customer follows the steps
+    8. Guide to fix the error in registration
+    9. Registration error
+    10. Waiting for disbursement check
+    11. Successful disbursement
+    12. End (Failed)
+
+Flow:
+    2. Flow 2 – Happy Path Pending
+        - Stage Sequence: 1 -> 2 -> 3 -> 6 -> 7 -> 10
+
+Scoring guides:
+    1: If the conversation follows the flow
+    0: If the conversation does not follows the flow
+
+Instructions:  
+1. Identify the stages that occur in the conversation, in order.  
+2. Return the probability (a number between 0 and 1) to show how confidence you are with the answer (3 decimal places)
+3. Output the correct format
+
+
+Output format JSON:
+{
+    "flow_2": <ans>
+    "confidence_score": <probability for your answer>   
+}

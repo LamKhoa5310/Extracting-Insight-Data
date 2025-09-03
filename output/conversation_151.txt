@@ -1,0 +1,10 @@
+Agent: alo chào anh hà em long của vpbank ạ  
+Customer: nhắn cho anh nhé  
+Agent: anh tiện chưa  
+Customer: bây giờ em nói nhanh  
+Customer: không  
+Agent: không cái này đăng ký anh thấy anh đăng ký trên hồ sơ hệ thống bên em hai ba lần rồi đấy  
+Customer: thôn agribank ý  
+Agent: ừ rồi bây giờ anh anh có đăng ký được không hay là để tí nữa  
+Customer: cho hỏi tí nữa khoảng tầm mười giờ em nhá  
+Agent: rồi ok tại vì bây giờ điện cho

@@ -1,0 +1,52 @@
+Customer: alo alo anh đức ơi em cường nè anh đức  
+Agent: rồi rồi rồi cái bộ hồ sơ trên hệ thống hôm qua bị hủy rồi anh giờ em hướng dẫn anh vô làm lại nhé  
+Agent: dạ rồi à bây giờ anh mở loa ngoài lên giúp em ha thì tiện cho việc mẹ hướng dẫn anh á  
+Agent: dạ rồi ạ alo trong app chưa anh hả  
+Customer: ừ anh nghe đây  
+Agent: chạy qua đây rồi anh vào lại một khoản vay nha  
+Agent: rồi sau đó là anh bấm vào mở khoản vay online nè  
+Customer: đăng ký online  
+Customer: đúng không sao online  
+Agent: đúng rồi một trăm phần trăm online anh tới một trăm online được đúng không  
+Agent: dạ đúng rồi đồng ý rồi sau đó sẽ vô cái chỗ mà đăng ký vay vốn đúng không nó có để cho mình cái hạn mức là mười  
+Agent: sáu triệu á anh  
+Customer: rồi rồi thời hạn đây đến hai bốn ạ dạ đúng rồi anh đổ xuống thành hai bốn ạ  
+Customer: rồi sau đó anh muốn vô tầm khoảng một triệu năm mươi  
+Customer: triệu ạ thu nhập từ lương năm mươi triệu  
+Agent: đúng không dạ đúng rồi không tham gia tiếp tục  
+Agent: a rồi tới nơi cấp căn cước công dân thì hiện tại mình đang sử dụng cái căn cước check đúng không anh ha  
+Customer: dạ trạch  
+Agent: dạ cục cảnh sát quản lý hành chính về trật tự xã hội ạ  
+Customer: alo  
+Agent: a rồi tình trạng hôn nhân  
+Customer: đó thì anh thấy là độc thân nha ok  
+Customer: alo  
+Agent: sau đó anh điền thông tin người về liên hệ một vài thông tin người liên hệ hai hộ giúp em nha  
+Customer: a thế số hai một người có được không  
+Agent: cái này cái này là mở khoản vay đó anh nên là mình phải để hai người đó anh còn ví dụ như anh a anh làm thẻ anh mở thẻ thì để một người được ạ còn cái này khoản vay là phải hai người anh ơi  
+Agent: hai hai người này là vẫn phải có  
+Agent: mình gọi đến xác thực à không không không đâu anh hiện tại thì ngân hàng sẽ không gọi xác thực đâu khoảng năm phút thôi là duyệt giống như hôm qua vậy đó anh thì sao  
+Agent: khi mà duyệt thì cần phải anh vô xác nhận giải ngân nữa  
+Customer: a tới cái khúc mà  
+Customer: mã người giới thiệu chưa anh ha  
+Agent: đợi chị đợi chị dạ dạ  
+Customer: alo  
+Agent: a chỗ thế giới thiệu  
+Agent: nào bắt buộc đây ạ dạ chỗ bắt buộc đó để là bốn chín tám hai hai giúp em nha bốn bao nhiêu hai hai bốn  
+Customer: chín tám hai hai ạ  
+Agent: tôi đồng ý ạ  
+Agent: dạ đúng rồi tôi đồng ý anh ơi xe quốc anh cũng để bốn chín tám hai hai giúp em nha  
+Customer: số nào bốn  
+Agent: viettel post á ngay chỗ dưới mã no ở đó anh  
+Customer: alo  
+Customer: không mua bảo hiểm có sao bảo hiểm  
+Agent: hay là bảo hiểm này lắp bắt buộc phải có anh tại vì em em giải thích cho anh hiểu nha thì trước đây anh đi vay thì anh cũng biết về cái bảo hiểm này rồi đúng không  
+Agent: thì cái này là giống như cái cam kết đảm bảo của anh với ngân hàng để mà tránh cái tình trạng rủi ro đó anh dạ  
+Customer: à là anh nộp hồ sơ rồi đúng không  
+Agent: dạ rồi để em xem lại cái hồ sơ dạ rồi em thấy cái hồ sơ của anh trên hệ thống nè  
+Customer: vâng tất cả hay sao  
+Agent: dạ cái này khoảng tầm mười phút mười phút sau hệ thống xác thực thì em gọi lại cho anh rồi em hướng dẫn anh vào trong app mình xác nhận giải ngân luôn nha với lại là chọn chọn cái ngày mà mình giải ngân á anh  
+Customer: hả chị  
+Agent: ý là chọn cái ngày mà mình thanh toán anh  
+Agent: dạ đúng rồi thì có gì lát nữa thì em gọi lại cho anh khi mà hồ sơ mình được duyệt á thì em gọi lại cho anh rồi hướng dẫn anh vào trong app để mà mình xác nhận giải ngân á  
+Customer: dạ rồi em chào anh ạ

@@ -1,0 +1,34 @@
+Customer: alo dạ alo cho em hỏi đây phải số điện thoại anh lợi không ạ đúng rồi vâng  
+Agent: chào anh em là quỳnh xin phép gọi cho anh từ bên ngân hàng vpbank nhé hiện tại ngân hàng hay duyệt đến anh khoản vay tiêu dùng là năm sáu triệu không biết mình có nhu cầu vay vốn đúng không anh là như nào  
+Customer: sao vậy  
+Agent: dạ hiện tại ngân hàng agribank ấy có dựa vào lịch sử giao dịch của mình ở bên tài khoản ngân hàng  
+Agent: à thì phê duyệt đến anh khoản vay tiêu dùng là năm sáu triệu mà không cần phải chứng minh hồ sơ tài chính anh ạ  
+Agent: vâng thì không biết thời điểm này mình có nhu cầu vay thêm bốn không anh  
+Customer: thủ tục như nào nhở  
+Agent: nếu mà anh dùng agribank thì anh chỉ cần xác nhận ở trên đấy thôi  
+Agent: vpbank bên em anh có dùng không  
+Customer: vpbank nhở vâng  
+Customer: agribank  
+Agent: ừ cái ứng dụng của ngân hàng vpbank á anh anh có dùng  
+Customer: không  
+Customer: ừ  
+Agent: thực ra nhắn tin qua zalo xem nào  
+Agent: nhưng mà cái ứng dụng của ngân hàng agribank anh có dùng không  
+Customer: chưa hiểu cái đấy là như nào cả  
+Agent: tức là mỗi ngân hàng thì sẽ có mỗi cái cái app để chuyển tiền đấy anh  
+Agent: vâng thì anh sẽ đăng ký ở trên cái app ngân hàng của bên em thôi  
+Agent: chắc là anh không dùng anh không dùng app ngân hàng bên em đúng không  
+Customer: không sao đấy  
+Agent: vâng thế thì anh có gần cái quầy nào không anh có gần cái quầy nào của vpbank con  
+Customer: ừ thế không không không nói chuyện qua zalo ạ  
+Agent: được nhưng mà ý là em đang nói qua đây để cho anh anh alo  
+Agent: một số thông tin cho anh ý để xong em nói qua zalo cho tiện đi anh  
+Customer: vâng em mới hỏi  
+Agent: anh có gần cái quầy của ngân hàng bên em không có  
+Agent: à vâng thế thì có hai cách một là anh có thể ra quầy anh lấy lại mật khẩu agribank xong đấy thì em sẽ hỗ trợ anh đăng ký thứ hai  
+Agent: hay là em sẽ lên hồ sơ sẵn cho anh nếu mà được duyệt thì anh ra quầy giá lấy tiền thôi  
+Agent: mỗi thế thôi chị vâng đúng rồi ạ  
+Customer: rồi rồi chào em  
+Agent: thế thì em gửi cái bảng tính khoản vay này qua zalo anh tham khảo nhé  
+Agent: vâng vâng zalo của em là quỳnh em gửi qua ạ  
+Agent: dạ em cám ơn chào anh

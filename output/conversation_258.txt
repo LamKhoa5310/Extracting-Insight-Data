@@ -1,0 +1,94 @@
+Customer: alo ạ  
+Agent: alo vâng anh huy ạ em dùng agribank đây bây giờ em hỗ trợ anh nhá  
+Customer: à vâng anh vào giúp em cái agribank dol  
+Agent: rồi rồi rồi anh vào phần khoản vay  
+Agent: vay online anh chọn là vay tiêu dùng tài sản đảm bảo  
+Customer: rồi rồi xong có hai hình thức để hình thức một trăm phần trăm online nó vẫn đang báo là bao nhiêu tiền hả anh  
+Agent: hai bảy tháng tư  
+Agent: hai bảy ạ  
+Agent: vâng hôm qua anh có chi nhánh á  
+Customer: không em  
+Agent: định danh định mức bằng online  
+Agent: thế em bảo nhé khoản vay thì bây giờ có hai hình thức một là anh đăng ký online một trăm phần trăm online trên app vậy thì không cần phải ra chi nhánh gì cả thì sẽ được hai bảy triệu thì là  
+Agent: cái phần đầu tiên ạ còn nếu mà bây giờ anh đăng ký sáu tư triệu thì anh bấm  
+Agent: cái phần sau nhé thì hồ sơ được duyệt thì anh ra chi nhánh chi nhánh bất kỳ của agribank đăng ký thêm nhé  
+Customer: ok vâng  
+Agent: anh chọn một trong hai hình thức đấy giúp em với  
+Agent: xong rồi là anh ấn đồng ý đồng ý thì nó hiện lên hạn mức cho anh đầu tiên là thời hạn vay sửa lại giúp em là ba mươi sáu nhé  
+Agent: thời hạn vay  
+Agent: anh thấy thời hạn vay không  
+Customer: nó đâu có để thời hạn vay đâu  
+Agent: alo hiện lên hạn mức cho anh nhá dưới số tiền  
+Agent: tiền là phần thời hạn vay luôn  
+Agent: anh  
+Customer: xuân hiếu  
+Agent: à em xin lỗi anh anh muốn sửa là ba sáu hai tư được ba sáu à  
+Customer: vâng  
+Agent: sáu nè anh bấm vô  
+Agent: nó để là  
+Agent: hạn vay  
+Agent: sáu mươi luôn cũng được không  
+Agent: thời hạn vay đang là sáu mươi đúng không  
+Customer: rồi anh xóa đi anh xóa đi sửa lại giúp em hai tư hoặc là ba sáu anh  
+Agent: để hai tư hai tư thì thời hạn số tiền đó số  
+Agent: bảo hiểm nó ít hơn không  
+Agent: ba sáu bảo hiểm nó nhiều hơn đúng không đúng rồi ba sáu thì nó cao hơn ba sáu thì nó là  
+Agent: nhưng mà nhưng mà nó nó nó nó nó nhẹ tiền ok ok để anh bấm ba sáu tháng đây nè ở dưới là thu nhập  
+Agent: thu nhập nhập giúp em là hai trăm triệu nè  
+Agent: cầu ban đầu số tiền đề nghị nè thời hạn vay nè  
+Agent: vâng rồi cố gắng  
+Agent: sử dụng nè bốn là bốn kỳ có là là là mình để bao nhiêu alo  
+Agent: có vấn đề một triệu mà anh cứ để ý giúp em nhé ở bên cần dưới cùng nó có hiện lên phần thu nhập á  
+Agent: thu nhập á hả vâng thu nhập  
+Agent: thu nhập nhập giúp em là hai trăm triệu nè  
+Agent: rồi tính xã hội nhân độc thân à em xin lỗi anh ấn tiếp tục đi à lãi suất giải ngân linh hoạt anh bấm không tham gia  
+Agent: lãi suất giảm dần linh hoạt anh bấm không tham gia  
+Agent: lãi suất khoảng này là sao ta lãi suất linh hoạt tức là nếu mà anh linh hoạt thì khi mà anh ví dụ ba mươi bẩy mươi chẳng hạn bẩy mươi ba mươi tháng ạ thì bẩy mươi phần trăm số tiền sáu tư triệu này thì nó sẽ giải ngân luôn còn ba mươi phần trăm thì số còn lại cái lúc mà anh giải ngân ý là khi nào mà anh thanh toán  
+Agent: số tiền trả của anh ý thì nó mới giải ngân thêm nhá thì anh cứ bấm là không tham gia giúp em nhé anh bấm không tham gia  
+Customer: không tham gia  
+Agent: nhấn tiếp tục  
+Agent: bi bốn  
+Agent: không không cần đâu ạ phương thức là trả từng lần đúng không ạ  
+Agent: vâng xã tân lần hàng tháng anh vẫn đóng một lần ý  
+Agent: phường trả nợ  
+Agent: cứ để mặc định vậy hả đúng rồi cứ mặc định như thế anh ấn tiếp tục là được anh bấm không tham gia xong anh nhấn tiếp tục  
+Agent: anh ấn tiếp tục này tiếp tục thì đến thông tin của người thân thông tin của anh nha đầu tiên là nơi cấp  
+Agent: căn cước công dân anh chọn là cục cảnh sát nhá cục cảnh sát quản lý hành chính  
+Agent: tổ bốn tự có nó để tối thiểu là mười triệu  
+Agent: không một triệu  
+Agent: đối với vấn đề như thế này anh không cần sửa cái đấy đâu anh  
+Agent: tiếp tục đi vâng anh ấn tiếp tục đi ạ rồi đến thông tin của anh đầu tiên là nơi cấp căn cước công dân anh chọn giúp em là  
+Agent: cục cảnh sát nhá nó có  
+Agent: ba cái cục ý thì anh chọn vào cái mục thứ hai cục cảnh sát quản lý hành chính về trật tự xã hội  
+Agent: rồi quy rồi xong đến mail đúng chưa anh  
+Agent: đúng rồi rồi địa chỉ thường trú anh chọn thành phố quận huyện phường xã cho em nhé  
+Agent: thành phố quận huyện xã  
+Agent: ạ thành phố quận huyện phường xã  
+Agent: ạ  
+Agent: ạ xong địa chỉ hiện tại ờ anh chọn được chị ạ  
+Agent: địa chỉ hiện tại vầng địa chỉ hiện tại thì anh tích vào ô trùng với địa chỉ thường trú  
+Agent: rồi tình trạng  
+Agent: nguyên nhân độc thân ạ  
+Agent: rồi rồi đến thông tin liên hệ anh nhập thêm hai người ạ họ tên số điện thoại và mối quan hệ nhé ở tên  
+Agent: viết có dấu cách viết khoa không dấu và dấu cách số điện thoại thì anh nhập giúp em nhé đừng copy copy hơi bị lỗi  
+Agent: ạ  
+Agent: ạ  
+Agent: ạ  
+Agent: alo  
+Agent: alo  
+Agent: alo  
+Agent: ạ rồi rồi  
+Agent: mã giao mã giao nhận cho em là ba một bẩy sáu không  
+Agent: ạ rồi  
+Agent: vâng anh tích vào ô trường hợp tương đương agribank đồng ý xong ấn tiếp tục ạ tiếp tục nó có chuyển bước không anh  
+Agent: chín bước mà sao nó hỏng ông để thông báo mình là số tiền giống như cả à từ từ đã tức là khi mà anh giải ngân thì nó có hiện cái phần thông tin đấy nhé  
+Agent: khi mà anh giải ngân á khi mà anh xác nhận giải ngân thì nó mới hiện lên bên phần đấy cho anh  
+Agent: dạ vâng anh ấn tiếp tục đi ạ anh ấn tiếp tục xong đến a  
+Agent: bảo hiểm khoản vay anh tích annual cam kết vừa nay anh chọn cái hình thức nào ạ hình thức sáu tư triệu hay là hai bẩy triệu ạ  
+Agent: rồi có phần chi nhánh không ạ định vị theo thiết bị anh muốn ra chi nhánh nào ký thì anh chọn giúp em nhé anh  
+Agent: ạ  
+Agent: có chi nhánh vâng sợ chi nhánh đây anh chọn giúp em một chi nhánh chi nhánh anh muốn ra chi nhánh nào thì anh chọn giúp em nhé  
+Agent: rồi đấy xong ấn tiếp tục xác nhận đoạn nhập mã otp  
+Agent: alo  
+Agent: rồi thành công thành công rồi đợi em xíu nhé tầm năm đến mười phút nữa em gọi lại em báo cho anh nhá  
+Agent: đợi em một xíu

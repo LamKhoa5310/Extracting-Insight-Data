@@ -1,0 +1,51 @@
+Customer: alo  
+Agent: dạ em chào anh em có liên hệ với mình từ bên ngân hàng agribank ý  
+Agent: ngân hàng đang có xét duyệt thêm cho anh khoản vay tiêu dùng là hai mươi triệu đồng thì không biết anh có nhu cầu vay không ạ  
+Customer: ừ có cần chứng minh thu nhập  
+Agent: không ạ bên em đang có hỗ trợ chương trình là danh  
+Agent: thường thường những khách hàng  
+Agent: hiện hữu của ngân hàng vpbank ý và sẽ được trừ trực tiếp trên agribank mail của ngân hàng không cần chứng minh thu nhập hay sao kê lương gì cả  
+Agent: dạ anh có dùng agribank email không ạ  
+Customer: không không em không có  
+Agent: dạ  
+Agent: thì chương trình này trong tháng này thôi anh  
+Agent: và hiện tại là hai mươi triệu kỳ hạn là ba mươi sáu tháng  
+Agent: à tí xíu dạ có đăng ký gì đâu  
+Agent: anh anh có gần chi nhánh của ngân hàng vpbank không ạ  
+Agent: như quỳnh phùng hưng  
+Agent: cả à  
+Agent: vâng thì  
+Agent: chút nữa hoặc là sáng mai anh qua chi nhánh như sau anh mang theo căn cước công dân qua bên đó các bạn bên đấy là họ sẽ hỗ trợ anh nhàn  
+Agent: đăng nhập hỗ trợ anh là lấy lại mật khẩu và tên đăng nhập cho anh  
+Agent: hdbank email sau đó em sẽ hỗ trợ anh  
+Agent: đăng ký và duyệt khoản vay cho anh ạ  
+Customer: vâng hình như là hôm trước anh cũng  
+Customer: có vay bên vpbank lần  
+Agent: vâng em có thấy anh có  
+Agent: có khoản vay tại ngân hàng agribank và có hai tài khoản tại ngân hàng  
+Customer: ừ một tài khoản à  
+Agent: tài khoản tại là một đuôi  
+Agent: bốn bốn không sáu là vpbank ac hồ chí minh và một tài khoản agribank hội sở  
+Customer: hồ sơ ở đâu ta  
+Agent: anh nói đi vay vpbank hình như ba chục triệu đó anh trả lâu hết mình trả hết rồi lặp lại ạ dạ vâng ạ  
+Agent: bên em  
+Agent: cập nhật là anh đã tất toán hết rồi ý  
+Agent: tổ hết trơn nè dạ  
+Agent: dạ cái app đó app gì anh vô đăng nhập lại  
+Agent: agribank new agribank lê  
+Agent: nail neon hả  
+Agent: giờ anh đăng ký  
+Agent: ờ dạ cái này mình cần phải qua chi nhánh ạ  
+Agent: anh có thẻ cứng của ngân hàng agribank ý  
+Customer: ừ mai anh qua ngân hàng anh nói gì  
+Agent: vâng thì anh bảo anh qua anh bảo các bạn là  
+Agent: cài app và lấy lại mật khẩu lấy lại đăng nhập đăng nhập lấy lại mật khẩu qua cho anh là được  
+Customer: vâng ok  
+Agent: anh ơi anh có dùng zalo số này không có có  
+Agent: có gì em nhắn qua cho đội trận vâng để em gửi thông tin qua cho anh anh nha rồi qua  
+Agent: mai anh qua chi nhánh thì anh nhắn cho em nhé  
+Agent: rồi có gì để em nói với các các bạn chi nhánh cho  
+Customer: vâng vâng  
+Agent: em chào anh ạ  
+Customer: dạ chào em  
+Agent: dạ

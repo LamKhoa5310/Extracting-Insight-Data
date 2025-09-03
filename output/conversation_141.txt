@@ -1,0 +1,176 @@
+Customer: alo  
+Agent: alo anh ạ à em ở bên ngân hàng vpbank đây thì em gọi để hỗ trợ lên hồ sơ nhé  
+Customer: à vâng  
+Agent: phan ngọc vâng đúng  
+Customer: đúng rồi ạ ngọc lan  
+Agent: vâng  
+Agent: rooney hướng dẫn anh nhá  
+Agent: ừ anh đang dùng wifi hay dùng bốn gờ vậy anh  
+Agent: wifi à anh dùng wifi thì anh cứ đăng nhập bình thường á anh bật loa thao tác em hướng dẫn là được ạ  
+Customer: alo anh bật lên rồi vâng anh đăng nhập vào agribank agribank  
+Agent: nhập rồi vâng  
+Agent: anh vào em chốt khoản vay ạ  
+Customer: rồi anh vào rồi anh  
+Agent: em mờ chữ là đăng ký khoản vay online sau đó thì chọn hộ em là vay tiêu dùng không tài sản đảm bảo  
+Agent: dạ chưa ạ  
+Agent: anh nhìn hộ em này có hai hình thức vay đúng không anh  
+Customer: ừ đúng rồi  
+Agent: nhìn hộ em đi thôi đùng một trăm phần trăm online thì nó kỳ hạn mức bao nhiêu ạ bốn nhăm  
+Agent: năm triệu bốn năm triệu còn đi vâng còn đi theo hình thức bên dưới là anh được một trăm triệu đúng không ạ đúng rồi alo  
+Agent: đi theo hình thức bên dưới giúp em với  
+Agent: anh ấn vào cái chữ mượn ai đấy ạ  
+Customer: vâng vâng thông tin sản phẩm thì anh ấn vào chưa đồng ý ạ thông tin sản phẩm  
+Customer: vâng  
+Agent: vâng nó chỉ có ở trường hợp đồng ý tham gia sản phẩm  
+Agent: hai triệu đồng ý này sau đó  
+Agent: nhìn giúp em này số tiền vay đấy là một trăm triệu đúng không ạ  
+Agent: à thời hạn vay ngân hàng đang để cho anh là sáu mươi tháng mình thấy không  
+Agent: đúng rồi anh xóa cái số sáu mươi tivi anh nhập hộ em mùng ba mươi sáu tháng thôi  
+Customer: ừ  
+Agent: rồi được chưa ạ  
+Agent: sau đó anh lướt xuống quý đức có cái phần thu nhập đấy ạ anh điền giúp em thu nhập một năm của anh nhá  
+Customer: vâng  
+Agent: anh điền thu nhập một năm  
+Agent: bao nhiêu cũng được ạ vâng anh điền hoàng tầm ba trăm bốn trăm triệu là được ba trăm triệu  
+Agent: nhập đủ đăng nhập  
+Agent: số không giúp em là được  
+Customer: ờ  
+Agent: sau đó thì anh nhìn hộ em mới có cái lãi suất gạch ngang phạm văn linh hoạt ấy anh ấn hộ em không tham gia không tham gia vâng  
+Agent: vâng anh ấn trước em không  
+Agent: xác nhận tham gia vâng xác nhận sau đó anh  
+Agent: em sẽ tiếp tục đi ạ  
+Agent: có phần trăm là anh đóng một trăm ba sáu ạ dạ  
+Agent: hai triệu một trăm ba sáu trăm ba sáu  
+Agent: tháng này được một trăm bốn ba nhưng mà lên hồ sơ online được một trăm triệu trước sau đó mới lên hồ sơ gốc đúng ba triệu  
+Agent: lan ạ  
+Agent: à vâng  
+Agent: trên một trăm triệu trước đã  
+Agent: vâng sau đây anh nhấn tiếp tục nè  
+Agent: được rồi  
+Agent: đó anh nhìn giúp em này phần nơi cấp căn cước công dân ấy anh chọn hộ em là cục cảnh sát đăng ký quản lý hành chính về trật tự xã hội  
+Agent: alo vâng thế toàn  
+Agent: nhiệt tình đây quá có chiếc xe đây đây đây có có  
+Agent: cảnh sát đăng ký quản lý cư trú ạ sau đó  
+Agent: chị ấn hộ em vào cái chỗ làm à anh nhìn phần email á ngân hàng điền cho anh chưa  
+Customer: rồi rồi rồi vâng anh nhìn hộ em sẽ phần địa chỉ thường trú này ngân hàng  
+Agent: điền cho anh rồi đấy nhưng mà anh nhìn hộ em này cái tỉnh thành phố đấy anh chọn tỉnh thành phố của anh  
+Customer: ờ ok  
+Agent: phố nhận hải phòng đúng không đúng rồi  
+Agent: và quận huyện anh chọn quận lê chân này quận  
+Agent: xuân phương  
+Agent: vĩnh niệm ạ sau đó thì phường xã vĩnh niệm  
+Agent: alo ok  
+Agent: đó thì anh nhìn giúp em phần địa chỉ hiện tại có cái ô vuông tiết trung nhé  
+Agent: anh tích vào ô vuông vĩnhtrung giúp em  
+Customer: kê  
+Agent: sau đó thì anh nhìn giúp em này có cái chỗ là tình trạng hôn nhân đấy ạ  
+Agent: thanh nhé  
+Agent: ngọc alo  
+Agent: anh ạ nếu không phải điền thông tin của vợ anh  
+Agent: rồi sau đó anh nhìn về thông tin liên hệ số một số hai anh điền  
+Agent: hai người liên hệ nhé  
+Customer: vâng  
+Agent: ờ anh nhìn giúp em để em đọc luôn thanh hồ sơ trước của anh luôn nhé  
+Agent: người đầu tiên anh để là bạn bè nè vũ minh toàn hay sao anh nè ừ  
+Agent: vâng tiền anh vào  
+Agent: mối quan hệ nên anh chọn chọn em chọn là bạn bè  
+Customer: ừ  
+Agent: anh ghi hộ em là bạn toàn hoặc bạn tên gì đấy  
+Customer: không cần ghi  
+Agent: đầy đủ đúng không và không cần ghi đầy đủ đâu nhưng phải có hai tư thôi  
+Customer: ờ  
+Agent: được chưa ạ  
+Customer: ờ số điện thoại  
+Agent: số điện thoại là không ba ba tám  
+Customer: rồi  
+Agent: chín chín  
+Customer: rồi sáu sáu  
+Agent: sáu sáu  
+Customer: ok  
+Agent: à người quanh mỗi tháng thứ hai là bạn bè phạm thu trang nè  
+Agent: alo  
+Agent: em đọc số điện thoại này không chín ba sáu  
+Customer: rồi bảy không  
+Agent: không sáu  
+Customer: ok  
+Agent: tám tám  
+Agent: sau đó đến cái chỗ mà mã người giới thiệu đang thế không  
+Customer: rồi  
+Agent: bi alo bắt buộc hen  
+Agent: ừ anh gặp em mã này nhé bốn chín một tám năm  
+Agent: bốn chín một tám năm đó anh thấy nó hiện tên em không  
+Agent: content tây bắc quỳnh á  
+Agent: bốn chín một tám năm không vâng anh lướt xuống cuối alo alo  
+Agent: trường hợp tpbank đồng ý cho vay ấy  
+Agent: ừ rồi  
+Agent: thế là bây giờ nó hiển thị trang  
+Agent: vâng thị như quỳnh  
+Agent: dạ vâng  
+Agent: à sau đó thì anh kích hộ em và alo trường hợp đồng ý cho vay này sau đó thì anh nhấn chữ tiếp tục ạ  
+Agent: được  
+Agent: à thế thì có một bước thông tin đó anh sẽ mang tiền thiếu rồi anh kiểm tra giúp em đi  
+Agent: vâng vâng  
+Agent: bạn ấy thì anh vũ bình thường  
+Agent: vâng  
+Agent: alo  
+Agent: dạ  
+Agent: vâng vâng  
+Agent: alo  
+Agent: alo  
+Agent: alo  
+Agent: anh ấn được chưa ạ  
+Customer: được rồi  
+Agent: sau đó thì anh nhấn tiếp tục này sau đó thì nó sẽ có hiển thị thông tin bảo hiểm đúng không anh  
+Customer: vâng đúng rồi ạ  
+Agent: anh ấn chữ tiếp tục giúp em ạ  
+Customer: rồi rồi  
+Agent: được rồi có rồi sau đó  
+Agent: anh nhìn hộ em đến cái bước là địa điểm bổ sung hồ sơ vay vốn chưa ạ rồi  
+Agent: anh a  
+Agent: văn vào em ấn vào chữ ạ theo định vị thiết bị nhá sau đó anh chọn một cái chi nhánh bất kỳ gần chỗ anh nhé  
+Agent: nói chung là anh chọn chi nhánh nào cũng được  
+Customer: ừ  
+Agent: alo  
+Agent: không  
+Agent: ok được rồi em  
+Agent: vâng sau đó thì anh ấn hộ em vào cái chỗ làm à  
+Agent: cam kết quả bảo hiểm rồi tiếp tục giúp em  
+Customer: ok ok ok vâng vâng ạ  
+Customer: rồi  
+Agent: sau đó anh nhấn hộ em là tôi đã đọc hiểu rõ và đồng ý và nội dung trên ấn xác nhận  
+Agent: alo  
+Agent: mã pin mã otp nhé màn hình hiển thị  
+Agent: phong là được  
+Agent: vâng ạ  
+Agent: ừ  
+Agent: alo  
+Agent: được cho anh xong trên màn hình hiển thị thành công nha  
+Agent: mình chưa biết mã pin đó ở đâu  
+Agent: mã pin là cái mã bốn số mà anh dùng để chuyển khoản nhé bình thường  
+Agent: anh dùng thấu chi có chuyển khoản nào đâu phải nhập bốn số đấy  
+Customer: ờ  
+Agent: được rồi  
+Agent: màn hình hiển thị thanh gốc là được ạ ôi cũng không ok em anh nghe  
+Agent: em bảo này hồ sơ của anh thì được đấy liên hệ thống rồi đấy ngân hàng thì sẽ có mười phút để phê duyệt cái hồ sơ này của anh trong trường hợp mà hồ sơ được phê duyệt á thì em sẽ gửi cho anh một cái wifi để xác minh khách hàng nhá thì anh có thể tiện ra ra gần  
+Agent: anh sẽ có cái quán phô tô  
+Agent: không anh in hộ em cái tờ giấy đấy anh ký xong thì anh gửi qua zalo cho em nhé  
+Agent: ok vâng bởi vì cái giấy đấy thì nó sẽ là từ ngày từ tháng tám hai không nghe rõ  
+Agent: cái gì em  
+Agent: dạ thì tầm khoảng năm phút nữa em báo cho anh là được duyệt chưa nếu mà duyệt phát là anh đi in giúp em để em gửi fabius giúp em yên tâm  
+Agent: anh điền thông tin vào cho anh là được anh ấy  
+Agent: ừ có nghĩa là tiền về trước đúng không còn không  
+Agent: cái giấy tờ lãi yên phong anh ấp cái hồ sơ của anh ấp cái mẫu chữ ký của anh trên hệ thống thì nó mới được duyệt  
+Agent: tại vì là cái này của anh ý là bắt đầu từ theo cái tháng tám hai không hai ba là nó có cái thông tư không sáu ấy ạ tức là tổng dư nợ online không được vượt quá một trăm triệu đấy  
+Agent: cái khoản mà anh có một cái khoản trước đi ấy  
+Agent: anh có vay tại ngân hàng là anh có một vay một khoản online đúng không ạ  
+Customer: đúng rồi đấy thì dư nợ online của nó vẫn còn đó nên là tại sao mà lúc đi thanh lý online được có năm tư triệu là như vậy đấy ạ  
+Agent: nói  
+Agent: thì bây giờ là một lúc nữa thì em sẽ gọi điện thông báo cho anh xong em sẽ gửi finding nhé  
+Agent: keke nhà anh có tận có gần cái quán photo phải không  
+Customer: có nhà anh có à vâng thế thì tiện đâu làm vâng vậy thì anh cứ gửi cho anh ấn facebook kim tiến là được ạ  
+Agent: đúng rồi ạ dạ  
+Agent: à gửi kết quả thì thực ra kiểu gì ngân hàng cũng sẽ báo qua tin nhắn cho anh  
+Agent: à có gì không em  
+Agent: chúng tôi không ấn được bởi vì kiểu gì nó cũng gửi thôi  
+Customer: rồi ok ok  
+Agent: vâng vâng cảm ơn dạ vâng tầm mấy phút nữa em gọi lại nhé vâng cảm ơn anh em chào anh ạ

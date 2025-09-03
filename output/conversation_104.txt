@@ -1,0 +1,128 @@
+Customer: alo dạ anh trọng rồi em thánh bi banh gọi lại cho anh ạ  
+Agent: dạ alo anh nghe rõ chưa ạ  
+Customer: rồi ý là mình là mình đang cân nhắc về gói vay này hay sao anh  
+Agent: ừ để anh xem lại tại vì tính cách đây trả góp theo tháng đây  
+Agent: để em tư vấn cho anh châu thật ra  
+Agent: thì lãi suất dư nợ giảm dần và lãi suất cố định nó cũng y chang nhau nó không khác gì đó anh hiểu không đây  
+Agent: chúc em chụp cho anh lãi suất là lãi suất cố định tại vì em chụp lãi suất cố định khách hàng dễ hiểu chứ nếu mà em gửi lãi suất trên thẻ tín dụng cho khách hàng cũng khó hiểu lắm đó  
+Agent: tính lãi suất cố định á là sẽ là một phẩy hai phần trăm một tháng đó anh coi cái bảng lương em mới gửi rồi đó một phẩy hai phần trăm  
+Agent: một tháng là một năm á là tầm khoảng là mười bốn phẩy tám phần trăm đó còn nếu mà xét về lãi suất giảm dần á là lãi suất giảm dần theo tháng á sẽ là hai phẩy không tám phần trăm một tháng trên một năm  
+Agent: hai mươi lăm phần trăm một năm thì thực ra hai con số khác nhau nhưng mà về kết gọi nó cũng y chang thôi cũng quy gửi số tiền góp hàng tháng bao gồm gốc lãi của mình sẽ là một triệu bẩy trăm năm mươi ngàn á  
+Agent: trả nợ mình trả theo tháng đúng rồi trả góp theo tháng đúng không anh dạ thì mỗi tháng mình góp bên em là một triệu bẩy trăm năm mươi ngàn á thì trong một triệu bẩy trăm năm mươi ngàn này sẽ có tiền lãi trong đó là năm trăm hai mươi tám ngàn rồi đó anh hiểu không  
+Agent: đó là hàng tháng mình góp số tiền đó thôi  
+Agent: đấy thì cái này nếu mà anh đăng ký vay bên em luôn á là mình không cần hồ sơ giấy tờ gì hết dạ tại vì trước đó mình cũng có sử dụng tài khoản thấu chi là thẻ tín dụng bên em rồi dạ thành ra bên em cũng thông tin rồi thì cái này là chương trình phê duyệt nhanh cho khách hàng luôn là đăng ký xong là tầm khoảng mười phút sau bên em hỗ trợ cho anh giải ngân qua số tài khoản cho anh luôn á  
+Customer: vâng vậy thì em bấm vào đâu đây  
+Agent: bây giờ anh đăng ký luôn em hướng dẫn cho mình luôn nè  
+Customer: rồi anh vào agribank new zealand kiện hdbank đi em hướng dẫn cho mình luôn  
+Agent: vâng  
+Agent: rồi anh bấm đăng nhập vào giúp em nha  
+Customer: dạ thôi  
+Agent: dạ  
+Customer: rồi được chưa  
+Agent: rồi anh vô cái mục khoảng vay giúp em đi ha  
+Customer: khoản vay  
+Agent: bấm mỗi ngày  
+Agent: chị bỏ ngay rồi nó sẽ ra cái mục thứ nhất là đăng ký một trăm phần trăm online với lại đăng ký tại tin nhắn phải không ạ  
+Agent: đúng rồi anh bấm đăng ký một trăm phần trăm online nha  
+Customer: dạ được chị ạ  
+Agent: rồi tới bước tiếp theo sản phẩm lâm đồng ý thông tin chưa  
+Customer: rồi rồi  
+Agent: cái chỗ số tiền đấy  
+Agent: dạ anh chỉnh chỉnh lại chỉnh lại giúp em sửa lại đi sửa lại là ba mươi sáu tháng  
+Agent: cái số tiền tự nghĩ là bên em đã đề sẵn cho anh là bốn mươi bốn triệu rồi phải hông  
+Customer: rồi rồi cứ số số tháng anh sửa lại giúp em ba mươi sáu tháng  
+Agent: ừ rồi ha rồi anh kéo xuống dưới cùng á nó có dòng là  
+Agent: à thu nhập của anh hải không thu nhập  
+Agent: anh điền giúp em thu nhập tầm khoảng hai mấy ba mươi triệu đi cho nó cao để dễ duyệt loan  
+Agent: dạ được chưa  
+Customer: rồi cái phần mà  
+Agent: ngưng lãi suất linh hoạt cái dòng đó không  
+Agent: dạ ngưng lãi suất linh hoạt  
+Customer: ừ  
+Agent: rồi rồi anh bấm vô xong anh chọn giúp em là không tham gia nha  
+Customer: không tham gia  
+Agent: vâng vâng  
+Agent: tiếp tục nha  
+Customer: alo  
+Agent: rồi đợi em xíu  
+Agent: dạ cho hỏi anh thấy cái dòng là nơi cấp nơi cấp  
+Agent: nơi cấp  
+Agent: cấp là nơi cấp căn cước công dân của mình á anh chọn giúp em là cục cảnh sát quản lý hành chính về trật tự xã hội nha  
+Customer: ạ  
+Agent: rồi rồi  
+Agent: rồi rồi rồi  
+Agent: cái anh anh coi cái dòng email á anh thấy mail bên em để sẵn cho anh  
+Customer: rồi rồi rồi  
+Agent: đúng rồi xuống dưới luôn  
+Agent: có cái dòng là địa chỉ thường trú anh khánh không  
+Agent: vâng thường trú anh nhập giúp em báo cái mũi tên đi ha thành phố quận huyện phường xã đó anh coi trên căn cước của anh á là để ở đâu thì anh nạp tiền chú ở đó  
+Agent: thì hiện tại hiện tại lung tung vậy chị  
+Customer: ừ chứ thường trú của anh là trên toàn quốc để em coi coi  
+Agent: ạ thường trú  
+Agent: anh là em thấy là mình đã tắt  
+Agent: tỉnh đắk lắk đúng không ạ  
+Customer: ờ anh rút anh đức  
+Agent: đắk lắk đi rồi  
+Agent: long an đúng không anh bình hòa đúng không anh  
+Agent: đó anh điền thường trú giúp em còn hiện tại là hiện tại là anh đang ở đâu anh đang ở sài gòn hay ở đâu đó thì anh cứ nhập  
+Agent: cuối tuần này giúp em ha  
+Customer: vâng  
+Agent: anh ở địa chỉ thường trú luôn hay là ở đâu anh  
+Customer: đúng luật là anh đang ở địa chỉ thường trú luôn hả đúng rồi  
+Agent: vậy là cái chỗ địa chỉ hiện tại nó có cái dòng là trùng với địa chỉ thường trú anh  
+Agent: à đúng rồi tích vô đúng không ạ  
+Customer: rồi chứ  
+Agent: à xong rồi anh kéo xuống dưới có chọn tình trạng hôn nhân á từ từ anh đợi giúp em đọc thông  
+Agent: độc thân đi ha  
+Customer: vâng  
+Agent: dạ  
+Customer: ok  
+Agent: thân cho mọi tới thông tin lừa liên hệ một lẻ hai á anh điền giúp em hai tên đi ha tên nào cũng được đồng nghiệp hay là bạn bè hay người thân người thân càng tốt nha đó mình ghi giúp em số điện thoại là mình phải tự động nhập nhanh không được copy dán vô văn trọng  
+Customer: ừ  
+Agent: ạ  
+Agent: ạ  
+Agent: alo được chưa  
+Customer: rồi rồi rồi kéo xuống dưới có dòng người giới thiệu luôn phải không  
+Agent: rồi cứ chủ máy  
+Agent: sau đó anh nhập giúp em là bốn tám tám không tám  
+Customer: đúng rồi  
+Agent: đúng rồi dạ còn support cũng y chang vậy luôn bốn trăm tám không tám luôn  
+Customer: ngọc khánh  
+Agent: mất mất mất cái dòng xe  
+Agent: cũng y chang nha bốn trăm lẻ tám luôn  
+Customer: dạ  
+Agent: à chưa  
+Customer: rồi rồi xong rồi tick vô cái ô vuông  
+Agent: rồi bấm tiếp tục  
+Customer: rồi chưa  
+Agent: vâng vâng và bảo hiểm khoản vay  
+Agent: rồi anh kéo xuống dưới cùng luôn còn kéo xuống dưới cùng nó có cái dòng là cam kết mua bảo hiểm á sản phẩm tiếp tục  
+Agent: dạ  
+Agent: năm trăm luôn ạ  
+Agent: đó là lãi suất giảm dần đó anh anh hiểu không nó cũng như nhau à hiểu không  
+Agent: lãi suất giảm dần và lãi suất cố định á thì em chụp cho anh cố định nó sẽ dễ hiểu hơn hoặc ra đó là một á anh hiểu không  
+Agent: nó cũng là quy định số tiền đóng hàng tháng là đó như em chụp cái bảng tính á là một triệu bẩy trăm năm mươi ngàn là số tiền đóng hàng tháng đó phải không  
+Customer: vâng  
+Agent: rồi tới bước nào không  
+Customer: rồi  
+Agent: kỳ cuối cuối để xác nhận xác nhận  
+Agent: đúng chưa  
+Agent: cái cái cái  
+Agent: vâng click vô chỗ trách nhiệm tôi đã  
+Agent: mỹ rõ tiếp tục đi anh  
+Customer: rồi xong rồi đó  
+Agent: để em tra trên hệ thống nha anh đợi em chút xíu nha  
+Agent: dạ alo  
+Agent: rồi em thấy trên hệ thống là tầm khoảng là mười phút với lại bên em sẽ có bộ phận thẩm định nó phê duyệt cái hồ sơ này ha rồi sẵn trong quá trình mình đợi thì cho em hỏi là anh có còn thắc mắc gì cái bảng tính mà em gửi cho anh  
+Agent: anh cứ hỏi em nha  
+Agent: có chi nhánh hỏi đi  
+Agent: dạ  
+Agent: thì giống như là đó em có chụp cho anh coi lại giúp em nè cô có gì không hiểu cứ hỏi em  
+Agent: nó cũng như là số tiền vay là thời gian trả nợ lãi suất cố định là số tiền bảo hiểm bao nhiêu nặng trừ ra là số tiền lãi còn bao nhiêu đó anh có thắc mắc gì không  
+Customer: ba triệu chín  
+Agent: cái này là sẽ trừ thẳng số kia luôn cái này đóng một lần một thôi nha chứ không phải đóng mấy lận nha một lần duy nhất thôi và sẽ giải ngân luôn rồi cái tổng thu nhập của mình á là em có chụp gửi cho anh á  
+Agent: à tầm khoảng bốn mươi triệu không trăm bốn chín  
+Customer: ok rồi có gì không  
+Agent: sau này thì bây giờ đợi mười phút có kết quả rồi có gì em gọi lại cho anh nha  
+Agent: rồi có gì em gọi lại để hướng dẫn mình giải ngân ha  
+Customer: rồi rồi

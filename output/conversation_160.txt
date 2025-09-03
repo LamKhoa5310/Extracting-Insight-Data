@@ -1,0 +1,7 @@
+Customer: alo  
+Agent: em chào anh anh long nghe máy đúng không anh  
+Customer: ờ có gì  
+Agent: em đang liên hệ với anh từ vpbank ngân hàng việt nam thịnh vượng  
+Agent: hiện tại bên em có hỗ trợ đến anh khoảng bốn tính chất bẩy triệu không cần tài sản đảm bảo được duyệt trong ngày thời gian này anh có kế hoạch dùng đến không  
+Customer: không không anh chưa cần lắm nhé  
+Agent: dạ vâng thế nhận lại thông tin ạ em chào anh

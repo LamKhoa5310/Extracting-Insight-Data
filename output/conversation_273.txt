@@ -1,0 +1,107 @@
+Customer: à vâng vậy là hồi nãy chị có chặn số kia đúng không  
+Agent: à  
+Agent: rồi em chào chị kiều em yến gọi cho chị từ vpbank ạ  
+Agent: vâng bây giờ chị kiều mở loa ngoài hoặc là chị đeo tai nghe rồi chị vào app vpbank giùm em nha  
+Customer: dạ app hả vâng  
+Customer: alo nói đi  
+Agent: thì bên em cấp cho chị một cái khoản vay là ba mươi chín triệu nhá thì và  
+Agent: một cái thẻ là mười một triệu nữa thì em hỗ trợ chị nhận cái thẻ trước xong rồi em hỗ trợ chị đăng ký khoản vay nhá  
+Agent: cái thẻ hổng hổng nhận được không không nhận nhận nhận đi nhận rồi lúc nào cần thì có sẵn cái khoản dự phòng mình dùng mình không dùng thì thôi mình để đó nó đâu có phí gì đâu à  
+Customer: mẹ mẹ  
+Agent: khi mà em giải ngân khoản vay rồi thì sẽ không có hỗ trợ được cái thẻ nữa thế nên nếu mà được thì em hỗ trợ chị cái thẻ trước còn nếu không thì thôi thế thì thôi chị vào app thì em hướng dẫn chị đăng ký khoản vay  
+Customer: rồi rồi  
+Agent: một khoản vay nhá  
+Customer: một khoảng của ai ạ  
+Agent: dạ cái này là cái số tiền vay  
+Customer: đó mà  
+Agent: vâng đúng rồi  
+Agent: chị chọn là đăng ký ngay  
+Agent: một trăm phần trăm online đấy ạ  
+Agent: online hả dạ đúng rồi chị chọn mục đăng ký ngay đấy  
+Customer: mà chị thấy nó chưa đăng ký online thôi  
+Agent: a bây giờ bây giờ chị vào giùm em đi  
+Agent: chị vào giùm em một khoản vay nó hiển thị ra cái gì  
+Customer: nó ra mở khoảng hoài online  
+Agent: rồi chị chụp cái màn hình gửi sang cho em xem đi  
+Customer: ok  
+Customer: alo  
+Agent: vay tiêu dùng vay tiêu dùng không tài sản đảm bảo  
+Agent: à đúng rồi chị chọn mở khoản vay online đi  
+Customer: ủa em em nói ba chín triệu thì tháng góp nhiêu triệu rưỡi chị ạ  
+Agent: năm hả dạ ok  
+Agent: dạ dạ  
+Agent: rồi chị chọn là khoảng  
+Agent: vay tiêu dùng à  
+Agent: không tài sản đảm bảo  
+Agent: vay tiêu dùng không tài sản đảm bảo mở ra  
+Customer: vâng  
+Agent: đăng ký ngay  
+Agent: dạ dạ  
+Agent: rồi xong rồi chị chọn là bây giờ là thông tin khoản vay đúng không chị  
+Customer: đúng rồi  
+Agent: chọn cái thời hạn vay ở trên app á nó đang để số tiền vay là ba mươi chín này thời hạn vay là sáu mươi chị sửa lại thành ba mươi sáu ạ  
+Agent: chị sửa lại thành ba mươi sáu tháng  
+Customer: à sao chị không thấy gì hết trơn vậy  
+Agent: chị đang ở trang nào chị đang vào đến cái trang mà đăng ký vay vốn chưa  
+Customer: dạ hình thức vay  
+Agent: chị chị chọn là hình thức vay là vay  
+Agent: online một trăm phần trăm online chị chọn đăng ký ngay đấy  
+Agent: dạ  
+Agent: dạ còn nếu mà cái nào chị không đó thì chị cứ chụp màn hình chị gửi cho em một  
+Customer: năm phần trăm online đúng rồi đúng rồi chị chọn cái đó đúng rồi dạ tử không à vâng chị chọn đồng ý  
+Agent: à đồng ý rồi  
+Agent: chị chọn à thời hạn vay  
+Agent: vinmart+ đang đẩy là sáu mươi tháng chị sửa lại thành ba mươi sáu tháng  
+Customer: à thời hạn vay phê duyệt đó phải không  
+Agent: đúng rồi thời hạn vay để đầu tiên là số tiền đề nghị này thì là ba mươi chín rồi đúng không chị  
+Customer: rồi  
+Agent: xuống dòng dưới nên là thời hạn vay là ba mươi sáu tháng chị sửa số sáu mươi thành ba sau  
+Customer: alo có vô đâu sửa  
+Agent: được chị chị bấm vào đi chị gõ chị bấm double vào đó  
+Agent: chị xóa cái khoảng mười tháng đi  
+Customer: rồi xã xã mười tháng là ba sáu đúng rồi  
+Agent: vốn tự có thì chị thấy trên app đấy là một triệu rồi đúng không đúng rồi  
+Customer: ờ chị để nguyên như vậy luôn nhé  
+Agent: mục đích là phục vụ nhu cầu đời sống và thanh thanh toán phí bảo hiểm rồi cho vay từng lần định kỳ trả nợ là hàng tháng nguồn  
+Agent: nợ là từ lương thu nhập á chị nhập giùm em là năm mươi triệu  
+Customer: năm triệu dạ  
+Agent: ba mươi triệu gì đấy là thu nhập của chị á  
+Customer: à đang đang nói thu nhập của chị là năm mươi triệu  
+Agent: rồi  
+Agent: số năm và bảy  
+Customer: không chị nhé  
+Agent: à dạ rồi lãi suất lãi suất giải ngân linh hoạt nè chị ấn vào chữ chọn chị chọn là không tham gia  
+Agent: dạ không tham gia rồi chị bấm  
+Agent: chấp nhận rồi xong chị bấm tiếp tục  
+Customer: khác nha dạ  
+Agent: xong rồi tiếp tục  
+Agent: chừ còn gì nữa xác nhận xong rồi qua qua bây giờ qua thông tin là thông tin khách hàng đúng không chị  
+Agent: chị qua đến tranh tranh thông tin khách hàng thì ở trên này có họ tên của chị là ngày sinh này với tính nè số điện  
+Agent: số chứng minh nè ngày cấp chứng minh đã có đầy đủ hết rồi chị nhé bây giờ nơi cấp thì chị chọn giùm em đi chọn nơi cấp ạ ai cáp và chị nhập chữ cục nó ra là cục cảnh sát quản lý  
+Agent: tiến hành chính về trật tự xã hội đấy ạ  
+Customer: cục tác  
+Agent: carplay cáp đó hả à đúng rồi chị  
+Agent: góp xong rồi chị nhập chữ chị nhập chữ cục là nó sẽ ra cục  
+Agent: cảnh sát  
+Customer: alo  
+Agent: nó ra nó ra nó ra cái gì thừa thiên huế thái bình à dạ đúng rồi nhưng mà chị nhập chữ cột đi chị nhập chữ cục là nó sẽ ra là  
+Agent: tỉnh tỉnh là đối với cấp chứng minh thôi còn cấp căn cước là cục cảnh sát  
+Customer: khác vậy  
+Agent: mỹ hành chính ạ quy  
+Agent: qn hc  
+Agent: ngọc quá sẵn sàng  
+Agent: về  
+Agent: rồi đúng rồi đúng rồi chị chọn cái đó  
+Agent: dạ rồi chị nhập email của chị vào mail đấy  
+Customer: nhưng mà không có vậy em nhắn sang chị coffee để chị nhập lên nhá ừ  
+Agent: à đây em nhắn cái cái cái nếu khách hàng không có email nè  
+Agent: không có thì  
+Agent: mail  
+Agent: a còng  
+Agent: à à à  
+Agent: à à  
+Agent: chị coffee đó chị dán vào đó  
+Agent: nhắn qua zalo cho chị rồi đấy  
+Agent: a có hả đúng rồi chị cứ chị cứ copy như vậy là được chị sao chép sao chép chị  
+Agent: chị chị nhập vào chữ là sao chép địa chỉ email á  
+Agent: rồi chị dán thôi

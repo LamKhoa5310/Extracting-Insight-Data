@@ -1,0 +1,124 @@
+Customer: alo alo anh em vân đây ạ  
+Agent: rồi ok vâng vâng thế anh tiện đâu để em hướng dẫn anh ấy ạ  
+Customer: rồi rồi rồi rồi bây giờ  
+Agent: giúp em và mình bật loa ngoài lên cho mình đăng nhập vào app giúp em nhá rồi  
+Customer: ạ  
+  
+Customer: rồi  
+Agent: rồi anh vào cái phần khoản vay thôi em ạ  
+Customer: em ơi rồi chọn cho em là vay tiêu dùng không tài sản đảm bảo  
+Agent: khoản vay  
+Customer: khoản vay rồi nè  
+Agent: online đúng không đăng ký vay online đúng không ạ  
+Customer: vậy chị  
+Agent: đa phần mọi ngày là mỗi ngày được không em  
+Customer: vâng  
+Agent: thì nó hiện lên hai cái phương thức vay chưa anh  
+Customer: rồi chín tám mà sáu sáu sáu sáu  
+Agent: đúng ạ  
+Customer: mà hạn mức vay là tối đa là chín tám tám nhá từ từ em  
+Agent: sáu chín tám là ở bên dưới đúng không đúng rồi  
+Customer: thế còn ở bến xe đó là bao nhiêu ạ  
+Agent: ờ hạn mức vay là sáu sáu  
+Customer: vâng em bảo nếu như mà vay chín tám triệu thì mình phải ra trực tiếp ngân hàng ấy thì anh muốn vay chín tám này là vay sáu sáu thì mình không cần phải ra  
+Agent: atm  
+Customer: sáu sáu sáu triệu nhá ừ  
+Agent: được rồi  
+Customer: anh nhắn cho em vào đăng ký ngay ạ  
+Agent: được chưa ạ xong rồi em đồng ý ạ vầng  
+Customer: rồi rồi rồi nó hiện ra số tiền sáu sáu triệu cho anh rồi  
+Agent: em nè rồi cái thời hạn vay á anh sửa cho anh thành ba sáu tháng  
+Customer: ừ vâng  
+Agent: hạn thanh toán  
+Customer: sáu mươi đúng không  
+Agent: vâng thời không  
+Customer: thời hạn vay ở bên trên ý ở dưới này  
+Agent: rồi xã  
+Customer: điện lên ba sáu rồi  
+Agent: ba sáu rồi anh rớt xuống dưới cùng rồi  
+Customer: phần thu nhập ấy  
+Agent: thôn thu nhập thì anh điện cho em là khoảng một trăm  
+Customer: một triệu  
+Agent: một trăm một trăm  
+Customer: năm  
+Agent: rồi anh anh để cho em hai trăm đi bởi vì em thấy mình cũng có khoản vay cũ  
+Customer: rồi để em hai trăm  
+Agent: số hai với cả tám số không nhá anh nhá  
+Customer: ừ rồi rồi xong rồi  
+Agent: thì lãi suất đại ninh ninh hòa thì chọn là không tham gia thôi em ạ  
+Customer: rồi rồi được không  
+Agent: dạ rồi ok rồi anh xác nhận xong ấn tiếp tục  
+Customer: rồi sao sao tiếp theo là thông tin cá nhân của anh chưa ạ  
+Agent: rồi anh điền cho em cái nơi cấp căn cước công dân đi  
+Customer: nơi cấp  
+Agent: ừ  
+Customer: vâng điện lại  
+Agent: tỉnh thành phố luôn ý  
+Customer: chờ em chút  
+Agent: ừ  
+Customer: chín sáu  
+Agent: rồi  
+Customer: thành phố hà nội  
+Agent: dạ  
+Customer: ạ  
+Agent: anh ơi anh đến nơi cấp chưa  
+Customer: đây anh đăng nhập rút thông tin ở dưới luôn nè xong hết rồi  
+Agent: địa chỉ là anh cũng điền xong đúng không xong hết rồi  
+Customer: dạ hương nhân mình để là độc thân cho em nhé  
+Agent: để mình đỡ phải ghi hai cái thông tin của vợ anh chọn là độc thân nhỉ  
+Customer: rồi ở dưới nó có cái phần thông tin hai vâng ạ chờ em chút tôi đang tìm kiếm anh việt post  
+Agent: vâng  
+  
+Customer: công ty khai rồi liên hệ  
+Agent: thông tin hay người liên hệ anh điền cho em hai người quen bất kỳ ai cũng được ạ  
+Customer: mối quan hệ gì không ghi là vợ thôi anh nhá  
+Agent: ừ  
+Customer: số điện thoại  
+Agent: đúng rồi vâng tên số điện thoại với cả mối quan hệ mình không cần không cần đi đâu đâu anh ạ  
+Customer: với lại  
+Agent: không biết chị gái em gái thôi nhưng mà đánh vào cái số điện thoại nào  
+Customer: vâng anh anh gọi lại anh nhớ số của ai thì anh điền vào luôn  
+Agent: không nhớ  
+Customer: thế à thế đây để hay là em đọc cho anh nhá  
+Agent: vâng  
+Customer: từ từ anh đợi em tí tại vì  
+Agent: em có cái hồ sơ vay cũ của anh  
+Customer: rồi rồi rồi  
+Agent: à  
+Customer: nguyễn thị tuyên  
+Agent: đường truyền quảng cáo  
+Customer: rồi không ba ba  
+Agent: dạ vâng ạ  
+  
+Customer: không  
+Agent: rồi tám hai bốn  
+Customer: ừ không  
+Agent: chín một sáu  
+Customer: rồi rồi ạ  
+Agent: tiếp theo thứ hai nguyễn thị yến ạ  
+  
+Customer: rồi rồi  
+Agent: không ba bảy năm  
+Customer: rồi bảy chín không  
+Agent: rồi ba  
+Customer: một hai  
+Agent: ok  
+Customer: à à rồi ạ ở bên dưới nó có cái phần thông tin chi tiết kiệm vâng vâng  
+Agent: anh điền cho em là bốn chín không hai bốn  
+Customer: rồi lúc trước là bốn chín không hoàng luôn à dạ vâng ạ cả hai vòng hơn nhá  
+Agent: một chín không  
+Customer: à đúng rồi  
+Agent: ừ ừ  
+Customer: à đúng rồi ạ  
+Agent: rồi anh tích vào cái dòng mà trường hợp được thông tin anh cho vay  
+Customer: rồi tiếp tục trực tiếp luôn  
+Agent: vâng  
+Customer: phan thiết bình mùa điểm à dạ vâng đúng rồi ạ  
+Agent: rồi  
+Customer: xác nhận là nội dung xuyên xác nhận đúng không em vâng đúng rồi ạ xong rồi mình cứ ấn carlsberg sẽ nhận tiếp theo là được thành công là được anh ạ  
+Agent: nhập mã  
+Customer: gì đây anh ơi em thấy hồ sơ của anh lên hệ thống rồi đấy ạ anh đợi em kiểm tra cho mình trong khoảng năm mười phút nữa em gọi lại nhé  
+Customer: rồi tí nữa  
+Agent: tiền lãi hàng tháng của kỳ tháng sáu đây nè nha dạ vâng vâng  
+Customer: em chụp em gửi cho anh ạ  
+Agent: vâng ạ em cảm ơn

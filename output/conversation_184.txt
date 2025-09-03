@@ -1,0 +1,65 @@
+Customer: alo anh nguyên ạ  
+Agent: dạ vâng em ngày bên ngân hàng vpbank nha  
+Customer: vâng em tưởng đâu là thứ bảy anh mới có mấy ạ  
+Agent: sáng nay anh chạy qua luôn  
+Customer: vâng thế anh  
+Agent: đăng nhập vào bên trong rồi ấy thì em hướng dẫn cho anh lên hồ sơ khoản vay này luôn đúng không ạ  
+Customer: ừ rồi em hỏi một chút là anh có đang dùng mạng wifi là bốn gờ không ạ  
+Agent: ừ anh đang xài wifi hay ba gờ bốn gờ  
+Customer: em gọi qua thẻ bị mất mạng không ạ không  
+Agent: à không đúng không thế anh nguyên giúp em là vào lại trên ứng dụng bên em đi ạ video  
+Customer: ừ vâng  
+Agent: rồi rồi anh bấm  
+Customer: và một khoản vay nó nằm cùng với cái dòng chuyển tiền tiền gốc nó sẽ có những khoản vay  
+Agent: rồi rồi chọn cho em là vay tiêu dùng không tài sản đảm bảo ạ  
+Customer: mùng chín  
+Agent: vâng  
+Customer: alo  
+Agent: dạ  
+Customer: alo  
+Agent: đúng rồi ạ anh vay tiêu dùng không tài sản đảm bảo được đúng không chị  
+Customer: anh có thể là nó ra cho anh hai hình thức vay đúng không ạ  
+Agent: nhưng hôm qua em bảo với anh ấy là một trăm phần trăm online và hình thức là đến quầy thì anh chọn  
+Customer: cái phần lãi đăng ký ngay một trăm phần trăm online đi ạ  
+Agent: không  
+Customer: có có một cái  
+Agent: anh vào cái mục vay tiêu dùng không tài sản đảm bảo anh nhấn mở ra  
+Customer: xã  
+Agent: có người ta sử dụng số điện thoại đúng không  
+Customer: và sử dụng số điện thoại ạ  
+Agent: ừ  
+Customer: cái nào sử dụng số điện thoại để mở tài khoản  
+Agent: số điện thoại anh đang  
+Customer: được vào trong app rồi tức là anh vào bên trong rồi thì anh  
+Agent: alo số điện thoại này mở tài khoản anh có thể chụp màn hình lại cho em xem được không  
+Customer: ừ  
+Agent: alo  
+Customer: alo mở tài khoản số đẹp anh nhầm anh vào nhầm đúng không  
+Agent: có đúng rồi  
+Customer: và một khoản vay đó ra như này hả anh  
+Agent: à anh chờ em một chút theo kiểm tra lại đã  
+Customer: vay tiêu dùng  
+Agent: dạ nam vào  
+Customer: em bận lắm  
+Agent: ừ  
+Customer: dạ  
+
+alo anh có bấm nhầm không tại vì vậy đó  
+Agent: alo alo anh đâu biết đâu  
+Customer: alo ai vậy  
+Agent: a thế anh ra cái phần anh về màn hình tranh thủ giúp em đi ạ  
+Customer: rồi anh bấm vào cái mục tài khoản nó nằm ở bên góc bên tay trái phía dưới cùng ấy hỗ trợ tài khoản ạ  
+Agent: rồi còn cái tài khoản nào của anh bị khóa không ạ  
+Customer: phải kích hoạt đúng không  
+Agent: đúng rồi cái tài khoản đang có hơn hai trăm nghìn của anh bị khóa đúng không ạ  
+Customer: ừ  
+Agent: anh bấm vào chữ kích hoạt giúp em đi ạ  
+Customer: alo vâng  
+Agent: ừ thành công chưa anh  
+Customer: rồi thành công rồi đúng không ạ  
+Agent: rồi thì bây giờ anh vào lại cho em cả anh  
+Customer: lại cho chú đi gọi lại cho em phần khoản vay đi ạ  
+Agent: ừ ừ  
+Customer: không từ từ  
+Agent: từ từ anh anh anh đăng xuất ra đăng nhập lại cho em đi cho nó chắc ăn  
+Customer: bangkok đấy ạ thì ở phía bên tay phải phía dưới cùng nó có trừ mở rộng

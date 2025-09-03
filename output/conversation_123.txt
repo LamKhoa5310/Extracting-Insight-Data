@@ -1,0 +1,25 @@
+Customer: alo alo ạ  
+Agent: em chào anh em thảo gọi cho anh bên ngân hàng agribank ý anh sĩ nghe máy ạ đúng rồi anh ơi hiện tại dựa vào khoản vay cũ và anh có thẻ agribank thì tháng sau bên em đang hỗ trợ thêm cho anh khoản vay tín chấp không chứng minh tài chính công việc nhận tiền trong ngày luôn anh có nhu cầu vay vốn thêm không  
+Customer: ừ có hiện tại khoản vay  
+Agent: bên em đang hỗ trợ cho anh là chín mươi hai triệu trong kỳ hạn là ba mươi sáu tháng nha em thấy là mình đang có hai có một cái khoản vay vốn tín chấp và một khoản thế chấp bên em rồi đúng không chưa có khoản vay tiền mặt  
+Customer: một triệu bao giờ xuống còn chín hai chín  
+Agent: tư chị ạ hiện tại đang hỗ trợ cho anh là chín tư triệu anh ạ a chín tư triệu ha  
+Customer: hai triệu chín tư triệu anh ạ anh nghe được không ạ  
+Agent: vâng vâng trong kỳ hạn tối thiểu là ba mươi sáu tháng anh nhắc  
+Customer: vâng đây thì em tạm tính cho anh cái số tiền mà mình trả hàng tháng cho ngân hàng là khoảng bao nhiêu  
+Agent: gốc và lãi mình trả cho ngân hàng  
+Customer: còn là ba triệu năm trăm năm mươi nghìn anh nhá  
+Agent: vâng nếu mà mình muốn tất toán khoản vay trước hạn đều được tuy nhiên nó sẽ mất phí phạt trả nợ trước hạn năm đầu  
+Customer: ngách năm phần trăm năm thứ hai thì hai phần trăm em xin lỗi năm hay là ba phần trăm năm phần trăm và phí phạt tối thiểu hai triệu ạ vâng  
+Agent: khoản vay thì nó cũng sẽ có bảo hiểm khoản vay bắt buộc vấn khoản vay cũ của mình á sẽ có  
+Customer: và trước khi mà mình giải ngân  
+Agent: dạ vâng anh  
+Customer: dạ cứ nói cứ nói vâng đây chị em với khoản vay này nó dựa vào cái hồ sơ của mình lên trên app ri banh mail bên em nó sẽ có thông tin khoản vay này cho anh luôn nếu mà mình đăng ký thì mình sẽ đăng ký trực tiếp trên tpbank new nhắc thì khi mà mình đăng ký thành công khoảng năm đến bảy phút được duyệt thì mình sẽ giải ngân nhận tiền về tài khoản của anh luôn ạ  
+Agent: vâng cái khoản vay ngày trước anh đăng ký bên em cũng có khoản vay mười lăm triệu vay tính chấp đấy nhở từ hai không  
+Customer: ba rồi dạ vâng thì tháng này bên em đóng bổ sung thêm cho anh mình không cần phải bổ sung hồ sơ  
+Agent: giấy tờ gì cả anh ký trực tiếp trên agribank thôi tuy nhiên hiện tại quá giờ hành chính thì bên em sẽ chưa có làm đăng ký vay được anh đăng ký vay nó sẽ báo là phải ngày mai quay lại đăng ký thì anh dùng zalo không ngày mai  
+Customer: để ngày mai đi  
+Agent: em gọi hướng dẫn anh nhá buổi sáng anh nghe máy được hay buổi chiều ạ bữa nào cũng được  
+Customer: ok thế zalo xuân thảo nhá nếu mà có bạn khác gọi cho anh thì anh đang bảo anh tạo giúp em có thảo đang hỗ trợ cho anh rồi để tránh phiền thông tin cho mình nhé  
+Agent: vâng em gửi cho anh tạm tính luôn mình vướng mắc ở chỗ nào cần hỗ trợ thêm chị nhắn lại zalo giúp em ạ em chào anh  
+Customer: alo

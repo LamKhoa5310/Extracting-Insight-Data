@@ -1,0 +1,37 @@
+Customer: alo alo ạ vâng ạ à chị ơi  
+Agent: em chào chị cho em xin phép liên hệ với mình từ ngân hàng việt nam thịnh vượng ạ đợt này thì ngân hàng có rảnh tới chị khoản vốn là một trăm triệu đồng tại chị có nhu cầu vay vốn thêm ạ  
+Customer: à việt nam thịnh vượng là tới đâu em  
+Agent: dạ ngân hàng  
+Customer: vpbank ngân hàng việt nam thịnh vượng chị ạ à  
+Agent: vâng cái khoản vốn này thì bên em hỗ trợ giải ngân online do là đợt trước là chị cũng đã có sẵn thông tin của ngân hàng rồi chị ạ  
+Customer: vâng thì cái khoản này thì mình thực hiện qua ứng dụng banking của agribank thì chị đã có ứng dụng của bên em chưa  
+Agent: ừ có em có rồi ạ vâng em sẽ tư vấn cho chị xem một tháng chị trả bao nhiêu rồi mình cân đối nếu mà chị đồng ý thì em hỗ trợ chị đăng ký khoản vay nhá rồi  
+Customer: vâng ạ cái khoản vay này của chị là một trăm triệu vay trong thời gian là ba mươi sáu tháng chị ạ lãi suất của mình là hai ba phần trăm một năm trả theo dư nợ gốc giảm dần thì mỗi một tháng chị sẽ trả với số tiền như sau ạ  
+Agent: vâng chị ơi mỗi một tháng mình góp cả gốc cả lãi hàng tháng là ba triệu tám trăm bảy mươi mốt nghìn bao gồm cả gốc cả lãi luôn nhé  
+Customer: đó là ba tháng  
+Agent: tháng hả em  
+Customer: dạ ba mươi sáu tháng một  
+Agent: năm triệu mà vay trong ba sáu tháng tức là ba năm chị ạ  
+Customer: ừ vâng  
+Agent: là ba năm thì mỗi một tháng thì mình sẽ trả là ba triệu tám trăm tám mươi nghìn bao gồm cả gốc cả lãi luôn chị ạ  
+Customer: vâng ạ  
+Agent: vâng cái khoản vay này chị mất một cái phí duy nhất thôi đó là phí bảo hiểm khoản vay bảo hiểm khoản vay của chị là sáu triệu hai trương sẽ nhận về là chín mươi ba triệu tám trăm đồng phí bảo hiểm  
+Customer: này thì bên em sẽ check làm hai lần một lần là bốn triệu tám khi mà mình xác nhận giải ngân thành công tiền về tài khoản rồi thì bên em sẽ check một triệu tư và bên tổng công ty bảo hiểm sài gòn hà nội để hoàn tất hồ sơ cho chị thì cái khoản vay này là ba sáu tháng nhưng mà lúc nào chị cũng có quyền tất toán trước khoản vay ạ tức là khi nào mà chị có tiền ví dụ như chị làm ăn kinh tế tốt chẳng hạn đúng hoặc là có một nguồn tiền khác về mà chị muốn trả sớm  
+Customer: cái gì đấy  
+Agent: thì chị có thể là tất toán sớm khoản vay và tất toán sớm khoản vay thì mình chỉ chịu phí tất toán thì tất toán của bên em năm đầu tiên là năm phần trăm năm thứ hai là ba phần trăm và năm thứ ba là một phần trăm tối thiểu là hai triệu chị nhá ừ vâng ạ thì cái khoản này tất toán hồ sơ online được luôn chị nhá  
+Customer: rồi rồi tức là mình làm hồ sơ online nhưng mà nếu mà chị có tiền chị muốn tất toán online thì em cũng sẽ hướng dẫn chị tất toán online trên hệ thống của vpbank luôn ạ ừ dạ vâng ạ thì nếu mà chị muốn đăng ký khoản vay thì chị cho em hỏi là mình có wifi không hả chị  
+Agent: wifi hả vâng ạ hông chị  
+Customer: bốn gờ bốn gờ cũng được ạ nếu mà bây giờ cái app banking của agribank là chị vẫn đăng nhập bình thường đúng không ạ đúng rồi vâng nếu có bốn gờ bây giờ chị ẩn cuộc gọi của em xuống chị vào app em hướng dẫn mình đăng ký  
+Agent: ạ  
+Customer: ạ  
+Agent: không  
+Customer: ừ ừ  
+Agent: chị vào đấy không  
+Customer: đúng rồi chị  
+Agent: rồi đúng không ạ  
+Customer: đúng rồi sao đấy em rồi đây  
+Agent: nhấp vào cái khoản vay giúp em ạ  
+Customer: alo  
+Agent: ạ  
+Customer: ạ  
+Agent: ạ

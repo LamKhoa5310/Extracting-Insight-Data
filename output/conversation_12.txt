@@ -1,0 +1,91 @@
+Customer: alo ạ alo anh nhân nghe máy phải không ạ đúng rồi em
+Agent: chào anh em là ngọc ở bên agribank ấy thì em
+Customer: thế là mình có nhắn tin qua số điện thoại của em là không có vay năm mươi triệu phải không anh đúng rồi
+Agent: dạ vâng thì hiện tại là anh đang được duyệt chín mươi mốt triệu đồng nhưng mà nhu cầu của mình là chỉ muốn vay năm mươi triệu phải không ạ đúng rồi chín mươi nhiều quá anh không cần đâu
+Customer: thì bây giờ em tư vấn cho anh cái khoản vay năm mươi mốt triệu nhá năm mốt triệu
+Agent: có lẽ là năm mươi triệu ạ
+Customer: vay là bốn mươi bẩy tháng số tiền là năm mươi mốt triệu đồng lãi suất thì đang là hai mươi ba phần trăm năm tính theo dư nợ giảm dần
+Agent: theo lãi suất phạm thì sẽ rơi vào khoảng là mười ba chấm bốn mươi ba phần trăm tức là
+Customer: mình vay năm mươi mốt triệu trong vòng bốn mươi bẩy tháng ấy thì mỗi tháng anh sẽ trả cả gốc cả lãi sơ hoặc là một triệu sáu trăm bảy mươi nghìn đồng
+Agent: một triệu sáu trăm bảy mươi nghìn đồng ạ cả gốc cả lãi
+Customer: dạ vâng ngoài ra thì
+Agent: trước đây anh cũng vay tín chấp bên ngân hàng rồi thì anh cũng biết là vay tín chấp mà không có tài sản đảm bảo với ngân hàng thì sẽ mất phí bảo hiểm ạ tổng đài bảo hiểm của mình thì sẽ là bốn triệu năm trăm chín mươi sáu nghìn đồng và anh sẽ là bốn mươi sáu triệu bốn trăm linh bốn nghìn đồng ạ thì mình sim là nhu cầu của mình là vay năm mươi triệu thì anh phải vay lên tầm khoảng tầm năm lăm triệu
+Customer: nếu mà anh vay năm mươi mốt triệu đồng thì anh chỉ nhận về là bốn mươi sáu triệu đồng thôi ạ ừ
+Agent: mốt thêm mười bốn sao được rồi dạ vâng thì các khoản vay ngân hàng duyệt dựa vào cái hồ sơ vay vốn cũ nhé mình điền thông tin trực tiếp tại cái adrienne ngân hàng luôn hiện tại mình có đang sử dụng app đấy không ạ có anh dùng hàng tháng mà dạ vâng
+Customer: thì bây giờ anh vào trong app em hướng dẫn mình kiểm tra thông tin khoản vay trước nhé
+Agent: bây giờ làm đúng không
+Customer: thì anh và kiểm tra thông tin giúp em hạn mức đang ở trên app rằng là bao nhiêu thôi tại vì là hiện tại là anh đang có những khoản vay thì em
+Agent: naruto mình sẽ qua trực tiếp chi nhánh mới làm được anh kiểm tra
+Customer: trước thôi
+Agent: thì bây giờ kiểm tra cái gì
+Customer: anh kiểm tra cái hạn mức ở trên app xem là bao nhiêu ạ
+Agent: anh vào anh kiểm tra anh giữ máy đúng không ạ em hướng dẫn mình kiểm tra thôi chứ còn anh suy nghĩ bao giờ đăng ký thì em hướng dẫn ạ ừ em giữ máy ạ
+Customer: alo anh toàn bộ khoản vay ạ
+Agent: anh vào khoản vay là anh chọn là đăng ký một khoản vay online á
+Customer: rồi sau đó anh chọn là vay tiêu dùng không tài khoản đảm bảo
+Agent: ở cái mục số bốn ạ thì anh có thể là nó hiển thị hai cái phần là chọn hình thức vay phải không
+Customer: một cái là khách hàng cần phải qua chi nhánh địa chỉ giải ngân một là khách hàng đăng ký một trăm phần trăm
+Agent: mai anh xem có đúng không
+Customer: không a anh thấy hợp lý rồi mình ghi lại
+Agent: hạn mức vay bảy mươi bốn triệu
+Customer: bảy mươi bốn ngàn nhưng mà mười chín mươi mốt
+Agent: tối đa là chín mươi mốt triệu anh đang hiển thị là hai cái trường đúng không một đúng là khách hàng cần phải qua chi nhánh giải ngân một cái là khách hàng đăng ký một trăm phần trăm online đúng không trăm online em một trăm phần trăm
+Customer: dạ con lai ấy thì anh xem là đã hiển thị hạn mức vay là bao nhiêu
+Agent: vâng vâng
+Customer: a mức tối đa của cái phần năm bảy một trăm bảy mươi bốn triệu bảy trăm sáu mươi bốn ngàn ạ
+Agent: thế thì mình à
+Customer: bây giờ anh muốn đăng ký bao giờ thì anh muốn đăng ký
+Agent: anh đăng ký luôn bây giờ nè dạ vâng thế thì anh
+Customer: em đăng ký ngay
+Agent: à là lấy cái khoản đó luôn hả chứ không phân biệt xuống hả dạ không anh cứ chọn đăng ký ngay đi sau đó
+Customer: phí mình sửa thành năm mươi mốt triệu
+Agent: nhưng mà anh chọn đúng giúp em là đăng ký một trăm phần trăm giá online nhé
+Customer: đăng ký ngay rồi anh nhấn là đồng ý đi ạ sau đó thì nó hiển thị cho anh bước một thông tin khoản vay phải không anh
+Agent: alo mình facebook một chưa ạ anh chọn
+Customer: khoản vay thì anh thấy hiển thị số tiền năm mươi tư triệu đồng ạ
+Agent: mỹ ạ anh đang sửa thành năm mươi mốt triệu anh xóa đi anh thành năm mươi mốt triệu
+Customer: a rồi dạ vâng và tiếp tục đến cái thời hạn vay á thì trên hệ thống
+Agent: đang đợi là sáu mươi tháng anh soạn hai mươi đi anh để thành bốn mươi bẩy tháng ạ
+Customer: rồi rồi bốn mươi bẩy tháng tiếp tục đến nguồn trả nợ tú lương và có cái dòng thu nhập ấy thì anh để thu nhập của anh cao lên một chút anh ghé giúp em là một trăm triệu đồng
+Agent: đúng rồi nó ghi chú sử dụng vốn đúng không dạ không
+Customer: cái này thì không cần sửa đâu gần cuối nó sẽ có nguồn trở lại từ lương và có cái dòng thu nhập ấy thì anh
+Agent: hồ sơ của mình là một trăm triệu đồng ạ vâng vâng vâng vâng lãi suất giải ngân ninh hòa thì anh chọn là không tham gia
+Customer: sau đó thì anh ấn là đồng ý hoặc là tiếp tục hiển thị sang bước hai ạ rồi bữa hai bữa hai là thông tin khách hàng nhá em thấy là
+Agent: của mình chưa ạ rồi ok
+Customer: vâng đầu tiên là cái phần nơi cấp căn cước công dân ấy anh chọn giúp em là cục cảnh sát quản lý hành chính về trật tự xã hội ạ nơi cấp
+Agent: của căn cước công dân thì anh chọn là cục cảnh sát
+Customer: alo
+Agent: đúng rồi ạ
+Customer: anh xem là cái phần địa chỉ email đã có chưa ạ
+Agent: thôn hả em đúng kon tum dạ vâng
+Customer: anh để ý cái phần địa chỉ thường trú nhá thì ngân hàng để cho mình cái dòng địa chỉ chi tiết đúng không đúng rồi
+Agent: bên dưới nó có ba cái ô là tỉnh thành phố quận huyện ở phường xã thì anh nhập lại thông tin giúp em ạ
+Customer: anh chọn tỉnh thành phố trước sau đó thời điểm quận huyện là phường xã
+Agent: a rồi rồi ạ
+Customer: địa chỉ hiện tại thì anh tích vào là trùng trùng với địa chỉ thường trú ạ rồi phải không em
+Agent: tình trạng hôn nhân thì anh để độc thân giúp em nhé
+Customer: ghi là độc thân hả vâng anh cứ độc thân còn nếu mà mình đã là đã kết hôn ấy thì anh phải điện thoại thông tin của vợ nữa nên là anh là độc thân thôi ạ
+Agent: rồi chọn thông tin gì
+Customer: alo thông tin hai người liên hệ lại anh chọn hai rưỡi nhé anh chọn mối quan hệ lại họ và tên và số điện thoại hiện tại thì bên em sẽ không gọi thẩm định đâu ạ trong quá trình chẳng hạn như nào
+Agent: có chậm nợ hay không liên hệ được thì khoảng thứ hai ngày thôi ạ
+Customer: rồi anh đợi em chút xíu nha
+Agent: đăng nhập
+Customer: rồi xong rồi anh
+Agent: hai người ạ
+Customer: đến cái phần người giới thiệu nhé có cái mã bao ấy anh nhập giúp em là hai sáu bốn không ba
+Agent: ừ sau bốn không ba dạ vâng cái mã số
+Customer: anh cũng nhận như thế ạ anh xem là hiển thị tên là gì đấy ạ nguyễn thị linh đúng không
+Agent: hai sáu bốn không ba đúng rồi hiện tên là
+Customer: nguyễn thị linh phải không ạ đúng rồi
+Agent: đúng rồi đây là mã của nhân viên quản lý hồ sơ nhé kiểm tra hồ sơ giấy báo có giống vậy luôn hả đúng rồi ạ anh nhập anh nhập là hai sáu bốn không ba
+Customer: rồi ok đúng rồi
+Agent: đó thì anh tích vào cái ô vuông là trường hợp tương được đồng ý trong vay yersin cam kết với tiếp tục ạ nó hiện sang bước ba đấy anh
+Customer: qua tháng thứ ba là thông tin bảo hiểm khoản vay nhé cái này thì anh không cần điền người thụ hưởng thứ hai nữa tại vì người tuổi thứ nhất là anh rồi anh tích vào ô vuông cam kết chuyển tiếp tục ạ cam kết với bên bảo hiểm ấy cuối cùng
+Agent: tiếp tục sau đó thì cái bước là xác nhận lại thông tin khoản vay phải không ạ ừ đúng rồi anh tích vào tôi đã đọc hiểu rõ và đồng ý ấn tiếp tục
+Customer: sau đó thì anh nhập mã pin nhớ xác nhận giao dịch báo đăng ký thành công là được ạ thành công rồi em báo đăng ký thành công rồi anh đúng rồi
+Agent: đọc giúp em số tiền lên ạ số tiền là bao nhiêu đó là mình
+Customer: chút xíu thời hạn vay bốn mươi bẩy tháng lãi suất hai mươi
+Agent: phần trăm vâng vâng vâng
+Customer: bây giờ anh tham gia bình thường nhá chờ hồ sơ trên hệ thống thì em đang kiểm tra kết quả chắc là khoảng năm đến mười phút nữa em gọi lại nhé có kết quả thì em gọi lại cho anh
+Agent: rồi thì anh để ý điện thoại giúp em nhé ok
+Customer: dạ vâng em chào anh ạ

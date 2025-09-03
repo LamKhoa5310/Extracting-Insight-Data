@@ -1,0 +1,27 @@
+Customer: alo ờ  
+Agent: dạ anh tùng ạ em dũng với vpbank đấy ạ vậy anh có tiện  
+Agent: vâng để em hướng dẫn xác nhận giải ngân luôn đấy ạ  
+Agent: dạ vâng cái này phải xác nhận trước mười một giờ gọi lại không được đầu tiên ạ  
+Agent: anh giữ máy đăng nhập vào luôn giúp em nhé ừ  
+Agent: a anh vào được chưa ạ  
+Customer: một chút  
+Customer: a rồi em thấy rồi  
+Agent: rồi anh anh thấy xác nhận rồi đúng không  
+Agent: ở đây anh ấn vào cái sự xác nhận giúp em nhé  
+Agent: dạ chị xác nhận mẹ bé anh kiểm tra lại cho em thứ nhất là cái nguồn mình nhận tiền này là đuôi là  
+Agent: chín năm tám đúng không ừ  
+Agent: rồi cái phần lãi suất  
+Agent: anh chọn là không tham gia  
+Agent: anh kéo xuống dưới lãi suất linh hoạt anh chọn không tham gia rồi ok rồi  
+Agent: cái ngày trả nợ của anh sẽ là ngày mười lăm anh nhé  
+Agent: sau đấy anh ấn tiếp tục ạ  
+Agent: nhấn tiếp tục xong thì nó sẽ chuyển bước đến các phần là hợp đồng khoản vay thì anh đồng ý  
+Agent: anh nộp qua một lượt xong ấn đông ý ạ  
+Agent: sau khi anh ấn đồng ý thì nó chuyển đến các phần là xác nhận thông tin khoản vay thôi nghĩa là anh xác nhận lại cái phần giải ngân ạ  
+Agent: rồi xác nhận giải ngân thành công chưa anh  
+Customer: ừ đợi xíu  
+Customer: rồi ok  
+Agent: xác nhận giải ngân thành công rồi đúng không ạ  
+Agent: rồi anh anh bây giờ anh thoát ra một chút nhá rồi anh tí nữa có biến động số dư thì anh có thể vào lại ạ  
+Agent: dạ rồi để em tính năng đầu tiên luôn  
+Customer: alo

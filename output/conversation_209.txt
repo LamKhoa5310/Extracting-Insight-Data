@@ -1,0 +1,16 @@
+Customer: alo ngọc chị ngọc anh đang nghe máy đúng không chị ừ ừ  
+Agent: à em chào chị em gọi đến từ vpbank á chị ngân hàng việt nam thịnh vượng á trong đầu tháng sáu này bên em có hỗ trợ thêm cho chị cái nguồn vốn vay tiêu dùng đợt này đó chị chắc chắn là mình có  
+Agent: định vay để chi tiêu gì thêm không chị bên em hỗ trợ thêm cho mình  
+Customer: bao nhiêu dạ  
+Agent: bao nhiêu à đợt này bên em hỗ trợ gói vay cho mình đợt này là bốn mươi hai triệu á chị  
+Customer: chị có rồi  
+Agent: tức là chị vay được chưa em thấy trên hệ thống chưa ghi nhận  
+Agent: hỗ trợ thủ tục đơn giản lắm chị  
+Agent: duyệt sẵn cho chị trên ứng dụng agribank new nè không có thẩm định người thân gia đình của mình á chị ngọc anh  
+Customer: chị chị không có  
+Agent: dạ chị chị có rồi  
+Agent: dạ sao chị  
+Customer: chị không cần đâu chị có rồi  
+Agent: à với đợt này chị không có nhu cầu vay đợt này bên em có hỗ trợ thêm cho chị mở thêm cho chị một cái tài khoản thấu chi để dự phòng á không biết là chị đã nghe qua cái tài khoản thấu chi này  
+Customer: không chị  
+Agent: dạ rồi vậy em cám ơn chị

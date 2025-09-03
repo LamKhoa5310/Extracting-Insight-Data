@@ -1,0 +1,90 @@
+Customer: alo anh nghe được chưa biết được  
+Agent: thế anh lấy cái máy kia đăng nhập vào agribank new nhá rồi  
+Agent: vâng vào khoảng vay rồi khoản vay nó sẽ có phần mở khoản vay online cuối cùng đấy ạ đăng ký khoản vay online á  
+Customer: bây giờ mở khoảng vay online đúng không đúng rồi có thể  
+Agent: rồi rồi xong nó sẽ trafalgar cuối cùng nhá nó sẽ có phần là vay tiêu dùng không tài sản đảm bảo ạ bấm mở ngay  
+Customer: wifi  
+Agent: tiêu dùng xong cây xăng cà mau đúng không đúng rồi ở ngay đúng không đúng rồi mượn ngay  
+Agent: rồi rồi nó sẽ hiện ra cái phần là đăng ký ngay một trăm phần trăm online anh xem hạn mức là bao nhiêu đấy ạ tám năm triệu  
+Agent: đúng rồi anh bấm vào đăng ký ngay nhé  
+Agent: rồi sau khi bấm vào đăng ký ngay và sẽ hiện ra màn hình giới thiệu sản phẩm thì anh bấm đồng ý  
+Customer: rồi  
+Agent: rồi xong nó sẽ hiện ra cái phần à  
+Agent: số tiền vay là tám mươi lăm chị ơi thì hôm qua em thấy là anh cũng hỏi số tiền là sáu mươi triệu thì anh muốn vay tám năm hay là sáu mươi triệu  
+Agent: vâng thế anh xóa số tám năm triệu đi anh sửa thành sáu mươi triệu nhá  
+Agent: alo sáu mươi triệu chứ gì đúng rồi nhớ đủ số không nhớ đừng để sáu triệu ạ rồi  
+Agent: mười triệu anh trả sáu triệu  
+Agent: ở dưới thì sẽ có phần thời hạn vay anh sẽ thành ba sáu tháng giúp em nhé  
+Customer: thời hạn vay  
+Agent: thời hạn sử dụng không ngay cái phần với số tiền vay ấy có phần thời hạn vay luôn ý à thời hạn sáu tháng này đúng rồi xóa đi xã khánh ba tháng ba  
+Agent: mười sáu tháng đúng rồi vâng  
+Agent: xê ba sáu đây xong anh sửa xong thì bảo em nhá xong bước nào thì em đang lái xe  
+Agent: nói rồi kéo xuống dưới có phần thu nhập việt nam đồng ý  
+Agent: sơn ninh hòa giải ngân linh hoạt anh bấm là không tham gia  
+Agent: với cả có phần thu nhập việt nam  
+Agent: đồng ý thế anh để thu nhập một trăm triệu với nhé chọn là  
+Agent: không tham gia khác nhau ở nhà rồi  
+Agent: thu nhập một trăm  
+Agent: một trăm triệu đúng rồi nhớ đủ  
+Agent: không nhớ được để thiếu số không rồi rồi bấm tiếp  
+Agent: thủ tục ạ rồi rồi sau khi bấm tiếp tục thì nó sẽ hiện ra cái màn hình thông tin của anh có phần nơi cấp nơi cấp anh nhớ là nơi cấp chứng minh thư của anh ở đâu không  
+Agent: vâng chọn ý dạ người thân  
+Agent: nơi cấp chứng minh thư  
+Agent: đúng rồi đúng rồi  
+Agent: ừ thế có phần email anh xem có email của anh chưa ạ rồi rồi dưới nữa thì sẽ có phần là địa chỉ thường trú và địa chỉ hiện tại địa chỉ thường trú ấy thì anh nhập giúp em nhá tỉnh thành phố quận huyện phường xã rõ giúp em  
+Agent: chọn chọn chọn đấy ạ  
+Agent: chương trình thành phố thành phố  
+Agent: chú chọn nhi  
+Agent: phố chọn à đắk nông  
+Agent: ừ  
+Agent: trần thị thu đúng không huyện đắc glong  
+Agent: khai thái hà  
+Agent: à à rồi vâng  
+Agent: vậy là kích vô luôn nha đúng rồi kích vào địa chỉ hiện tại trùng địa chỉ thường trú rồi  
+Agent: thôn ở dưới nữa thì tình trạng hôn nhân anh để độc thân nhá  
+Agent: tình trạng hôn nhân huyện độc thân nữa thì sẽ có phần thông tin hai người hai người liên hệ anh cho em xin hai nghìn liên hệ vào nhá ai cũng được bạn bè đồng nghiệp người thân anh chị em ai cũng được bên em sẽ không gọi cho người tham chiếu nhé ừ  
+Agent: vâng ai đăng nhập nhập nhập  
+Agent: nhập rồi nhập số điện thoại rồi chứ gì dạ nhập mối quan hệ họ và tên và số điện thoại  
+Agent: tôi là chồng mà  
+Agent: alo chị bạn bè đồng nghiệp đúng rồi  
+Agent: thế chị bạn bè hoặc đồng nghiệp ạ không biết ai là ai cũng được  
+Agent: không anh cảm thấy người đấy kiểu không vay không có nợ xấu ai cũng được  
+Agent: ừ  
+Agent: a vậy bây giờ vậy như anh anh ghi tên vợ anh được không  
+Agent: ghi tên vợ anh thì anh để mối quan hệ là bạn bè  
+Agent: là anh chạy được không được ạ  
+Agent: ừ  
+Agent: alo  
+Agent: a không không chín  
+Agent: vâng  
+Agent: à người thứ hai nữa vâng  
+Agent: cũng được  
+Agent: alo  
+Agent: dạ  
+Agent: ạ  
+Agent: alo  
+Agent: rồi rồi xong ở dưới có phần nào thông tin giới thiệu ra viettel post đấy ạ  
+Agent: vâng anh nhập giúp em cả hai ô nhá ba ba năm tám năm  
+Agent: là nhập cái ô giao giao thẻ bắt buộc là nhập vô số gì đúng rồi nhập vào  
+Agent: vâng  
+Agent: ba ba năm tám năm  
+Agent: ba năm tám năm rồi thế cũng thế  
+Agent: phải ạ có phần salesforce cũng vậy luôn đúng không  
+Agent: ba năm tám năm  
+Agent: à mà năm tám năm  
+Agent: bấm trường hợp tương đương vpbank đồng ý cho vay ạ bấm tích vào bấm tiếp không biết đâu  
+Agent: vâng  
+Agent: rồi sau khi mà bấm tiếp tục thì nó sẽ hiện ra cái phần thông tin bảo hiểm ý thì anh kéo xuống dưới nhá có phần cam kết bên mua bảo hiểm đấy ạ bấm tiếp tục ạ  
+Agent: a rồi rồi  
+Agent: ở dưới thì sẽ có phần là  
+Agent: sẽ hiện ra màn hình xác nhận ý thì ở dưới có phần là tôi đã có rồi đúng rồi  
+Agent: rồi xác nhận  
+Agent: rồi rồi thành công chưa anh nhập mã pin và  
+Agent: rồi  
+Agent: bin và xác nhận giao dịch  
+Agent: rồi xác nhận giao dịch với em đúng rồi xác nhận đi ạ rồi rồi thành công rồi đúng không anh thành  
+Agent: rồi anh đợi  
+Agent: năm phút nhá em kiểm tra cái thông tin khoản vay và em phê duyệt cho phía dưới nó có gửi kết quả sao không cần phải bấm gửi kết quả đâu đợi em năm phút  
+Agent: vâng có gì tí em sẽ gọi điện lại cho anh anh cứ ở đấy nhé đừng về đừng xã về cửa đại đi rồi rồi ok  
+Agent: năm phút nữa em gọi lại  
+Customer: ừ vâng

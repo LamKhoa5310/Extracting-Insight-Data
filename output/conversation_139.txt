@@ -1,0 +1,41 @@
+Customer: alo alo  
+Agent: dạ em chào anh em gọi cho anh từ bên ngân hàng agribank ạ  
+Customer: vâng ngân hàng có thể chuyển khoản vay vốn là hai trăm triệu ấy anh có nhu cầu vay không anh  
+Agent: hai trăm triệu à vâng ạ  
+Customer: cái này là duyệt cái khoản vay này là món vay của cá nhân hay là món vay của công ty em  
+Agent: tính cá nhân anh ạ  
+Customer: em đang bận  
+Agent: à anh có nhu cầu đấy ừ  
+Customer: vâng cái này thì em  
+Agent: gửi anh cái thông tin của khoản vay nhá  
+Customer: anh có nhu cầu vay luôn một trăm triệu trước không tại vì  
+Agent: cái này hồ sơ nếu mà anh lên đến hai trăm triệu thì sẽ có một trăm triệu đi tranh luận online và một trăm triệu là sẽ cầm ra quầy để ký giấy tờ ấy  
+Customer: vâng anh đang dùng cái ứng dụng app gmail không anh  
+Agent: anh có dùng  
+Customer: anh đăng nhập hộ em vào cái app bên new nhé để em để em đọc thông tin cho anh trước nhá kỳ hạn  
+Agent: này lãi suất thấp tớ đấy anh cân nhắc lại nha lãi suất  
+Customer: ừ  
+Agent: em tư vấn cho anh cái khoản vay này  
+Customer: của anh thì em sẽ lên tới là một trăm triệu một lần nhé  
+Agent: năm triệu này chỉ vay là ba sáu tháng lãi suất là hai phần trăm một năm theo dư nợ gốc giảm dần thì mỗi  
+Customer: chỉ cần thanh toán cho ngân hàng là ba triệu bảy trăm sáu mươi bảy nghìn  
+Agent: một tám ba ba triệu sáu trăm ba triệu bảy trăm sáu bảy nghìn nha rồi rồi  
+Customer: rồi ok em lái xe hai mốt phần trăm ạ  
+Agent: ngoài ra thì nó có phát sinh cái phí bảo hiểm khoản vay nhá còn phí bảo hiểm  
+Customer: khoản vay của anh ấy là của anh sơn  
+Agent: là sáu triệu hai trăm nghìn trên một trăm triệu anh hậu  
+Customer: chứ không phải một trăm triệu à vâng thực nhận của anh sẽ là chín mươi ba triệu tám trăm nghìn  
+Agent: nghĩa là mình vay thẻ thanh toán lại cho nó chín mười ba triệu sáu trăm thôi đúng không ạ  
+Customer: chín mươi ba triệu tám trăm đang thực nhận đấy ạ  
+Agent: số này là hồi giải ngân theo cái số tiền đó luôn chứ mình không phải nộp tiền vào chị vâng người ta  
+Customer: cái giải ngân thì người ta sẽ trừ luôn cho anh chi phí mà  
+Agent: rồi rồi đấy là cái phí bảo hiểm khoản vay ấy mà  
+Customer: anh nhiều lần anh biết rồi mà đúng không ạ rồi rồi ok em rồi rồi bây giờ anh đăng nhập hộ em cái email của anh nhá em hướng dẫn anh ạ em  
+Agent: anh chỉ để anh vào đây  
+Customer: cái này là vay online luôn hả em dạ  
+Agent: vâng vay theo hình thức online có cần  
+Customer: mình trả góp anh tự làm được  
+Agent: ừ em gửi đấy anh  
+Customer: thử lại chỗ nào không hiểu thì em gửi thông tin của em để chỉ có cái gì không hiểu thì zalo em để anh hỏi nhá dạ vâng  
+Agent: vâng ạ ok ạ  
+Customer: alo

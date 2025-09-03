@@ -1,0 +1,14 @@
+Customer: alo alo  
+Agent: em gọi cho mình từ bên ngân hàng agribank á thì bây giờ chị có điện lên hồ sơ chưa em hỗ trợ  
+Customer: hả chị lên hồ  
+Agent: vay em hỗ trợ  
+Customer: à em ở chỗ nào  
+Agent: bên ngân hàng vpbank đó chị  
+Customer: vâng  
+Agent: thế thế em là duyên huyện gì đó à đúng đúng rồi đúng rồi chị ạ em hỗ trợ chị  
+Customer: à nhầm số chị ơi  
+Agent: đang đang đang làm việc với ai đây  
+Agent: hoặc là em là quỳnh em được bạn nhờ hỗ trợ chị  
+Customer: vâng à dạ chị  
+Agent: đăng nhập vào thì mình vẫn chị nhá chị dùng wifi rồi bốn gờ ạ  
+Customer: bạn ấy

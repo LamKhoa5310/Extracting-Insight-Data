@@ -1,0 +1,110 @@
+Customer: alo vâng  
+Agent: chị đăng nhập vào app đi em hướng dẫn chị giải ngân ạ  
+Customer: vâng ạ  
+Agent: ạ  
+Customer: rồi rồi  
+Agent: vào phần khoản vay nó sẽ có sự xác nhận luôn ấy chị  
+Customer: rồi xác nhận  
+Agent: chị thấy chưa chị ánh  
+Customer: rồi xác nhận đi ạ  
+Agent: nó để nó để là số tiền  
+Agent: lãi suất thời gian vì chữ pin đó vâng xã nếu mà chị chọn đầu tiên chọn cho em cái lãi suất linh hoạt giải ngân linh hoạt động không tham gia đi  
+Customer: vâng  
+Agent: nhân viên  
+Agent: dạ không tham gia nó tự dứt gốc  
+Agent: cô chọn đi quan trọng không  
+Customer: ra  
+Agent: rồi chị chọn à chị xem lại cho em lại thông tin họ tên của chị này có phải là lê thị bích quý này số  
+Agent: căn cước công dân đuôi không bốn tám địa chỉ số điện thoại ngày tháng năm sinh số tài khoản giải ngân số tiền được phê duyệt  
+Agent: thời gian vay ba sáu tháng như em tư vấn số  
+Customer: ừ tiền được phê duyệt này  
+Agent: có phải là  
+Agent: trả hàng tháng  
+Customer: rồi  
+Agent: miranda duyệt chín bảy lãi suất  
+Agent: bảy phần trăm năm rồi chênh lệch  
+Agent: bốn mươi bảy tháng đúng rồi  
+Agent: đường lộ cho vay là mười chín trăm năm số tiền phải trả hàng tháng là ba ba tám chín bảy ba bảy vâng  
+Agent: đây là hàng tháng việt nam đúng rồi  
+Agent: ngày mười lăm theo hồ sơ cũ ngày mười lăm hả chị  
+Customer: ngày năm ngày năm vâng theo giúp em theo cái khoảng hai cái khoản vay cũ của chị là một trăm năm mươi chín trăm linh năm mới nhận dạy  
+Agent: vâng là bảy mươi ba một một đồng là cái gì  
+Agent: đấy là số tiền của chị trong tài khoản có bảy mươi nghìn ba trăm mười một đồng số  
+Customer: vâng ạ  
+Agent: sáu sáu ba đúng không miễn phí bảo hiểm  
+Agent: ờ phí bảo hiểm này chị xem đúng chưa  
+Customer: dạ  
+Customer: vâng  
+Agent: chị thấy đúng không đúng như em tư vấn cho ạ phí bảo hiểm khoản vay nó sẽ trừ  
+Agent: một lần duy nhất khi giải ngân và sau đó số tiền chín bảy triệu đổ về sau  
+Agent: số tiền được phê duyệt  
+Customer: không  
+Customer: không chị em không nghe rõ chị được để xa gần cái quạt quá  
+Agent: à rút tiền giản cho mục đích mua bảo hiểm gì  
+Agent: dạ dạ cho mục đích  
+Agent: mua bảo hiểm tín dụng là sáu triệu một trăm bảy mươi tám  
+Agent: phùng văn phòng  
+Agent: vâng khoản vay nào cũng có phí bảo hiểm khoản vay này như trên hệ thống thì cũng có phí bảo hiểm như chị nhìn thấy nó sẽ chi trả rủi ro nhanh trong vòng ba năm nếu mà có vấn à bốn năm có vấn đề gì thì bên bảo hiểm sẽ chi trả tiếp khoản vay mà không phải là người nhà hay là mình chi trả ấy chị  
+Agent: à cái này là nó trừ một lần xuyên suốt phải không chị  
+Agent: duy nhất  
+Agent: rồi phục vụ nhu cầu mục đích  
+Agent: rồi phục vụ để yêu cầu đời sống thanh toán phí bảo hiểm yến  
+Agent: rồi nó để trả nợ  
+Agent: đầu tiên là ngày năm tháng bảy hai không mười bốn số tiền bảo hiểm số tiền bảo hiểm một chín mươi bảy triệu  
+Agent: ủa gì  
+Agent: số tiền mà trên cái phí bảo hiểm sáu triệu không trăm chín mươi bảy triệu á chị chị hiểu ý em không  
+Agent: cái này cái hàng đầu tiên nó để là số tiền bảo hiểm hạn thứ hai  
+Agent: và phí bảo hiểm  
+Agent: số tiền được số tiền của chín mười bảy triệu là của phí bảo hiểm là sáu triệu không trăm bảy mươi tám nghìn thì nó đang ghi như vậy cho chị hiểu rõ là cái số tiền của chị đang được khoản vay được phê duyệt trên mười bảy triệu ấy à rồi  
+Agent: lãi suất sinh hoạt để ngân rồi tự động nó chọn vô lại không tham gia rồi  
+Customer: vâng  
+Agent: chiều đóng ồn lắm rồi vâng  
+Agent: rồi bây giờ chị ấn tiếp tục đồng ý để nhập otp ạ  
+Agent: thế em có nhớ cái số tài khoản của chị không có rảnh nó để sẵn ở trên này mà chị không nhớ sáu sáu một bốn tám tám ba số tài khoản của chị đúng không đúng rồi tại vì trên hệ thống nó linh động rồi không không có sai sót gì hết rồi  
+Customer: rồi  
+Agent: không phải là chị đóng luôn đúng rồi  
+Agent: rồi tiếp tục tiếp tục  
+Agent: xong chị nhập otp thôi  
+Agent: nó để là hợp đồng vay này rồi chị ơi  
+Agent: ý  
+Agent: rồi mã otp chị nhập giận  
+Agent: nhập mã pin bốn số và xác nhận giao dịch thương  
+Agent: arjen vietjet nhận giải ngân thành công  
+Agent: vậy bây giờ chị đang thất hẳn ra giúp em để em cập nhật tiền cho chị về hệ thống rồi xong chị đăng nhập vào lại chị thấy tiền rồi đấy  
+Agent: ngách phải không vâng thoát ra  
+Agent: rồi chờ em một tí  
+Agent: rồi chị đăng nhập vào lại đi chị thấy tiền rồi đấy  
+Agent: mình đăng nhập lại  
+Customer: ừ  
+Agent: ashley bảy gì cứ đăng nhập vô là nó văng ra ta chị thoát hẳn add zalo  
+Customer: rồi  
+Agent: rồi chị vào ở cái ở cái ở cái trang chủ ấy ở bên trên luôn có họ tên của chị có số tài khoản đó chị ấn vào mắt đi nó hiện ra tiền luôn rồi đấy  
+Agent: sao nó kêu là chín mươi chín chín  
+Agent: một sáu bốn bốn tám chín  
+Agent: mười triệu chín chín đúng không nó trừ phí bảo hiểm của chị là còn chín triệu chín trăm chín mươi triệu à  
+Agent: số chín trăm hai mươi mốt nghìn nhưng mà trong tài khoản của chị lúc nãy có bảy mươi nghìn nữa  
+Agent: à đúng không đúng chưa ừ đúng đúng tiền về chưa  
+Agent: số một bốn bốn  
+Agent: nó trừ phí bảo hiểm đi vào trong tài khoản của chị còn bảy mươi nghìn là nó sẽ rơi vào là chín triệu chín trăm chín mươi mốt nghìn đấy  
+Agent: dạ với lại cho chị hỏi xíu cái thẻ cái thẻ  
+Agent: cái cũ  
+Agent: tín dụng của bên mình á hạn mức cấp mười mấy triệu á là chị muốn nâng lên được không  
+Agent: tạm thời chưa lương được chị ạ từ khi chị cứ giao dịch đi khi nào có lương thì em sẽ nhắn tin cho chị là tự động nâng tự động thôi còn hiện tại là trên hệ thống thì em thấy cập nhật chưa đồng nâng  
+Agent: tại vì cái thẻ này chị làm lâu lắm rồi á mà khách hàng  
+Agent: em mờ từ năm hai không hai mốt mà hạn mức của mười bốn triệu thôi  
+Agent: chi à  
+Agent: thế thì tặng đợt vừa rồi chị không được nâng tự động thẻ tín dụng ạ  
+Customer: vâng  
+Agent: thì để em kiểm tra nếu mà có nâng tự động thì em sẽ nhắn tin lại cho chị ấy tại vì hiện tại trên hệ thống thì em lại thấy chưa được có nâng hạn mức lên mà  
+Agent: viettel  
+Agent: quá vậy chị đang  
+Customer: ừ định là chị hủy cái thẻ đó đó  
+Agent: hoặc là chị có thể hủy khi nào có thể mới được nâng hạn mức lên thì em sẽ hỗ trợ mở thẻ mới  
+Agent: đúng không chị có hiểu gì hết không alo à vâng thì nếu mà chị chị nạp tiền vào chị hủy luôn đi chị hủy xong có gì nếu mà được nâng hạn mức lên thì em sẽ hỗ trợ chị mở thôi ừ  
+Customer: rồi rồi dạ vâng vậy để có gì có gì  
+Agent: quá tổ ba tây chị lên tại sim này chị đi về quê rồi à vâng thế thì có gì hay như thế nào khi nhắn tin lại cho em nhá em hỗ trợ chị thêm nhé  
+Agent: cho chị xin số cho chị đi  
+Agent: vâng vâng  
+Agent: em chào chị ạ dạ rồi  
+Agent: cám ơn anh nhiều nha dạ vâng em chào chị  
+Customer: ừ

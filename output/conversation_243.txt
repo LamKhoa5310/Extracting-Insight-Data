@@ -1,0 +1,60 @@
+Customer: alo ạ dạ vâng vâng anh ơi em bảo là các bạn ấy anh đăng ký lâu chưa  
+Agent: dạ rồi nãy giờ vậy chị  
+Customer: và bao nhiêu phút rồi ạ  
+Agent: mười lăm hai chục phút gì rồi à rồi các bạn có nói qua cái bảo hiểm khoản vay các thứ gì cho anh không  
+Customer: dạ không chị đưa cái tờ giấy đề nghị ok à  
+Agent: trong vòng về luôn  
+Customer: vâng vâng anh ơi anh có nhớ cái lãi suất một trăm triệu qua ngày hôm qua là lãi suất như nào không anh  
+Agent: vâng chị cứ nói lại đi chị  
+Customer: rồi cái khoản này của anh thì em thấy trên này của anh võ khoản vay này của anh là một trăm triệu lận  
+Agent: năm triệu này của anh thì lãi suất nó rẻ thôi lãi suất theo dư nợ giảm dần còn hai ba thì lãi suất  
+Customer: khu hệ thống của anh có một phẩy không bảy rồi nên là trung bình  
+Agent: ngày mười tám triệu thì mất có khoảng một trăm lẻ một triệu không trăm bảy mươi nghìn tiền phí  
+Customer: tiền lãi một tháng  
+Agent: giá cả gốc cả gốc và lãi của anh thì mỗi tháng thanh toán là ba triệu tám  
+Customer: hai triệu tám thế khoản này của anh thì nó sẽ trừ đi  
+Agent: những khoản vay của anh thì bảo hiểm  
+Customer: mail của anh thì em thấy trên này của anh trừ mất tổng cộng ở trên này của anh nếu mà sáu triệu hai  
+Agent: như thế là sáu triệu  
+Customer: hoa và bảo hiểm  
+Agent: cái bảo hiểm khoản vay và bảo hiểm khoản vay của anh là bốn triệu tám cộng thêm bảo hiểm cá nhân của anh một triệu tư thì trừ một lần duy nhất thôi là các thứ hai anh nhận về là chín mươi ba triệu tám trăm  
+Customer: nếu trong trường hợp xảy ra vấn đề về sinh mạng của công ty bảo hiểm đứng ra thanh toán cho bên em  
+Agent: giá toàn bộ thì bây giờ anh em thấy trên này của anh thì có cái tài khoản nhận tiền vào tài khoản nào ấy nhở  
+Customer: bảy hai a  
+Agent: bảy ba chín không hai không chín một chín chín năm rồi  
+Customer: cái khoản này tài khoản này của anh thì nếu mà trong trường hợp này nhé khi nào anh đi làm anh có thời gian tất toán ấy thì anh sẽ tất toán theo kiểu là cho tanaka nhất cái thứ hai là trong mười hai tháng đầu thì phí tất toán là năm phần trăm mười hai  
+Agent: đâu thì chị thanh toán xuống một phẩy ba phần trăm tuổi quận hai triệu thôi thì thời gian tất toán anh thích  
+Customer: tất toán nào thì tất toán còn  
+Agent: à vấn đề không thanh toán thì cũng không sao em thấy cái này của anh thì vẫn ở hiện tại là mình ở tân an hay ở đâu anh à đúng rồi à  
+Customer: rồi anh đọc lại địa chỉ ngày tháng năm sinh cho em với  
+Agent: ừ ngay địa chỉ hả bốn hai cả hai mươi nguyễn huệ  
+Customer: phường một thành phố tân an tỉnh long an ngày hai tháng chín một chín sinh ngày tháng năm sinh là hai tháng chín một chín chín lăm  
+Agent: dạ đúng rồi ạ anh anh anh  
+Customer: đăng nhập vào agribank mail đi em xác nhận giải ngân mà bây giờ  
+Agent: máy không có mạng  
+Customer: à không có mạng ạ ừ  
+Agent: nói chuyện với anh vừa có mạng đấy thôi  
+Customer: cho một cái máy khác  
+Agent: khác đâu rồi mai  
+Customer: đang nói chuyện với chị lộn máy bên trả lại máy khác nữa à vậy sao lắm máy đấy ạ vâng anh ơi em bảo này à anh đọc lại cho em số tài khoản nợ là bao nhiêu nhở bảy ba chín  
+Customer: à bẩy ba chín không hai không chín một chín chín lăm  
+Agent: không hai không chín một chín chín lăm  
+Customer: một năm chín chín lăm vào em đọc lại nhá bẩy ba chín không hai không chín chín mươi lăm đúng không  
+Agent: rồi rồi à anh ơi anh bây giờ  
+Customer: trên máy nào để liên lạc với anh để chị để mà để mà gì nhở  
+Agent: thôi bây giờ chị sao giờ xác nhận sao chị à xác nhận thì anh sẽ vào app ban nhau thôi  
+Customer: em kiểm tra cho em vào phần khoản vay  
+Agent: anh có phần xác nhận thì anh chọn vào phần là xác nhận xong thì anh chọn cho em cái phần lãi suất lãi suất ưu đãi thì anh chọn là lãi suất không tham gia  
+Customer: đấy  
+Agent: ừ  
+Customer: vâng vâng vâng  
+Agent: lãi suất ưu đãi là không tham gia đúng không lãi suất linh hoạt không tham gia  
+Customer: vâng thế anh để thử em lưu lại  
+Agent: ừ  
+Customer: ạ  
+Agent: ạ em đọc kỹ anh đọc ngày tháng trả nợ của anh nhớ kiểm tra kỹ đấy bởi vì là hôm qua có một người mà nhầm tài khoản  
+Customer: nhầm tài khoản các thứ của anh đấy anh đọc kiểm tra kỹ vào  
+Agent: nhưng vào khoản vay đi  
+Customer: nội bộ của anh thấy có cái bộ hồ sơ đang chờ giải ngân hồng  
+Agent: à bây giờ chị đợi xíu để em kiểm tra có gì rồi em nhắn chị ok  
+Customer: ạ

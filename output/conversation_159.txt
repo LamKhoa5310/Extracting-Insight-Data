@@ -1,0 +1,96 @@
+Customer: alo  
+Agent: alo em chào anh ạ anh huy đang nghe máy phải không anh  
+Customer: vâng em nghe liên hệ với anh từ ngân hàng việt nam thịnh vượng vpbank  
+Agent: à ngân hàng bên em trong tháng này có duyệt đến anh khoản vay tín chấp không tài sản đảm bảo bốn tám triệu ạ thì trong thời gian này anh có nhu cầu sử dụng còn bốn này không ạ  
+Customer: không em  
+Agent: vâng thế để lại thông tin nha nếu mình cần dùng liên hệ ngân hàng hỗ trợ mình á  
+Customer: bốn tám đường mình về mua gói tài khoản năm triệu  
+Agent: cái gói phí bảo hiểm khoản vay hả anh chắc chắn là mình sẽ mất cái phí bảo hiểm rồi tại vì mình không có không có thể nào mà  
+Customer: bảo hiểm là hơn một triệu nó khác với cả một gói bảo hiểm khác nữa cơ à bên em có hai phần bảo hiểm khoản vay và bảo hiểm người đi vay có bảo hiểm  
+Agent: phải vay ấy hả anh  
+Customer: năm triệu không trăm lẻ năm  
+Agent: à anh đợi em một chút em kiểm tra thử cái hồ sơ của mình xem là tổng bảo hiểm bao nhiêu nhé  
+Customer: anh cứ giữ máy giúp em một chút xíu đi tại vì  
+Agent: không thể nó lên tới tầm năm triệu được không  
+Customer: rồi  
+Agent: đợt trước mình vay cũng là vpbank mình mất  
+Customer: ừ  
+Agent: ngày ba mươi triệu  
+Customer: mà mình mất một triệu tiền bảo hiểm giải ngân  
+Agent: hai tám triệu mấy  
+Customer: à khoản bảo hiểm  
+Agent: năm triệu  
+Customer: ngõ hai tư triệu mấy  
+Agent: tức là anh đăng ký tại quầy giao dịch của agribank hả anh  
+Customer: đăng ký qua một nhân viên  
+Agent: anh đăng ký qua app của vpbank ạ  
+Customer: qua một một nhân viên tư vấn  
+Agent: dạ vâng tại vì em thấy trên anh đăng ký đi lâu chưa tại vì em thấy trên hồ sơ như hồ sơ của anh hiện tại chưa có khoản vay nào được giải ngân đấy không mình mình mình mình tất toán lâu rồi  
+Customer: mấy tháng rồi còn mấy tháng  
+Agent: vâng anh vay thời gian ngắn thôi à  
+Customer: không mình vay hai mươi tư tháng  
+Agent: vâng vâng sao đấy  
+Customer: mình vay được  
+Agent: hai chín tháng  
+Customer: vâng vâng vâng vâng vâng  
+Agent: nếu như hiện tại hiện tại em kiểm tra hồ sơ cho anh này thì còn khoảng bốn tám triệu thì cái tổng số bảo hiểm của mình là ba triệu một trăm hai tám nghìn thôi và không đến năm triệu thôi anh ạ không biết  
+Customer: chắc là hôm trước là mình hết hơn ít hơn sáu triệu đồng  
+Agent: tổng bảo hiểm hơn sáu triệu cơ ạ  
+Customer: vâng  
+Agent: vâng cái cái đợt đấy anh vay bao tiền ba mươi triệu anh vay ba mươi tây  
+Customer: trường hợp đồng bảo hiểm hơn sáu triệu bảo hiểm  
+Agent: đấy là  
+Customer: một triệu mấy  
+Agent: vâng  
+Customer: một triệu sáu một triệu sáu  
+Agent: xong lại bảo là thêm một cái khoản vay thêm một khoản bảo hiểm gì trong gửi cho giám đốc  
+Customer: vâng vâng vâng  
+Agent: dạ vâng tại vì em  
+Customer: anh là tết anh trước đây chắc là anh vay anh vay rồi thôi anh tất toán rồi nên là cái hồ sơ nó đang không hiện lên đây mà em lại khả năng không quản lý hồ sơ đấy  
+Agent: của anh còn hiện tại thì như là em được gửi thông tin về để hỗ trợ anh nhá thì cái khoản vay của anh trên tổng bảo hiểm của mình có ba triệu một trăm hai tám nghìn thôi thì nó sẽ không đến tầm năm triệu hay sáu triệu đâu anh ạ  
+Customer: đó thì khi  
+Agent: bốn tám triệu thì mình nếu mà mình vay  
+Customer: thì mình trả trong vòng ba sáu tháng  
+Agent: hiện tại nhá hiện tại thì cái hiện tại thì cái thời hạn tối thiểu của anh tức là trong vòng hai mươi tư tháng tức là trong vòng hai năm thì em đang tính theo hồ sơ hai năm của anh bây giờ anh có muốn nâng cái thời hạn nên không  
+Customer: thế bây giờ nếu mà trả trong ba sáu tháng  
+Agent: giá bao nhiêu tiền một tháng à  
+Customer: trong vòng ba sáu tháng ba sáu tháng thì mỗi tháng anh sẽ trả khoảng tầm hai triệu mốt hai triệu mốt là cả gốc cả lãi nhưng mà anh lưu ý giúp em này cái bảo hiểm này nó sẽ là hỗ trợ anh khoản vay trong suốt quá trình anh vay nên là khi mà anh đăng ký vay hai tư tháng ba sáu tháng thì cái gói bảo hiểm nó sẽ khác nhau nha tại vì nó còn dựa vào cái thời gian đấy anh  
+Customer: ừ  
+Agent: đây là như lúc đầu em gửi cho anh là nếu mà hai mươi tư tháng thì tổng bảo hiểm của anh nó chỉ nó chỉ có tầm ba triệu một trăm hai tám nghìn thôi nhưng mà nếu anh nâng cái hạn thời gian nên là ba mươi sáu tháng thì cái bảo hiểm của anh sẽ là ba triệu chín trăm chín hai nghìn anh nhá  
+Customer: nên là vâng thế bảo hiểm là đầu tiên loseby theo cái số tiền vào cái thời hạn nữa  
+Agent: na là bốn mươi triệu  
+Customer: triệu bốn mấy triệu ạ  
+Agent: bốn bốn triệu ạ  
+Customer: vâng ba sáu tháng phải không anh  
+Agent: vâng nếu mà bốn bốn triệu trong vòng ba sáu tháng lãi suất của nó vẫn ba mốt phần trăm trên một năm theo dư nợ giảm dần tức là càng về sau thì số tiền lãi phát sinh nó càng giảm đi thì tính  
+Customer: ra thì mỗi tháng số tiền cả gốc cả lãi anh sẽ trả nó sẽ rơi vào tầm một triệu chín anh nhé  
+Agent: một triệu chín ạ  
+Customer: vì cái này thì mình sẽ liên hệ sau  
+Agent: hiện tại mình chưa cần lắm  
+Customer: vâng  
+Agent: và cái hạn mức này hiện tại bên em đang hỗ trợ  
+Customer: đến hết ngày mùng bảy nhé tại vì bên em là đến mồng bảy nó xét duyệt lại hồ sơ của khách hàng một duyệt lại tất cả  
+Agent: hồ sơ của khách hàng để đưa ra cái hạn mức thì một là có thể tăng giảm cái này thì hệ thống hệ thống được duyệt thì bên em sẽ tiếp nhận thông tin thôi nên là anh cứ lưu ý về cái phần hạn mức này bên em hiện tại hạn mức bốn tám triệu này được hỗ trợ đến hết ngày mùng bẩy tháng ba nhá tức là đến hết ngày kia anh được  
+Customer: vâng thì ở đây em sẽ kết bạn zalo với anh nhá  
+Agent: còn nếu mà mình muốn vay nếu mà vay khoảng bao lâu  
+Customer: bên em hỗ trợ anh đăng ký rất là nhanh thôi đăng ký ngay trên app của agribank ấy cái app chuyển tiền của anh đấy đăng ký mất tầm mười phút thôi hệ thống ngân hàng việt trong tầm mười phút nữa có kết quả là bên em có hỗ trợ anh giải ngân trực tiếp về máy luôn được không mất thời gian lâu của anh đâu tại vì  
+Agent: thì là của mình là khách hàng đã được phê duyệt sẵn rồi có thông tin hồ sơ phiếu đăng ký ngay trên hệ thống cho anh rồi anh chỉ cần lên đó anh xác nhận thông tin đăng ký hệ thống duyệt cái hồ sơ này của anh là bên em có thể hỗ trợ xác nhận giải ngân tiền về tài trực tiếp tài khoản cho anh luôn anh nhá  
+Customer: vâng  
+Agent: vậy cái này thì tại vì của mình là có hồ sơ sẵn nên nó nhanh mắc mình không cần phải chờ đợi một hai ngày gì đâu  
+Customer: vâng vâng  
+Agent: ờ anh anh có dùng zalo số này không  
+Customer: đúng số khác anh  
+Agent: số zalo cho em gửi cái thông tin này thông tin bằng tính em vừa đọc qua zalo cho anh nhá  
+Customer: rồi ok vâng  
+Agent: anh cho em xin số zalo của anh ạ không tám không  
+Customer: tám năm tây  
+Agent: hai một  
+Customer: ba ba bẩy bao nhiêu ạ  
+Agent: ba ba bẩy bẩy một ạ  
+Customer: đinh vũ quốc huy em thanh agribank em xin phép kết bạn với anh nhá em cũng sẽ gửi cho anh cái bảng tính này qua zalo luôn thì anh muốn lấy bàn tính luôn bốn tám triệu mắc không bốn tám  
+Agent: vâng thế em gửi cho anh cái bảng bốn tám triệu ba sáu tháng hai tư tháng này trên một bốn bốn triệu ba sáu tháng hai tư tháng để anh anh cân đối nhé  
+Customer: vâng thế anh anh thấy cái thời hạn là cái cái hạn mức này được duyệt  
+Agent: hết hết ngày kia nhá nên là nếu mà mình có đăng ký sớm thì anh nhắn lại cho em nhé à nhiều khi là nhiều khi là  
+Customer: bên em thì còn có một cái hình thức đăng phí nữa là hỗ trợ anh là đang có thì anh đăng ký nhưng mà bên em giữ hồ sơ cho anh bảy ngày nếu mà trong bảy ngày đấy anh giải ngân thì bên em hỗ trợ anh xác nhận giải ngân còn nếu không thì em sẽ hủy hồ sơ thì mình chỉ là bước đăng ký thôi chứ chưa khi mình chưa giải ngân thì mình chưa mang nợ gì của ngân hàng anh nhớ rồi  
+Agent: thế là có gì anh cứ nhắn cho em hỗ trợ anh nhá rồi ok  
+Customer: dạ

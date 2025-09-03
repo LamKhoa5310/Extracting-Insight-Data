@@ -1,0 +1,39 @@
+Customer: alo alo anh hiếu ạ đúng rồi  
+Agent: dạ vâng em hiền ở bên vpbank đây anh tài khoản vay này của mình được duyệt rồi ý thì bây giờ em xin phép tư vấn lại về cái khoản vay cho mình một chút nhá sau đó thì em sẽ xác nhận giải ngân cho mình rồi  
+Agent: dạ vâng khoản vay này của anh thì đang được duyệt hạn mức là bốn mươi hai triệu này và kỳ hạn trả góp là hai mươi ba tháng ba  
+Agent: vì là khoản vay này của anh ấy là khoản vay tín chấp linh khi anh đăng ký nó sẽ có cái bảo hiểm đó là bảo hiểm khoản vay là một triệu bốn trăm bốn mươi chín nghìn và bảo hiểm dành cho người đi vay là một triệu tư thì cái số tiền thực ý mà anh nhận được về tài khoản thì sẽ là ba mươi chín triệu một trăm năm mươi mốt nghìn và em tạm tính thì cái số tiền mình sẽ phải trả hàng đều hàng tháng cả gốc cả lãi là hai triệu bốn trăm năm mươi sáu nghìn một tháng  
+Customer: vâng vâng vâng  
+Agent: thì bây giờ em xác nhận giải ngân cho mình nhá thì anh đọc lại cho em cái số căn cước công dân của anh với ạ  
+Customer: không không một không dạ rồi ạ  
+Customer: chín ba không hai bốn năm một ba và ngày cấp  
+Agent: chắc là ngày bao nhiêu vậy anh  
+Customer: mùng bẩy tháng một bao nhiêu nhở  
+Agent: em xem lại giúp em với nha  
+Customer: vâng anh xem khiếu nại cho em ngày cấp với ạ chờ mình tí  
+Customer: vâng  
+Agent: vâng ạ  
+Customer: vâng  
+Agent: dạ vâng  
+Customer: alo nghe  
+Agent: mình là mùng bẩy tháng một năm hai nghìn thôi  
+Customer: mang hai  
+Agent: vâng anh có  
+Agent: anh nào đang trả góp tại vpbank không anh  
+Customer: có một khoản  
+Agent: vâng ờ khoản vay lúc đầu anh đăng ký khoản vay là bao nhiêu tiền đấy ạ  
+Customer: vậy à tám mươi triệu  
+Agent: tám mươi triệu hàng tháng mình trả góp đấy là bao nhiêu tiền một tháng  
+Customer: mình trả bốn triệu hai  
+Agent: vâng vâng  
+Agent: anh có thẻ tín dụng của vpbank không ạ  
+Customer: mình không có  
+Agent: vâng  
+Agent: à lúc nào  
+Agent: vâng lúc nào mở thẻ đấy lúc nào cần thẻ tín dụng của bạn mở cho mình một cái được không  
+Agent: tại vì em  
+Agent: anh cũng được duyệt một cái thẻ mười hai triệu thôi nhưng mà anh đăng ký khoản vay bốn hai triệu này nó bị hết hạn mức tín dụng rồi nên mình không cho đăng ký rồi  
+Customer: không cần không cần dạ vâng  
+Agent: thì em xác nhận giải ngân xong rồi ấy bây giờ anh đăng nhập vào agribank nào đi em  
+Agent: anh xác nhận giải ngân tiền vào tài khoản  
+Customer: ạ  
+Customer: ạ

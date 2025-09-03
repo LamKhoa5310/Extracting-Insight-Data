@@ -1,0 +1,324 @@
+Customer: alo alo dạ anh pháp á em khương đây ạ rồi
+Agent: à bây giờ em hướng dẫn anh mở khoản vay nha
+Agent: rồi rồi bây giờ anh về anh mở loa ngoài ra anh vào trong app ngân hàng đấy ạ
+Agent: a phải không dạ đúng rồi
+Customer: chị à
+Customer: rồi ờ rồi anh anh thấy cái mục mạng khoản vay không anh
+Customer: alo
+Agent: dạ dạ dạ
+Agent: vâng tí đi
+Agent: rồi anh thấy một khoản vay không ạ
+Agent: dạ dạ
+Agent: à ở ngay trang chủ á anh
+Agent: alo vâng
+Agent: một khoản vay là lắm
+Agent: bên cạnh một thẻ á
+Agent: ạ
+Agent: rồi
+Agent: à
+Agent: rồi anh bấm vào đó giúp em ha
+Agent: rồi anh thấy cái mục mà mở khoản vay online không
+Agent: rồi rồi sau đó
+Agent: alo anh nó hiện ra cho anh là một à
+Agent: vay tiêu dùng không tài sản đảm bảo đúng không anh ha
+Agent: dạ có gì anh anh thấy cái mục mà vay vay tiêu dùng không tài sản đảm bảo sau khi anh bấm vô mở khoản vay online á
+Agent: alo rồi đúng rồi
+Agent: rồi thì anh thấy cái mục mà phía dưới á cái chỗ mà vay tiêu dùng không tài sản đảm bảo anh bấm vô mở ngay nha
+Agent: à vay tiêu dùng xong lại bảo hả dạ đúng rồi
+Agent: rồi bấm rồi bấm
+Agent: ngay ạ rồi sau đó anh vào cái chỗ mà à
+Agent: sáu triệu anh thấy cái chỗ mà
+Agent: chọn hình thức vay không anh thấy cái chỗ mà vay mà đăng ký một trăm phần trăm online giải ngân sau khi ngân hàng phê duyệt đó anh bấm vô đăng ký ngay ạ
+Agent: em cài online
+Agent: dạ đúng rồi rồi anh bấm đăng ký ngay nha
+Agent: thôn mức tối đa là năm mươi tư triệu dạ đúng
+Agent: rồi thì sau khi mình vô đó mình có thể chọn lại được là sáu mươi á anh
+Agent: alo để từ chối dưới đồng ý rồi
+Agent: dạ rồi anh bấm đồng ý giúp em ha
+Agent: ủa bấm đồng ý là vay năm mươi tư triệu luôn hả không có anh ơi đồng ý đồng ý với cái hợp đồng của bên vpbank thôi còn cái số tiền vay thì lát nữa vô trong vô trong giao diện sau á thì mình sẽ chọn lại được nha
+Agent: rồi rồi rồi
+Agent: anh bấm đồng ý sau đó là nó vô cái giao diện là đăng ký vay vốn đúng không
+Agent: vâng
+Agent: alo ủa giảm giá là bảy trăm năm mươi ngàn là sao anh
+Agent: dạ có nghĩa là
+Agent: lãi suất chậm trả đúng không
+Agent: có nghĩa là nếu như mà anh trả chậm á anh thanh toán chậm á thì cái lãi suất này là là nó là cái phí phạt của anh đó anh nó sẽ
+Agent: tính theo ngày cho anh nha
+Agent: alo dạ đúng rồi tại vì cái này là mình trả chậm mà
+Agent: rồi rồi rồi
+Agent: anh bấm vô đồng ý ạ
+Agent: rồi sau đó anh anh vô trong cái giao diện đăng ký vay vốn chưa
+Agent: anh có thấy rồi anh có thấy cái số tiền không anh để anh sửa lại từ tám mươi ba thành sáu mươi triệu nha
+Agent: tám mươi tư dạ tám mươi tư thành sáu sáu mươi triệu nha
+Agent: rồi rồi
+Agent: ờ thời giảm thời hạn vay của anh anh sửa lại thành ba mươi sáu tháng nha
+Agent: alo
+Agent: vâng từ ba
+Agent: sáu tháng mười hai
+Agent: dạ thì anh anh chọn là ba mươi sáu tháng ạ
+Agent: ừ
+Agent: rồi
+Agent: rồi phía dưới thì
+Agent: phía dưới nè ờ phía dưới cái chỗ mà phường bốn
+Agent: ừ có anh sẽ để là một triệu giúp em nha
+Agent: bốn tự có hả dạ
+Agent: có chỗ nào ta
+Agent: ở chỗ phương pháp sử dụng vốn á anh nó ngay dưới cái chỗ thời hạn vay á
+Agent: alo thức trả nợ
+Agent: xe phương thức
+Agent: bẩy bốn phương thức vay vốn là cho vay tân lần thì cái này để cho anh rồi ở phía trên app ở phía trên á
+Agent: bạn tên là vũ à nhu cầu rồi xã thị ở phía trên phía trên hai cái nữa anh ơi
+Agent: thu nhập á hả
+Agent: thu nhập anh để giúp em là một tám triệu nha
+Agent: bao nhiêu một trăm triệu ạ thu nhập của mình
+Agent: dạ đúng rồi cái này mình để cao lên cho ngân hàng nó dễ duyệt hơn thôi anh
+Agent: rồi
+Agent: rồi sau đó anh bấm tiếp tục nha
+Agent: ủa cái này là
+Agent: khu đô chỗ thu nhập rồi nhập vào thu nhập thôi hả
+Agent: dạ thu nhập là một trăm triệu đó anh
+Agent: ờ rồi lãi suất
+Agent: lãi suất anh chọn vô lãi suất anh bấm là không tham gia nha cái này lãi suất linh hoạt nó không có ổn định á anh
+Agent: ờ a đóng honda luôn ạ dạ không tham gia anh ơi
+Agent: rồi
+Agent: alo
+Agent: lộn rồi
+Agent: rồi sau đó là nó có hiện qua cho anh cái giao dịch cao trách nhiệm mới chưa anh ha
+Agent: giao diện mà
+Agent: để mình chọn cái mục căn cước công dân rồi đó
+Agent: vài ngày nữa tự nhiên
+Agent: dạ rồi anh vô lại nha
+Agent: nó còn lãi suất nó chưa bấm tiếp tục được
+Agent: đúng rồi anh tại vì anh chưa chọn phương án tớ có khi vô sài gòn ở phía trên đó anh
+Agent: bốn à
+Agent: đóng mùng bốn mà
+Agent: ở trên tổng volvo nữa ở phía trên á ngay phía dưới cái chỗ mà chọn thời hạn vay á nó có nó có
+Agent: xã là bốn từ có đúng không anh để cho em là một triệu nha
+Agent: alo
+Agent: à anh anh anh chụp cái giao diện à giao diện màn hình của anh anh gửi qua zalo cho em được không ạ
+Agent: ừ
+Agent: có lãi
+Agent: ừ đúng
+Agent: đó đó đó đó
+Agent: ba phút thì có đúng rồi anh dạ
+Agent: chiều
+Agent: vâng
+Agent: alo để sẵn ở ngoài biển rồi
+Agent: rồi ok
+Agent: rồi xã một triệu rồi đúng không anh ha rồi bây giờ anh anh xuống anh bấm tiếp tục đi ạ chưa được
+Agent: chưa được à rồi
+Agent: à
+Agent: rồi được rồi được rồi
+Agent: dạ được rồi ạ
+Agent: trễ qua thông tin khách hàng đấy
+Agent: rồi nó đang ở bên thông tin khách hàng đúng không anh rồi
+Agent: à anh thấy cái chỗ mà căn cước công dân đúng không anh
+Agent: nơi cấp căn cước công dân đi anh
+Agent: đang sử dụng là căn cước a anh đang cập nhật với ngân hàng là căn cước công dân gắn chip rồi đúng không anh ha
+Agent: đúng rồi
+Agent: rồi anh sẽ chọn giúp em là cái
+Agent: cái nơi cấp là cục cảnh sát quản lý hành chính về trật tự xã hội giúp em nha
+Agent: sao chị
+Agent: cái nơi cấp căn cước á
+Agent: là cục cảnh sát quản lý hành chính về trật tự xã hội
+Agent: nạp vô vậy hả
+Agent: nó có cái dấu mũi tên bấm vô chọn kỳ anh mình chọn vô xong mình chọn cái chỗ mà viết tắt thôi
+Agent: ờ cục gạch shop
+Agent: ờ quản lý hành chính
+Agent: trật tự xã hội trật tự xã hội là viết tắt á tbxh á anh
+Agent: anh chọn rồi chọn cái đó
+Agent: nói đi ạ rồi à
+Agent: à sao
+Agent: đó là xuống dưới là cái email đúng không anh ha
+Agent: email dạ
+Agent: email anh chọn email thì có anh anh điền email của anh vô nha sau đó xuống cái địa chỉ thường trú á thì anh
+Agent: chọn lại giúp em là cái chỗ mà thành phố rồi à quận huyện với phường xã đồ á anh
+Agent: alo rồi
+Agent: anh anh chọn lại chỗ thành phố quận huyện với cùng phường xã chưa anh ha
+Agent: rồi rồi mà mình không có email thì sao hổng nhớ mèo à
+Agent: rồi anh anh có đang sử dụng email không anh
+Agent: đâu hay dụng lâu người ta đăng nhập rồi
+Agent: vậy à vậy anh anh để giúp em là ờ
+Agent: kh không có email a
+Agent: gmail chấm com anh
+Agent: dạ dạ là khách hàng á chữ ca chữ thừa là khách hàng á
+Agent: ừ
+Agent: à rồi gì nữa rồi
+Agent: không có mail
+Agent: viết tắt giùm viết tắt giúp em nha anh
+Agent: à à anh anh viết liền giúp em nha
+Agent: a còng gmail chấm com
+Agent: alo
+Agent: ạ
+Agent: ừ
+Agent: alo rồi
+Agent: rồi sau đó là anh kéo xuống dưới đi kéo xuống dưới nó sẽ có những cái thông tin ghi cho anh á
+Agent: ừ
+Agent: rồi anh đang ở giao diện nào anh ha
+Agent: à rồi anh bấm tiếp tục đi anh anh đang
+Agent: giao diện nào anh tới cái chỗ mà thông tin liên hệ không tình trạng
+Agent: thôn vân anh sẽ để là độc thân anh
+Agent: à anh để độc thân giúp em hả
+Agent: à tình trạng
+Agent: nhân á
+Agent: à anh để độc thân giúp em ạ độc thân hả
+Agent: dạ anh anh có giấy tờ tùy thân của vợ anh ở đó không anh ha
+Agent: không không không
+Agent: à anh anh có nhớ anh có nhớ số số chứng minh của vợ anh không anh
+Agent: à có có
+Agent: rồi vậy anh để đặt kết hôn nha rồi à anh viết thông tin của vợ anh vào giúp em ạ để tỉnh thành phố hiện phường trả là sao
+Agent: a cái chỗ mà địa chỉ thường trú hả anh
+Agent: alo
+Agent: thế hôm lăng tỉnh thành phố là địa chỉ á thì anh để giống địa chỉ của anh thôi anh đang sử dụng đúng không ạ
+Agent: ừ thì anh
+Agent: anh cứ để chỗ thông tin đó thì thông tin của vợ anh á thì anh để lại thông tin cá nhân thôi
+Agent: alo rồi
+Agent: rồi
+Agent: rồi sau đó là tới thông tin người liên hệ một thông tin liên hệ hai nha anh
+Agent: alo
+Agent: thông tin người liên hệ một người liên hệ hai là anh có thể ghi một người bất kỳ ví dụ thứ nhất là anh ghi vợ anh nè đó là
+Agent: à một nè hoặc là người liên hệ ha anh có thể là bạn bè gì đó
+Agent: thông tin vợ chồng nè ghi chồng được không
+Agent: đồng anh anh có chồng
+Agent: được em ơi
+Agent: nhắn tin vợ chồng đó thông tin vợ chồng á thì anh ghi thông tin vợ của anh vô nè
+Agent: ờ
+Agent: rồi thông tin đấy
+Agent: công ty gì cô vợ hay là của chồng của vợ anh còn anh có chồng nữa hả
+Agent: có ấy
+Agent: đó tại vì á khách hàng việt nam nữ đều có mà ngân hàng để như vậy đó
+Agent: thì nếu mà anh có trong anh ghi vô cũng ok mà đâu có vấn đề gì đâu
+Agent: ạ
+Agent: alo
+Agent: aleksandr cậu mới được
+Agent: không chọn ngày sinh được hả anh
+Agent: mới trả xong rồi mới gọi được
+Agent: hiện tại là đang đang đang để cho anh là như nào anh ha
+Agent: không không ấy anh để độc thân luôn anh ơi anh khỏi phải anh khỏi phải điền thông tin vợ chồng ạ
+Agent: dạ để độc thân luôn anh
+Agent: rồi sao tới xuống thông tin người liên hệ
+Agent: alo một thông tin người liên hệ một anh để vợ của họ họ tên với số điện thoại của vợ anh đi mối quan hệ anh để là bạn bè cũng được ạ
+Agent: alo
+Agent: alo anh điền xong
+Agent: kinh doanh hả
+Agent: a anh pháp ơi anh tới anh tới bước nào rồi ạ sao
+Agent: họ chưa đưa đây mà
+Agent: anh anh điền tới bước nào rồi anh ha
+Agent: ừ thông tin liên hệ hai nè
+Agent: tên người liên hệ hai ạ thì anh điền
+Agent: một người bạn nào của anh vô cũng được anh xong rồi anh để là à
+Agent: mối quan hệ bất kỳ ạ
+Agent: à để em đọc cho anh luôn ha
+Agent: em thấy anh có khoản vay cũ nè
+Agent: đúng rồi tại vì cái này là mình làm
+Agent: cái cái này mình làm online mà anh nên là ngân hàng sẽ yêu cầu mình
+Agent: những cái thông tin đó
+Agent: alo ờ cái
+Agent: à anh ơi
+Agent: cái người liên hệ hai cái người liên hệ hai anh a anh có nhớ số điện thoại của người nhà anh hay ai không anh ha
+Agent: a có gọi cho người ta
+Agent: không phải anh ơi sẽ không cố định cho anh nha
+Agent: alo
+Agent: alo
+Agent: ừ
+Agent: ạ
+Agent: alo
+Agent: rồi sau đó là xuống dưới tới bước là mẹ
+Agent: đúng không anh ha mã giới thiệu á
+Agent: jojo bắt buộc phải đúng rồi anh điền giúp em là ba bốn năm bảy chín nha
+Agent: à ba bốn năm bảy chín ạ
+Agent: rồi rồi sau đó anh bấm tiếp tục ạ sau đó anh a anh bấm xuống dưới đây anh bấm tiếp tục chưa được
+Agent: dạ được
+Agent: nó hiện ra tên
+Agent: giới thiệu là chu thị lan là sao đây đúng rồi ạ cái này là đồng nghiệp em á anh
+Agent: a chưa được
+Agent: chưa được ạ anh kéo lên trên xem thử là có thông tin nào mình chưa điền không anh ha
+Agent: a số giấy tờ
+Agent: dạ
+Agent: alo
+Agent: dạ
+Agent: alo
+Agent: alo
+Agent: a chưa được luôn
+Agent: ừ anh anh xem anh xem lại giúp em thử anh là anh có điền cái cái chỗ mà thành phố quận huyện đồ mình đã đi hết chưa anh hả
+Agent: anh chụp lại cái chỗ đó anh gửi qua zalo
+Agent: cho em được không anh
+Agent: mail mail không đúng rồi chị
+Agent: không đúng ạ
+Agent: đợi em một tí nha em kiểm tra lại email của anh
+Agent: a không có mail
+Agent: cộng a chấm a anh là
+Agent: sử dụng email đúng không anh ha
+Agent: rồi
+Agent: à anh anh để là không có
+Agent: email a còng gmail chấm com hả anh
+Agent: a được rồi dạ rồi
+Agent: chưa được luôn
+Agent: rồi nó hiện ra cho anh là sao anh ha
+Agent: anh anh anh có tích vào tôi cam kết chưa anh
+Agent: đóng ở đâu
+Agent: dưới cùng á anh ở phía dưới
+Agent: cùng cái chỗ ở phía dưới
+Agent: cái chỗ mà
+Agent: rồi đúng rồi
+Agent: nhưng mà không không có luôn
+Agent: không có luôn ạ
+Agent: ờ cái chỗ chọn nơi cấp căn cước công dân anh chọn rồi đúng không
+Agent: rồi cái chỗ địa chỉ thường trú á anh chọn thành phố quận huyện đúng không anh
+Agent: đúng rồi chọn hết rồi cái địa chỉ hiện tại anh có tích vào cái địa chỉ hiện tại trùng với địa chỉ thường trú chưa anh ha
+Agent: tổ dùng đăng nhập
+Agent: địa chỉ hiện tại á cái chỗ mà địa chỉ hiện tại á
+Agent: dạ anh tích vào cái mục mà địa chỉ hiện tại trùng với địa chỉ thường trú ạ đúng rồi
+Agent: rồi sau đó là tới các bước sau là nè
+Agent: trong thông tin người liên hệ một thông tin người liên hệ hai nè
+Agent: rồi xuống dưới làm đau
+Agent: rồi anh bấm vào trường hợp vpbank tôi được vpbank đồng ý cho vay tôi
+Agent: cam kết anh bấm tích vào cái đó nha xong rồi anh bấm tiếp tục ạ anh cứ nhập mã đau rồi đúng không anh ha
+Agent: xã gì ạ cái mã
+Agent: cái mã đau á anh
+Agent: dạ rồi dạ rồi
+Agent: rồi sau đó anh bấm anh bấm tiếp tục thử được chưa anh chưa
+Agent: vâng
+Agent: anh anh anh chụp cái màn hình chỗ đó lại giúp em được không anh ha
+Agent: cái chỗ mà anh ghi thông tin á
+Agent: cái chỗ mà anh anh điền cái chỗ thông tin thường trú với email rồi nơi cấp căn cước công dân nè
+Agent: để lưu thông tin cá nhân
+Agent: quý khách đã thay đổi quý khách
+Agent: khu lèo đêm
+Agent: chị kinh doanh của vpbank để cập nhật thông tin à trước đây trước đây anh từng các khoản vay tại vì bank đúng không anh ha đúng rồi
+Agent: à vậy là cái chỗ mà à vậy là cái chỗ mà khoản vay thì anh phải để là cái thôn đó anh
+Agent: anh điền thông tin dợ
+Agent: dạ vợ của anh vào
+Agent: không em có rồi dạ rồi
+Agent: anh có điền thông tin vợ anh vô chưa anh ha
+Agent: rồi họ và tên ngày sinh loại
+Agent: giấy tờ tùy thân rồi số giấy tờ
+Agent: rồi anh bấm tiếp tục
+Agent: không anh
+Agent: alo à được rồi nè
+Agent: rồi
+Agent: rồi sau đó thì nó sẽ tới cái phần mà một bảo hiểm á thì anh chọn vào tag vào tôi xin cam kết rồi anh bấm tiếp tục nha sau đó
+Agent: đó là anh a
+Agent: à bấm tiếp tục thì anh nhập mã pin bốn số vô xong rồi anh bấm xác nhận otp là xong ạ là từ nó nó tự về à đúng rồi
+Agent: sau khi mà anh bấm này sau này thì hệ thống sẽ đẩy cái hồ sơ của mình lên à
+Agent: thì bên em sẽ đẩy hồ sơ lên hệ thống á sau khoảng năm đến mười phút thì hệ thống sẽ phê duyệt cái này cho anh
+Agent: nha sau khi phê duyệt xong thì em
+Agent: sẽ gọi điện lại cho anh để hỗ trợ anh giải ngân ạ
+Agent: alo alo dạ em nghe anh
+Agent: ủa sao xác nhận thông báo về không tài sản đảm bảo mọi thứ
+Agent: khu lãi suất hai mươi mốt hàng phèn
+Agent: hai mươi hai mươi mốt phần trăm cái này á em
+Agent: giải thích cho anh hiểu nha hai mươi mốt phần trăm này là cái này là lãi suất giảm dần nên chi là nó sẽ
+Agent: lãi suất giảm dần nếu chi là nó sẽ khác với cái lãi suất mà em đang tư vấn cho anh
+Agent: và cái này là tính theo năm còn cái lãi suất em tính cho anh là cái lãi suất đó là chính xác là mình tính theo hàng tháng giống như kiểu là mình trả góp á anh ơi
+Agent: ờ
+Agent: đó thì khi khi mà lát nữa khi mà xác nhận giải ngân á thì nó sẽ có một cái chỗ mà cho anh là xác nhận ngày để mình thanh toán cũng như là cái số tiền mình thanh toán hàng tháng thì nó sẽ đúng với số tiền em đã tính cho anh nha
+Agent: dạ rồi rồi anh bấm xác nhận đi anh
+Agent: alo rồi sao mà
+Agent: rồi à em thấy cái bộ hồ sơ của anh trên hệ thống nè
+Agent: a rồi khoảng
+Agent: à
+Agent: khoảng đầu giờ chiều đi khoảng đầu giờ chiều á thì ngân hàng hỗ trợ duyệt xong cho anh á thì em gọi lại cho anh để hỗ trợ anh dặn anh nha anh
+Agent: rồi rồi à dạ rồi em cảm ơn anh ạ dạ em chào anh
+Agent: alo
+Agent: alo

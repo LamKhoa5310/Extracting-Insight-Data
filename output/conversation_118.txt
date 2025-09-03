@@ -1,0 +1,36 @@
+Customer: alo ạ alo  
+Customer: à cho chị hỏi là ai nghe máy đúng không em  
+Agent: đúng rồi ạ à chào anh ha thì bên ngân hàng  
+Agent: vpbank việt nam thịnh vượng  
+Agent: bên chị có cấp cho em thêm một cái khoản vay được bốn mươi hai triệu á không biết là em có cần hỗ trợ chứ  
+Customer: ừ em  
+Customer: à em em có một câu hỏi cần hỗ trợ không biết chị có thuận  
+Agent: ừ tiện đâu ạ  
+Agent: chị có thể giúp được thì chị trả lời còn nếu mà không thì chị sẽ hướng dẫn em  
+Customer: dạ vâng ạ em có sử dụng cái khoản à à tín dụng là mười tám triệu mà mình được cấp ban đầu với ạ  
+Customer: thì làm sao để hoàn trả  
+Agent: hoàn trả lại cái thẻ này luôn hả em  
+Agent: à dạ vâng ạ  
+Agent: tại vì chị thấy cái thẻ mười tám triệu của em nó đang có dư nợ  
+Customer: đúng rồi  
+Agent: hạn mức mười tám triệu nó đang dư nợ năm triệu mấy đấy thì  
+Agent: nói là trả lại số tiền này vào thẻ hay là  
+Agent: em nói là đóng cái thẻ  
+Agent: à trả số tiền vào thẻ thôi ạ à thì em vào app pvbank á xong rồi anh chọn cái mục mà à  
+Agent: à thế xong rồi  
+Agent: cân nhắc và các hình cái thẻ của em  
+Agent: vâng xong anh chọn thanh toán thẻ  
+Agent: thì nếu như mà tới hạn sao kê rồi á thì em chỉ cần chọn cái mục thứ hai là thanh toán toàn bộ dư nợ còn nếu mà chưa tới hạn sao kê mà anh thanh toán trước á  
+Agent: em chọn cái mục thứ ba là số tiền khác rồi em nhập số tiền muốn đóng vào là được  
+Agent: anh nhớ  
+Customer: ừ sao thế em  
+Agent: thẻ atm  
+Agent: rồi  
+Agent: thẻ của em  
+Agent: có thanh toán thẻ hà đây ạ  
+Customer: dạ vâng em hiểu rồi em cảm ơn chị  
+Agent: thì bên chị có cấp thêm khoảng vay nữa thì đợt này em cần chưa  
+Customer: dạ em chưa chị ạ  
+Agent: để lại thông tin ha có gì em nhắn qua zalo cho chị ha  
+Customer: dạ vâng em chào em  
+Agent: được chị

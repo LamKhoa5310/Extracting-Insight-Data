@@ -1,0 +1,6 @@
+Customer: alo  
+Agent: alo anh tâm đúng không anh  
+Agent: vâng em chào anh ạ em là diệu đại diện bên ngân hàng vpbank đấy ạ  
+Agent: tại ngân hàng bên em đang hỗ trợ cho anh một khoản vay vốn để kinh doanh thì anh có nhu cầu  
+Customer: cân nhắc mình chưa có nhu cầu  
+Agent: vâng

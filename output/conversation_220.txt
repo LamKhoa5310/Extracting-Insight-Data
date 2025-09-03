@@ -1,0 +1,56 @@
+Customer: alo vâng  
+Agent: trời ơi em bên ngân hàng agribank đây em hoài vâng bây giờ em hỗ trợ anh anh nhá  
+Customer: à sao em  
+Agent: ờ cái tài khoản giao dịch của anh ở vpbank bên em biết là hiện tại là anh đang quên mật khẩu ạ  
+Customer: hay là lâu lắm rồi nó bị hết hạn khóa sao biết  
+Agent: tức là anh vẫn đăng nhập được vào nhưng mà anh anh bị tạm khóa à  
+Customer: tức là vẫn nhớ mật khẩu vẫn nhớ tên đăng nhập nhưng bị tạm khóa đúng không  
+Agent: à không nhớ lâu lắm rồi không có nhập á à rồi ok  
+Customer: cho em hỏi một chút là cái tài khoản hai hai một năm bẩy tám ba hai ba năm của anh ấy thì anh có sử dụng app của  
+Agent: sử dụng thẻ chưa  
+Customer: hôm bữa bên em có thể có bữa hết hạn á  
+Agent: có thể dục luôn luôn hả  
+Customer: hết hạn anh cũng bỏ thẻ luôn rồi ạ thế như này nhá nếu mà anh không còn thẻ thì bọn em lại không cấp trực tuyến cho anh được thì anh vượt phẩy ra chi nhánh agribank bên em để bên em hỗ trợ khoản vay và lấy tiền tại quầy giao dịch thì anh có gần chi nhánh nào  
+Agent: không  
+Customer: à để bữa nào đâu  
+Agent: hai bữa nào rảnh rảnh thì bữa giờ anh đang bận công việc rồi không sao đâu  
+Customer: nhưng mà anh ra bến thành có gần không  
+Agent: cũng hơi xa á  
+Customer: dạ vâng ạ  
+Agent: anh cho em hỏi một chút là bây giờ cái chứng minh thư nhân dân của anh là hai một hai sáu không bảy sáu chín tám của anh ấy thì anh còn dùng không  
+Customer: bây giờ chuyển qua căn cứ có chiếc rồi mà à  
+Agent: vâng anh cứ có chi rồi nhưng ý em muốn hỏi là cái chứng minh thư nhân dân cũ anh còn đâu nữa  
+Customer: vẫn còn à  
+Agent: vẫn còn ạ  
+Customer: đợi em một xíu nhá thì để trên nếu như mà anh bận quá anh lên hồ sơ cho em hỏi xem đã xem là cái trường hợp của anh nếu có lên được hồ sơ giấy nha  
+  
+Customer: ạ  
+Agent: alo  
+Customer: alo  
+Agent: alo anh ơi  
+Customer: anh ơi em bảo này cái trường hợp của anh ý là bắt buộc phải ra chi nhánh rồi thì em cứ lưu sẵn hồ sơ cho anh sau ngày lúc nào anh ra được chi nhánh anh khánh nam nha  
+Customer: alo  
+Agent: anh trai nghe rõ không  
+Customer: à đông nộp mà  
+Agent: sao anh  
+Customer: sao em  
+Agent: rồi nhé em nên sẵn hồ sơ cho anh xong rồi lúc nào anh ra được chi nhánh thì anh nhắn em nhé  
+Customer: ừ ở vay là bao nhiêu  
+Agent: anh là khoản vay này của anh là vay được sáu mươi năm triệu anh ạ  
+Customer: lãi suất bao nhiêu  
+Agent: phải  
+Customer: lãi trung bình mỗi một tháng của anh là nó  
+Agent: rơi vào khoảng à  
+Customer: vâng em nghe  
+Agent: trung bình tháng thì nếu anh vay sáu lăm triệu mỗi tháng anh đóng cả gốc lẫn lãi là hai triệu bảy trăm chín lăm nghìn ạ lãi trung bình  
+Customer: mỗi tháng của anh là một phẩy năm trung bình năm là mười tám phần trăm ạ đóng nữa  
+Agent: hắn là bao nhiêu nói lại coi  
+Customer: bên em nhắn cho anh qua zalo nhé  
+Agent: vâng  
+  
+Customer: ừ  
+Agent: ừ  
+Customer: dịch vụ giao thông đồng lai mã bữa giờ cài bùi văn phòng cam dimsum cắt  
+Agent: đúng rồi  
+Customer: đúng  
+Agent: em gửi lại thông tin nhá nếu mà lúc nào anh có nhu cầu thì ra chi nhánh giúp em nha

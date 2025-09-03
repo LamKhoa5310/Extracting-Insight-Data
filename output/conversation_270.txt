@@ -1,0 +1,51 @@
+Customer: dạ dạ  
+Customer: alo  
+Agent: cho chị hỏi đây là số điện thoại của anh minh nhật đúng không em  
+Customer: đúng rồi chị à chị yến gọi cho em từ vpbank việt ơi  
+Agent: em có đang tiện nghe máy không bên chị trao đổi ít phút về chương trình của vpbank dành cho em đợt này  
+Customer: dạ không em có công chuyện ra ngoài chứ em đang bận  
+Agent: hả thế thì ngày mai giờ hành chính em có tiện nghe máy không ngày mai chị gọi lại cho em  
+Customer: cái gì chị  
+Agent: bi banh thì đang có phê duyệt cho em một cái thẻ đấy chị xác nhận một vài thông tin về địa chỉ của em để giao thẻ về cho em á  
+Customer: thẻ em không có rành có cà thẻ vpbank mà à em đang có thẻ cái thẻ đó là thẻ atm thẻ debit thông thường của bên chị phát hành cho em thêm cái thẻ visa tiêu dùng cá nhân liên kết với công ty  
+Agent: à ừ thì cái này  
+Agent: bên chị phát hành miễn phí và miễn phí thường niên thôi không có gì cả thì bên chị đã phê duyệt rồi chị xác nhận lại cái thông tin địa chỉ của em xem có thay đổi gì không để bên chị giao thẻ về đấy  
+Customer: à tránh trường hợp là thất lạc thẻ thôi  
+Agent: dạ dạ  
+Agent: rồi thì chị xin xác nhận xác nhận nhanh chị à  
+Agent: thì chị hỏi này cái địa chỉ của em ở trên hệ thống là hiện tại thì chị thấy là gì nhở ấp an thành an thành an thạnh gì đó à  
+Customer: hòa bình chợ mới an giang thì trong giờ hành chính em có thường xuyên ở đây không  
+Agent: không em giờ đi làm xa hả chị ạ à dạ em ở sài gòn hay là ở đâu hay bình dương em ở phú quốc a phú quốc hả quốc thì bên chị vẫn có thể giao ra ngoài phú quốc á thì bây giờ em vào fpt rồi chị hướng dẫn em thay đổi địa chỉ nhá  
+Customer: em vào app vpbank em mở loa ngoài hoặc đeo tai nghe đi  
+Agent: không giờ ồn lắm chị ơi à dạ ồn thế ngày mai chị gọi lại nhé tầm này hay là buổi sáng  
+Customer: ờ tối  
+Agent: có nghĩa là  
+Agent: em cũng đi làm nữa nhưng mà chị điện không nghe được nghe à  
+Agent: nhưng mà thường thì giờ làm việc em giờ này bình thường em đi làm về chưa hay là giờ này vẫn đang làm  
+Customer: trên trên này cũng đang làm đang làm  
+Agent: vâng ạ ủa ngày nào cũng làm việc này luôn hả  
+Customer: đúng đt ktkt  
+Agent: em đi làm ca mấy mai em đi làm ca chiều luôn đúng không  
+Customer: thì buổi sáng  
+Agent: sáng mai sáng mai  
+Agent: sáng buổi chiều là có ở nhà đúng không dạ dạ chiều nhật có zalo số này không chị yến kết bạn với em trước ngày nào tiện cho em thì thì nhắn chị  
+Agent: chị gọi lại cũng được dạ alo ừ chị chỉ cần khoảng ba phút thôi không mất nhiều thời gian của em đâu nha dạ dạ rồi chị yến  
+Agent: gửi kết bạn với nhật ơi chị đang bị chị đang bị quá kiểu như là quá cái số lượng  
+Agent: kết quả đấy bây giờ chị đọc số di động của chị em kết bạn giùm chị nha  
+Customer: lộn số rồi chị em không có biết em hối dữ vậy  
+Agent: à không ý là em em vào zalo luôn đi chị đọc số em kết bạn trực tiếp luôn  
+Customer: tập thể cơ hả  
+Agent: không bảy sáu năm  
+Customer: không bảy sáu năm một bảy năm năm năm sáu  
+Agent: chị  
+Customer: rồi được chưa không bảy sáu năm  
+Agent: một ngày  
+Agent: mười lăm gì đấy chị nhé  
+Customer: không bảy sáu năm nè một bảy năm năm năm sáu  
+Agent: em thấy chưa thấy zalo chị yến chưa ạ  
+Customer: rồi rồi rồi ok em gửi kết bạn cho chị chưa ạ  
+Agent: dạ rồi chị thấy rồi chị đồng ý rồi đấy có gì mai  
+Agent: chị gọi lại em nhé  
+Agent: chị chị chào em  
+Customer: dạ  
+Customer: alo

@@ -1,0 +1,48 @@
+Customer: alo  
+Agent: alo em chào anh thọ dạ em bên ngân hàng vpbank đó gọi lại cho mình nha anh  
+Customer: dạ cái này em có tư vấn cho anh về các khoản vay tín chấp với hạn mức là mười tám triệu đồng bên ngân hàng có duyệt thêm cho anh đăng ký bổ sung trên app vpbank mail của ngân hàng dạ thì bây giờ mình tiện thao tác trên app cho em gọi đến hỗ trợ hướng dẫn cho anh đăng ký luôn anh  
+Customer: vâng vâng vâng vâng  
+Agent: dạ đúng rồi trong appeton cúc ạ nó có một khoản vay đó anh  
+Customer: bây giờ anh cứ giữ máy cuộc gọi của em trước tiên anh giữ máy cuộc gọi em đi xong anh bật cái loa ngoài lên rồi anh vô trong cái app vpbank chọn giúp em một khoảng vay khoản vay  
+Agent: dạ  
+Customer: anh bật cái loa ngoài trước tiên anh bật cái loa ngoài của cuộc gọi của em với anh lên ha sau anh đừng tắt máy nha anh cứ giữ nguyên cuộc gọi xong rồi em mở fpt ban mail lên là được  
+Customer: ờ  
+Agent: vâng vâng  
+Customer: rồi quận khác  
+Agent: vẫn thực hiện em bình thường em vẫn hỗ trợ cho khách hàng vừa gọi  
+Customer: vừa thao tác được ha  
+Agent: tại vì nếu mà gọi bằng cuộc gọi qua tổng đài thì nó có ghi âm thí dụ mà  
+Customer: nó có cái gì thì bên em còn đối soát được nó tiện hơn cho mình  
+Agent: anh vô trong app vpbank mail được chưa mở fpt tunnel nên  
+Customer: ạ  
+Agent: đợt trước anh cũng tự thao tác trên app đúng không hay là anh nhờ nhờ người thân  
+Customer: ờ đợt trước anh anh thọ cũng tự thao tác trên app đúng không ạ đúng rồi  
+Agent: dạ lần này anh cũng thao tác bên em hỗ trợ  
+Customer: không không  
+Agent: ừ ok  
+Customer: ký hồ sơ à dạ thì đợt này bên ngân hàng hỗ trợ cho anh đăng ký phun một trăm phần trăm là trên app luôn anh mở lên anh thấy khoảng vay cho nó có một cái phần là đăng ký vay tiêu dùng á  
+Agent: trước tiên anh mua trong app trước  
+Customer: ạ  
+Agent: alo  
+Customer: alo  
+Agent: rồi  
+Customer: dạ em thấy có một khoảng lâu chưa anh  
+Agent: alo  
+Customer: ạ  
+Agent: tiền tiền gửi thẻ khoản vay nó có một cái một khoảng vay ở trên góc tay phải của màn hình  
+Customer: ạ  
+Agent: vâng ạ  
+Customer: ạ  
+Agent: alo  
+Customer: anh thảo nghe máy được không anh  
+Agent: alo  
+Customer: ạ  
+Agent: ạ  
+Customer: alo ạ alo anh thọ nghe máy được không anh  
+Agent: alo  
+Customer: ạ  
+Agent: alo  
+Customer: vâng  
+Agent: vâng ạ  
+Customer: ạ  
+Agent: ạ

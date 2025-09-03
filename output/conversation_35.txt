@@ -1,0 +1,112 @@
+Customer: alo anh đây  
+Agent: dạ em nghe anh em gọi từ VPBank ạ  
+Customer: ừ  
+Agent: bên em đang hỗ trợ anh khoản vay 100 triệu...  
+Customer: chỉ lấy được tầm năm mươi triệu thôi  
+Agent: năm mươi triệu phải không  
+Customer: trả góp trong vòng độ tầm  
+Agent: mười tám tháng hả không cái này ba sáu tháng theo giống như hồ sơ trước của anh á  
+Customer: ừ  
+Agent: lâu thế dạ cái này nó cũng là ba mươi sáu tháng ví dụ nếu mà anh tham gia á thì tháng anh thanh toán cho ngân hàng là gốc lãi luôn là khoảng một triệu chín trăm tám mươi tám ngàn đó anh tú  
+Customer: dạ  
+Agent: tháng nào cũng đều như nhau hả em  
+Customer: không ý là cái khoản mà một trăm triệu thì tháng anh thanh toán cho ngân hàng thì nó nhiều hơn chứ còn cái này ý là thanh toán thì sẽ nó sẽ lập chung ngày nha  
+Agent: ngày tháng dạ  
+Customer: ví dụ nếu mà đợt này á anh vui vẻ ạ thì anh chọn ngay ngày thanh toán của cái gói trước của anh là ngày mười lăm hàng tháng đúng không thì cái gói này cỡ năm triệu này anh giải ngân sau về mình chưa có thanh toán ngày phải qua tháng bảy mười lăm tháng bảy thì anh mới thanh toán thì nó sẽ chia cái kỳ này ra cho anh là còn lại ba mươi lăm kỳ là khoảng là hai  
+Agent: triệu không trăm hai mươi sáu ngàn à hai triệu không trăm ba mươi ngàn liên lạc cho ba mươi lăm kỳ  
+Customer: là nó sẽ lấy một cái kỳ còn lại hiện tại á thay vì là anh đóng tháng sáu á thì bây giờ tháng sáu mình không đóng để tới tháng bảy mình mới đóng tiền sẽ chia chia thanh toán ra cho anh qua tháng sau  
+Agent: cờ hai cái một cái em dạ một cái này anh là còn cái cái cái gói một trăm triệu thì tháng tháng sáu này mình thanh toán ạ là mười lăm  
+Customer: mùng sáu dạ  
+Agent: đúng rồi là mười lăm tháng sáu mình thanh toán là một trăm triệu còn cái gói năm mươi triệu sẽ là mười lăm tháng bảy mình thanh toán ạ  
+Customer: dạ vâng ạ  
+Agent: à thế là bao tiền một tháng là mười lăm tháng bảy á dạ  
+Customer: à  
+Agent: tài khoản là hai triệu ba mươi ngàn đó anh  
+Customer: chẳng hạn như thế hả em dạ  
+Agent: đúng rồi anh là tháng nào cũng như vậy là bên em hỗ trợ là gốc lãi  
+Customer: định mỗi tháng cho anh luôn ạ hai triệu  
+Agent: bao nhiêu em nhỉ  
+Customer: dạ hai triệu không trăm ba mươi ngàn ạ  
+Agent: dạ thế là  
+Customer: tính cả lãi là hai mươi ba triệu hả em à góc lãi luôn hả anh  
+Agent: à góc lãi luôn khoảng là cho là bảy mươi triệu không trăm bảy mươi triệu chín trăm hai mươi hai ngàn ha là châu cái gói này là trong vòng là ba mươi sáu tháng ba mươi lăm tháng của mình  
+Customer: ba mươi sáu tháng dạ vâng  
+Agent: khu phố không thể xuống được thời gian hả em dạ chỉ góp mình tất toán trước hạn thôi anh chứ còn thời gian thì bên em hổng có xuống được  
+Customer: ô thế ví dụ như bây giờ em mờ một tháng anh muốn giả giả tiền hơn cái số tiền đấy được không dạ  
+Agent: cũng chỉ chặt đúng số tiền đó thôi  
+Customer: ừ xã hơn ạ dạ vâng ạ ví dụ bây giờ  
+Agent: tài khoản của anh có là năm chục triệu đi chăng nữa thì nó cũng và thanh toán đúng số tiền đó thôi ví dụ nếu mà anh lấy cái khoản này về cộng với cái khoản vay cũ của anh và em  
+Customer: khoảng à  
+Agent: dạ em tính xem là nếu mà anh lấy thêm về thì mỗi tháng anh đóng bao nhiêu  
+Customer: anh tính anh dạ  
+Agent: thị trung bình là mỗi tháng anh đóng khoảng là bảy triệu không trăm năm mươi ngàn ha lẻ năm ngàn á bảy triệu không trăm lẻ năm ngàn là cho hai gói vay nha  
+Customer: vâng  
+Agent: bảy triệu không trăm linh năm  
+Customer: dạ  
+Agent: vâng  
+Customer: dạ  
+Agent: vâng vâng gì mà nhiều thế em nhở  
+Customer: dạ ý là cái khoản này là tổng là một một trăm năm mươi triệu đó anh  
+Agent: là bảy triệu bảy triệu không trăm lẻ năm ngàn là góp một trăm năm mươi triệu  
+Customer: à quên em nhầm em nhầm hai triệu hoặc là khoảng là là em  
+Agent: sáu triệu không trăm lẻ năm ngàn ạ hồi nãy em tính nhầm tính ba triệu dạ sáu triệu không trăm lẻ năm ngàn nha  
+Customer: dạ dạ hai triệu không trăm ba mươi ngàn đó anh cộng với cái chị kia rồi  
+Agent: nhưng mà tính tổng à  
+Customer: có nghĩa là  
+Agent: chỗ mà một trăm triệu kia là hàng tháng là anh là anh chỉ trả một trăm bốn  
+Customer: triệu mấy em nhở  
+Agent: dạ em em em em coi lại lịch sử thanh toán cho anh gần  
+Customer: bốn triệu hai đúng không  
+Agent: ạ dạ cái khoản kia anh  
+Customer: bốn triệu một trăm năm mươi bốn ngàn anh  
+Agent: bốn triệu một trăm mười lăm ngàn dạ đúng rồi  
+Customer: tháng nào đều như thế  
+Agent: dạ vâng bắt đầu là bắt đầu từ tháng sáu này dạ mười lăm tháng sáu này là mình đóng rồi đó anh  
+Customer: bốn triệu một trăm năm mươi tư nghìn dạ  
+Agent: còn cái kia là  
+Customer: là hai triệu không trăm ba mươi ngàn  
+Agent: trăm ba mươi nghìn dạ vâng trong vòng  
+Customer: thế anh cứ phải thủ tục gì nữa không em  
+Agent: cái này thì em khi mà em làm cái hồ sơ kia thì mình một tháng mình chỉ tổng khách hàng được đăng ký một lần thôi nếu mà anh làm cái hồ sơ này á thì anh cho em xin hai mặt căn cước công dân với lại em xin cái mã otp để em nộp hồ sơ lên cho anh xong em làm hồ sơ thì nó hơi lâu một chút nó duyệt trong khoảng tầm một tiếng sau anh ra lại quầy giao dịch anh ký  
+Customer: chấp nhận anh nhận tiền thôi  
+Agent: anh lại đang phải ra quầy chi tiết hả em dạ đúng rồi  
+Customer: thế thì có phải  
+Agent: thế thì  
+Customer: nếu mà cái hạn mức năm mươi này nếu mà muốn vay thêm  
+Agent: mức ba hai triệu kia thì có vay được không  
+Customer: à dạ nếu mà trong tháng thì mình làm  
+Agent: vay ba hai  
+Customer: được ạ  
+Agent: nhưng mà nếu mà như vậy thì anh làm trong ngày nha còn qua ngày thì hổng được nha còn nếu mà và hạn mức ba hai triệu còn lại thì anh có thể anh quy đổi ra thành thẻ cái thẻ tín dụng hạn mức ba hai triệu anh dự phòng cũng được khi nào anh cần sử dụng tiền mặt á thì mình rút tiền ra mình sử dụng cũng được anh  
+Customer: dạ thôi ạ  
+Agent: năm mươi thôi à  
+Customer: thế thì thế thì sao em  
+Agent: không không số được mười hai tháng hai tư tháng hả em dạ không anh thời gian là ba mươi sáu tháng rồi chứ hổng có đúng được  
+Customer: sáu trăm hai triệu không trăm ba mươi thì em tính lãi bao nhiêu phần trăm nhở  
+Agent: à lãi thì nó cũng được xem với cái gói trước nó bằng cái gói trước anh là khoảng là  
+Customer: cái tiền lãi trung bình chia đều một tháng của mình là khoảng một triệu à  
+Agent: ờ  
+Customer: nhầm nhầm nhầm nha em đang tính năng  
+Agent: một trăm triệu là khoảng là năm trăm sáu mươi  
+Customer: anh là khoảng sáu trăm ngàn mỗi tháng của mình đó anh là lãi  
+Agent: cho mình cố định tháng là một chấm hai nha  
+Customer: trên dư nợ giảm dần nó vẫn là hai mươi lăm phần trăm theo dư nợ giảm dần giống như cái hồ sơ cũ của mình  
+Agent: của hôm trước là hai mươi chín còn cái này nó chỉ có hai mươi lăm thôi  
+Customer: rẻ hơn hả em dạ vâng ạ  
+Agent: còn hai mươi lăm phần trăm có gói cũ là hai mươi chín  
+Customer: thế thì còn phí còn phí gì đâu tí thì phí bảo hiểm gì không em bảo hiểm một triệu tư anh là trên bảo hiểm kèm thêm để em xem lại cho  
+Agent: cái bảo hiểm của mình là bốn triệu một trăm ngàn đó nó trừ cho mình ạ lúc đầu nó trừ trả là phí bảo hiểm là hai triệu bảy sau đó trừ thêm một triệu tư của mình là tổng là bốn triệu một trăm ngàn của mình anh có nghĩa là mình nhận về là  
+Customer: bốn mươi lăm triệu chín trăm  
+Agent: vâng  
+Customer: dạ đúng rồi  
+Agent: dạ có nghĩa là trừ luôn đúng không em dạ  
+Customer: anh giải ngân thì bên em mới trừ  
+Agent: à mà trừ bốn triệu mốt dạ  
+Customer: rồi chị đợi  
+Agent: hth lát tầm độ mùng chín đến ngân hàng mở cửa thì anh sang nhé à vậy bây giờ anh cho em xin hai mặt căn cước công dân để em làm hồ sơ lên đi xong rồi lát nữa thì anh chỉ việc anh ra giải ngưng thôi  
+Customer: ok  
+Agent: thế thì anh gửi cho em à dạ vâng anh chụp lại cho em đi với lại xong mà khi mà em xin cái mã otp để em làm cái hồ sơ á thì nó để là quý khách là đang có khoản vay là được đang đang đang đăng ký á thì nó sẽ cấp cho anh cái mã otp thì anh việt cho em cái mã otp này thôi  
+Customer: à có phải là anh có thể anh nhắn qua cho em cũng được vậy bây giờ em xin cái mã otp trước nha anh tú nha sau anh tú coi xem có và anh anh anh nói em em em làm cho anh luôn nha sau này lát nữa anh chụp giùm em hai mặt căn cước công dân để bổ sung lên thôi  
+Agent: ừ rồi ok em  
+Customer: dạ dạ vâng ạ  
+Agent: ừ chào em dạ

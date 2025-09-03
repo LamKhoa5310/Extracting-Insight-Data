@@ -1,0 +1,44 @@
+Customer: alo  
+Agent: dạ em chào chị thùy em là duyên liên hệ chị từ bên ngân hàng vpbank ạ thì chị ơi  
+Customer: bây giờ chị đang ở quầy hay là chị về rồi ấy ạ thì về thôi em ạ  
+Agent: khi chị về vâng vâng nên chị về rồi ấy em cũng cảm ơn chị đã tin tưởng sử dụng bên em ý thì tại vì em cũng là nhân viên ngân hàng  
+Agent: thì cái này thì bây giờ em sẽ thông báo cho chị về cái thông tin khoản vay  
+Agent: so với trước khi mà lên hồ sơ cho chị ý ạ cái này chị không cần phải làm qua app nữa là em bên em sẽ duyệt trực tiếp trên trên hồ sơ ở trên hệ thống ngân hàng vpbank thì nếu mà duyệt xong rồi thì em sẽ báo cho chị để chị sáng mai thì chị tiện qua chi nhánh  
+Agent: chút để chị ký giấy hợp đồng và  
+Agent: sau đó thì bên ngân hàng sẽ là rót tiền về trong tài khoản của mình luôn ấy  
+Agent: mình kiểm soát tiền của mình trong tài khoản luôn đấy ạ à vâng  
+Customer: dạ  
+Agent: cái khoản vay của chị là duyệt tối đa được một trăm bảy mươi sáu triệu đồng chị ạ  
+Agent: sáu triệu đồng  
+Customer: không chị đang muốn hỏi cái vụ kia kìa thí dụ à à cái gì mà gọi là bảo hiểm á  
+Agent: vâng thì bây giờ em cũng đang muốn nói về cái bảo hiểm á thì không biết là chị qua quầy thì các bạn ở quầy đã nói với chị về bảo hiểm này trước  
+Agent: nó hỏi chị chị nói chưa em chưa nói  
+Agent: chị biết chưa chị nói chưa  
+Customer: dạ alo à dạ vâng  
+Agent: dạ em chút để em check hệ thống về cái bảo hiểm này cho chị mấy cái đó  
+Agent: nhắn tin cho chị được không để từ từ chị đọc được không  
+Customer: ừ  
+Agent: đại khái là có chị cài cái gì  
+Agent: cái gì  
+Agent: à để lâu  
+Agent: để để em em báo qua cho chị một chút  
+Customer: dạ  
+Agent: dạ thì cái bảo hiểm này sẽ được duyệt thành hai lần chị ạ  
+Agent: được duyệt hai lần ý thì  
+Agent: cái gì thời hạn vay của chị là năm mươi bẩy tháng bên trên cái bảo hiểm  
+Agent: cũng khá là khá là cao trên cái số tiền bảo hiểm khoản vay của chị là một trăm bẩy sáu triệu đồng ý  
+Agent: thì phí nhiêu  
+Agent: tổng phí bảo hiểm của chị sẽ là  
+Agent: và phí bảo hiểm  
+Agent: của chị sẽ là mười bẩy triệu ba trăm bẩy mươi sáu nghìn đồng thôi tự nhiên vậy thôi chị không vay đâu  
+Customer: gì mà bảo hiểm rồi tới mười bảy được con mẹ gì nữa đâu  
+Customer: ừ  
+Customer: đi làm mà update cái điện cái số của chị lại thôi chứ còn  
+Customer: không không rảnh đâu thì  
+Agent: vào ngày trước cái khoản vay một trăm bốn mươi triệu rồi chị ấy thì phí bảo hiểm là rơi vào khoảng bao nhiêu hả chị  
+Customer: đâu có bao nhiêu chị nhớ có mấy triệu bạc à  
+Customer: triệu ạ  
+Agent: anh đang làm cho đàng hoàng cứ làm vậy chị hỏi ai  
+Agent: triệu tháng  
+Agent: vâng thì ủa nó không có nó không có cái gì nhứt định hết trơn hả là sao  
+Agent: xi tỷ vệ bảo hiểm là bên ngân hàng quy định theo từng năm ý nên bây giờ em đang check lại phí bảo hiểm hôm trước mình có gì để em hỗ trợ thì có gì em nhắn tin cho chị đi à vâng vâng

@@ -1,0 +1,121 @@
+Customer: alo alo ạ à dạ vâng em chào anh anh nghe rõ không ạ vâng vâng  
+Agent: nói đi vâng ạ ờ anh ơi bây giờ anh đăng nhập giúp em và trong agribank em hướng dẫn hỗ trợ anh nhá  
+Customer: rồi rồi rồi rồi  
+Agent: à anh ấn giúp anh vào cái mục tài khoản vay  
+Customer: khoảng vay đấy ạ  
+Agent: đầu tiên chuyển tiền tiền gửi thẻ khoản vay đấy anh ra từng khoản vay rồi  
+Customer: rồi xong anh ấn kéo xuống cuối cùng ấy ấn vào cái đường link màu khoản vay online màu xanh đạo đấy ạ  
+Agent: rồi rồi bây giờ anh nhìn giúp em một số bốn vay tiêu dùng không tài sản đảm bảo anh ấn vào chữ mờ ngay  
+Customer: vay tiêu dùng không tài sản đảm bảo đâu ạ đúng rồi ạ  
+Agent: mở online  
+Customer: ờ anh nhấn giúp em cái đầu tiên một trăm phần trăm online giải ngân ấn ấn từ là đăng ký nhanh  
+Agent: đăng ký online một trăm phần trăm đúng rồi ấn vào phần đăng ký ngay thì hiện ra cái phần thông tin giới thiệu  
+Customer: anh ấn vào cái mục và đồng ý ở góc bên phải ạ  
+Agent: vâng vâng vâng ra phần thông tin khoản vay ạ dạ thông tin khoản vay người ta  
+Customer: sáu sáu mười tháng đầu tiên là số tiền vay này trực tiếp theo đó thời hạn vay bên dưới cái số tiền anh nhấp vay và anh điền giúp em là số ba sáu  
+Agent: ừ điền vào đâu ạ ờ đầu tiên  
+Customer: số tiền vay này tiếp theo đó thời hạn vay nhỏ nhỏ nó đang để mặc định số sáu mươi anh nhấp vào giúp em số ba sáu  
+Agent: vâng sáu  
+Customer: rồi rồi kéo xuống cuối cùng bạn có các phần lãi suất giải ngân ninh hòa thì anh ấn vào chữ thọ alo có  
+Agent: một là tham gia và không tham gia thì chọn giúp em từ không tham gia xác nhận nhá  
+Customer: vẫn chọn xong ấn ấn từ  
+Agent: tham gia tích vào ô là không tham gia  
+Customer: quy trình giải thích minh hòa  
+Agent: vâng đúng ạ  
+Customer: sao nhở  
+Agent: đúng rồi là không tham gia  
+Customer: ờ có phần thu nhập việt nam đồng một cuối cùng với anh điền giúp em là hai trăm triệu hai  
+Agent: và tám số không nhé  
+Customer: vâng  
+Agent: à được ạ anh điền xong hai trăm triệu chưa  
+Customer: rồi xong anh nhớ giúp em là tiếp tục  
+Agent: ờ bây giờ các phần thông tin khách hàng chưa ạ  
+Customer: khách hàng rồi rồi đầu tiên là họ tên của anh lại tiếp theo đó bên dưới là ngày cấp căn cước công dân có rồi nơi cấp thì anh tích vào mũi tên bên phải chọn giúp em là cục cảnh cục quản lý  
+Agent: tiến hành chính về trật tự xã hội nhé cục cảnh sát quản lý hành chính về trật tự xã hội  
+Customer: hoặc là đều được anh  
+Agent: nơi cấp này xong anh ấn vào cái tự chọn xong rồi anh kéo xuống cuối cùng là có từ là cục cảnh sát ý anh chọn lại  
+Customer: ừ em cứ chọn à đúng ạ  
+Agent: tớ chọn  
+Customer: cấp tại cục cảnh sát quản lý đúng đúng rồi ạ  
+Agent: rồi ok rồi  
+Customer: không tiếp theo đến thông tin quài cục cảnh sát quản lý hành chính về trật tự xã hội là cục wifi nhở ờ đúng rồi  
+Agent: chậm tự xã hội hoặc dân cư đều được một trong hai cái đấy được được  
+Customer: ừ ừ rồi rồi tiếp theo đó thì anh nhìn giúp em về cái phần địa chỉ email đã điền sẵn chưa hay là đang đi đóng ạ  
+Agent: bình thạnh ạ à dạ rồi chính xác email của anh chưa  
+Customer: vâng  
+Agent: rồi ok đúng rồi sao mình tiếp theo cái phần thông tin là địa chỉ  
+Customer: thường trú ạ bên em đang để mặc định sẵn theo căn cước công dân của anh ấy thì anh tích chọn lại giúp em về tỉnh thành phố quận huyện và phường xã nhé  
+Agent: ví dụ như em thấy ở đây là để quảng ninh thì anh chọn là tỉnh quảng ninh nè ờ huyện thì làm cái này xã hải hòa  
+Customer: anh chọn hình thức  
+Agent: nếu mới huyện ạ  
+Customer: huyện bình chánh thành phố móng cái  
+Agent: à sao đến xã thì chọn là xã hải hòa  
+Customer: ừ  
+Agent: rồi phường hai  
+Customer: đúng rồi ạ rồi rồi  
+Agent: đến thông tin địa chỉ hiện tại chi tiết có chi không à không ạ  
+Customer: địa chỉ chi tiết để mặc định sẵn rồi địa chỉ hiện tại anh check giúp em là ô là trùng với địa chỉ thường trú  
+Agent: rồi tình trạng hôn nhân thì anh thích giúp em là ưu đãi độc thân  
+Customer: tình trạng hôn nhân là là như nào anh thích giúp momo độc thân  
+Agent: nó có payoo đườngtân đã kết hôn và nihon tích ô độc thân ạ  
+Customer: rồi bây giờ nó có thông tin của người liên hệ màu vàng liên hệ hai thì anh điền giúp em họ tên với cả số của hai người liên hệ bất kỳ ai cũng được anh ạ mối quan hệ gì đúng không ạ  
+Agent: họ tên viết không dấu mối quan hệ thì anh điền giúp em là mối quan hệ bạn bè hoặc đồng nghiệp người thân đều được  
+Customer: rồi  
+Agent: không phải điền giúp em hai người  
+Customer: gì đó  
+Agent: đúng rồi ghi cả họ và tên hoặc là anh ghi là anh cách  
+Customer: tên người ta hoặc là chị cách đây hoặc là  
+Agent: anh là nguyễn văn gì đấy tên của người ta là không cần vào dấu  
+Customer: anh đợi em anh đợi em chút  
+Agent: ạ  
+Customer: rồi rồi đúng rồi anh gửi luôn ạ  
+Agent: đúng rồi hai người luôn ạ  
+Customer: ừ  
+Agent: cô chọn mối quan hệ xanh ghi lại họ tên và số điện thoại  
+Customer: ạ  
+Agent: ạ  
+Customer: ạ dán  
+Agent: số điện thoại không anh  
+Customer: viết thôi còn dán sang nó hay bị sai định dạng hoặc anh đọc cho em xong em đặt lại cho anh thôi  
+Agent: vâng  
+Customer: ừ  
+Agent: ạ  
+Customer: ạ  
+Agent: ạ  
+Customer: ạ rồi rồi  
+Agent: ờ xong rồi đến kích hoạt người giới thiệu có dòng ra bắt buộc ý anh điền giúp em số là ba tám sáu bốn năm  
+Customer: cái phần bắt buộc đúng không ạ đúng rồi ạ đi mua dòng chữ bắt buộc thôi  
+Agent: là điền huyện à ba tám sáu bốn năm ba  
+Customer: ba tám tám bốn  
+Agent: vâng vâng  
+Customer: vâng vâng  
+Agent: vâng mời anh tích vào cái ô là trường hợp đồng ý agribank ở dưới xong ấn chữ tiếp tục  
+Customer: ạ ấn rồi  
+Agent: trực tiếp tục ngoài đường nguyễn văn đồng ý nhưng mà cứ tiếp tục nó không hiện màu xanh ờ thế nên mang bị thiếu thông tin anh kéo lên trên giúp em xem có cái phần thông tin mà anh đang điền thiếu cơ tình trạng hôn nhân anh tích ô độc thân chưa ạ độc thân  
+Customer: rồi đến thông tin địa chỉ hiện tại thường trú anh xem nó đã đổi lên đủ ba một  
+Agent: tỉnh thành phố quận huyện phường xã chưa  
+Customer: ừ  
+Agent: thông tin địa chỉ thường trú này địa chỉ hiện tại này nó sẽ tích mặc định theo cái địa chỉ có sẵn của anh rồi anh xem là có đủ ba một tỉnh thành phố ạ  
+Customer: ạ  
+Agent: anh có thấy thông tin là bị thiếu ok ok ok  
+Customer: cái địa chỉ rồi  
+Agent: anh check lại giúp em là trường hợp đồng ý của agribank ở dưới cùng xong ấn chữ tiếp tục  
+Customer: rồi ok  
+Agent: số sang cái phần thông tin bảo hiểm thì anh tích vào ô là cam kết của bên mua bảo hiểm xong ấn tiếp tục nhé phần này thì không cần phải điền thông tin gì đâu ạ rồi xong rồi  
+Customer: nó hiện ra cái phần thông tin xác nhận thì anh kiểm tra lại giúp em ạ số tiền vay này thời hạn vay ba sáu tháng lãi suất hai mốt phần trăm chính xác rồi thì anh ấn vào cái tờ là tôi đọc hiểu  
+Agent: rồi  
+Customer: nhận nhập mã pin với cả otp của anh thì nó sẽ hoàn tất là đăng ký hồ sơ  
+Agent: mã pin mã pin có gì nhở mã pin bốn số giao dịch bình thường anh hay giao dịch ý  
+Customer: à  
+Agent: sao giờ có mã sáu số thì anh ấn note cái chữ là xác nhận ở dưới này nó sẽ ghi là đăng ký thành công  
+Customer: ok  
+Agent: nó hiện là thành công rồi  
+Customer: ạ  
+Agent: xê xong kết quả à không cần gửi kết quả đâu anh cứ thoát ra thôi chờ một chút bên em xử lý  
+Customer: hồ sơ có kết quả thì anh xác nhận giải ngân là được  
+Agent: rồi rồi ok ok  
+Customer: năm phút nữa em gọi lại cho anh nhá  
+Agent: không không cần phải ở lại cho mấy đậu đăng xuất ra thôi  
+Customer: không cần biết kết quả  
+Agent: đúng rồi đúng rồi không cần anh gửi đâu ạ  
+Customer: rồi rồi ok dạ vâng ạ một chút nữa em gọi lại xác nhận thông tin để hỗ trợ giải ngân rồi vâng em chào anh ạ

@@ -1,0 +1,17 @@
+Customer: alo alo đúng rồi có gì bank ấy ừ  
+Agent: vâng em gọi em có để lại tin nhắn ấy  
+Agent: chị có liên hệ lại và em có kiểm tra đợt này mình được vay thêm một trăm triệu ấy chị đang có nhu cầu vay  
+Customer: rồi như thế nào em làm như thế nào cái nào  
+Agent: có ở gần quầy nào của agribank không chị có em  
+Agent: à vâng ạ tức là em sẽ gửi cái hồ sơ ra quầy nhá nếu mà được duyệt chị sẽ ra quầy chi phí để nhận tiền thôi rất là đơn giản thôi chị ạ  
+Customer: dạ vâng đấy  
+Agent: chị có muốn vay khoản vay này không để em hỗ trợ  
+Customer: vâng vâng  
+Agent: chị dùng zalo số này không  
+Agent: alo chị có dùng zalo số này không ạ có em vâng em bảo này  
+Customer: các bạn zalo với chị nhá zalo của chị là thanh mai à đúng rồi vâng  
+Agent: ok em kết bạn zalo chị ơi em bảo chị nghe  
+Customer: được chị đang nghe đây chị có ảnh căn cước công  
+Agent: ảnh cấm covid khó khó thế chị gửi cho em thì ảnh căn cước cảm chip để em lên hồ sơ chị luôn nhá ừ  
+Customer: vâng vâng ok em kết bạn được chị có gì chị ok ok  
+Customer: ok

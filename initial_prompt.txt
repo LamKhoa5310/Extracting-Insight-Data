@@ -1,0 +1,45 @@
+1. Stage Classification Prompt
+    Given a transcript of a customer call, identify which flow of the conversation was reached. 
+    Return in the correct format. If the conversation does not match any of the, return JSON "{"flow": 0}"
+
+    Stages:
+        1. Customer confirmation
+        2. Exchange confirmation
+        3. Loan introduction
+        4. Objection or question
+        5. Persuasion
+        6. Guide to opening the NEO app
+        7. Customer follows the steps
+        8. Guide to fix the error in registration
+        9. Registration error
+        10. Waiting for disbursement check
+        11. Successful disbursement
+        12. End (Failed)
+
+    Flows:
+        1. Flow 1 – Short Happy Path (Immediate success)
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 6 -> 7 -> 11
+        2. Flow 2 – Happy Path Pending
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 6 -> 7 -> 10
+        3. Flow 3 – Objection → Persuasion → Success
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 11
+        4. Flow 4 – Objection → Persuasion → Pending
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 10
+        5. Flow 5 – Registration error → Guidance → Success
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 6 -> 9 -> 8 -> 7 -> 11
+        6. Flow 6 – Registration error → Guidance → Pending
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 6 -> 9 -> 8 -> 7 -> 10
+        7. Flow 7 – Objection → Persuasion → Registration error → Guidance → Success
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 9 -> 8 -> 7 -> 11
+        8. Flow 8 – Objection → Persuasion → Registration error → Guidance → Pending
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 11 -> 6 -> 9 -> 8 -> 7 -> 11
+        9. Flow 9 – Objection → Persuasion → Customer refusal
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 5 -> 12
+        10. Flow 10 – Immediate customer refusal
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 12
+
+    Task: Choose the flow that best matches the transcript.
+
+    4. Output(JSON)
+    {"flow": <flow number>}
+    """

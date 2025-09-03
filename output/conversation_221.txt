@@ -1,0 +1,70 @@
+Customer: alo ạ alo  
+Agent: cho em hỏi đây có phải là số điện thoại nhanh không ạ  
+Customer: đúng rồi có gì không à anh ơi em bên ngân hàng agribank bên em đang hỗ trợ về duyệt cấp cho anh cái khoản vay thêm năm ba triệu đấy anh có nhu cầu vay vốn thêm không ạ  
+Customer: hôm bữa anh có làm mấy lần mà hổng được khoản sương ạ  
+Agent: chưa có nhu cầu của bạn này hả anh  
+Customer: anh có làm rồi mà bị từ chối hoài anh ghé anh không làm nữa  
+Agent: sao lại thế  
+Customer: à biết rồi bên em không chấp nhận ai biết đâu hỏi em sao biết à  
+Agent: tức là anh có bạn hỗ trợ rồi nhưng mà anh đăng ký vay chưa  
+Customer: đăng ký rồi mấy bạn hỗ trợ rồi mà làm hổng được bị từ chối hoài nó không có làm nữa  
+Agent: à tức là anh đăng ký nhưng mà bị từ chối là lý do là vì anh anh đăng ký bao giờ  
+Customer: anh để em kiểm tra lại  
+Agent: trước hai ba tuần gì đó mà  
+Customer: hai ba tuần nay giờ em xem nào  
+Agent: ừ  
+Customer: giữ máy đợi em xíu nha em kiểm tra  
+Agent: và anh bị sao anh có bao giờ trả quá hạn bên ngân hàng em không  
+Customer: quá hạn á vâng  
+Agent: vâng chậm trả ấy ạ  
+Customer: một lần một hai lần nhưng mà một ngày hai hả  
+Agent: hai lần nhưng mà vay bao nhiêu quá hạn bao nhiêu ngày một ngày  
+Customer: ngày một ngày à  
+Agent: đây của anh có ngày  
+Customer: một tháng tiền bị từ chối xem nào  
+Agent: lý do gì  
+Customer: hai hai tháng hai mùng bốn tháng ba  
+Agent: mùng một tháng tư  
+Customer: hai hai tháng hai  
+Agent: hai hai không hai bốn  
+Customer: kiểm tra  
+Agent: bla bla bla bla lại được anh nhá  
+Customer: sáng mai em hỗ trợ anh nhá  
+Agent: sáng mai hả  
+Customer: mai em hỗ trợ anh em kết bạn zalo với anh nhá  
+Agent: ok ok  
+Customer: nó là bị quái không nợ xấu hay như nào cả  
+Agent: ờ có bạn nào gọi cho anh thì anh nói hoài hỗ trợ nhé không hề lại chồng chéo nên nhau nhé  
+Customer: ok thứ hai mười ba nhưng mà làm đơn  
+Agent: không chỉ tạm hoài hổng được mệt oppo  
+Customer: sáu tháng năm  
+Agent: ừ đúng rồi em  
+Customer: ừ  
+Agent: ừ  
+Customer: đợi em một chút  
+Agent: chắc chắn là được anh nhá  
+Customer: à  
+Agent: sáu tháng ba  
+Customer: alo  
+Agent: được anh ạ  
+Customer: anh ơi  
+Agent: nghe nghe anh ơi anh kết bạn zalo em kết bạn zalo với anh nhá  
+Customer: chín bốn tám  
+Agent: ba chín ba  
+Customer: bảy ba năm  
+Agent: rồi  
+Customer: rồi em em em em vừa gửi qua cho anh rồi đấy  
+Agent: mai em ngoài agribank ạ  
+Customer: ồ có không đâu có thấy đâu đây em vừa gửi cho anh đấy ạ  
+Agent: có kết bạn rồi  
+Customer: không không chín sáu tám  
+Agent: chín bốn tám không chín  
+Customer: bốn tám  
+Agent: ừ  
+Customer: con thấy đâu em thấy zalo của anh là thế an ạ  
+Agent: đúng không ạ đúng rồi  
+Customer: anh chưa thấy đây  
+Agent: em gửi rồi anh đã nhận được rồi mà rồi  
+Customer: à kết bạn đây rồi  
+Agent: sáng mai em hỗ trợ anh có bạn nào gọi cho anh thì anh nói hoài hỗ trợ rồi em lên hồ sơ sẵn cho anh để tránh việc chồng chéo nhé anh xác nhận là xong thôi  
+Customer: ok ok ok

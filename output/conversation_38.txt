@@ -1,0 +1,6 @@
+Customer: alo  
+Agent: dạ em chào anh em gọi từ VPBank ạ  
+Customer: ừ  
+Agent: bên em đang hỗ trợ anh khoản vay 100 triệu..."  
+
+**Note:** The rest of the conversation follows the same pattern of Agent providing detailed explanations and instructions, while the Customer responds briefly or asks clarifying questions.

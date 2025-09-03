@@ -1,0 +1,149 @@
+Customer: alo vâng anh ơi khoản vay của anh được duyệt rồi á  
+Agent: ừ vâng em bảo quản  
+Agent: dạ bạn  
+Agent: đồng ý kết bạn ấy có gì để còn gọi được từ từ em giải ngân cho anh nhá  
+Customer: em giải ngân cho anh xong đã ờ thế nhưng mà  
+Customer: thất thoát được hay không  
+Agent: xã đi em hướng dẫn anh chọn được ngày không  
+Customer: dạ rồi ok chị  
+Agent: anh vào phần à  
+Agent: trung bình thường  
+Agent: ok thứ tư  
+Agent: em xin xác nhận giải ngân cho anh đã anh đọc lại cho em cái số căn cước công dân của anh đi  
+Agent: căn cước công dân mới à căn cước đúng một số mười hai số á  
+Customer: một một à gì nhở  
+Customer: không đùa hay gì nhỉ  
+Customer: à không không một không không một  
+Customer: chín không không không một không  
+Customer: hai vâng  
+Customer: không ba bảy không năm tám ngày một ngày  
+Agent: ngày bao nhiêu anh  
+Customer: ngày à  
+Customer: hai mốt tháng mười hai không hai mốt  
+Agent: vâng  
+Agent: nhập chứng minh thôi  
+Agent: không phải không phải chờ tí nhá  
+Agent: nhớ được số như quên ngày cấp  
+Customer: ừ  
+Customer: rồi  
+Agent: dịch vụ  
+
+Customer: ừ  
+Agent: chưa chưa mình trả đi lại  
+Customer: ừ  
+
+Agent: ạ  
+Agent: ngày cấp là ngày mồng mười tháng bảy năm hai không hai mốt vâng số tài khoản của hiện tại agribank là bao nhiêu  
+Customer: phố không nhớ  
+Agent: có app anh xem đi ừ  
+Customer: ừ  
+Customer: tài khoản ờ  
+Agent: nó có hai số này là số chính đúng không số thẻ đúng không số nào cũng được không một chín một hai một sáu vâng một năm sáu  
+Agent: ờ anh muốn giải ngân tiền vào tài khoản nào  
+Customer: vâng tài khoản này luôn ok  
+Customer: ờ ngày trước anh vay  
+Customer: cái tài khoản trước của anh ý là bao nhiêu tiền ạ tài khoản  
+Agent: thì chắc là bằng ô tô rồi đấy à vâng vay vay là bao tiền à vâng vay hai trăm năm mươi triệu ha  
+Agent: tháng anh đóng bao nhiêu  
+Customer: à đầu tiên thì đóng hơn năm triệu còn bây giờ thì đóng còn bốn triệu  
+Customer: ừ  
+Agent: đóng  
+Agent: đóng vào ngày bao nhiêu ạ đóng vào ngày  
+Customer: một anh đóng  
+Agent: à cái xe biển bao nhiêu hả anh  
+Customer: ba mươi a  
+Customer: ba mươi ép bảy chín ba năm ba vâng bây giờ em sẽ giải ngân cho anh nhá còn vay năm mươi bảy triệu năm trăm nghìn  
+Agent: hàng tháng kỳ hạn là ba mươi sáu tháng số tiền hàng tháng của mình là hai triệu hai trăm bốn mươi nghìn trả đều trong ba sáu tháng nhá bao gồm cả gốc và lãi luôn rồi với số tiền này thì bên em tạm tính cho anh thôi còn cụ thể bên em sẽ gửi về tin nhắn cho anh hoặc là anh vào app anh xem nhá rồi hiệp vợ em vừa tính nhầm cho anh năm mươi triệu à bảy triệu mà cái khoản vay năm mươi  
+Agent: bảy triệu năm trăm nghìn nhá nên là anh sẽ nhận về là năm mươi ba triệu tám trăm chín mươi nghìn nhé  
+Agent: rồi phí thì nó sẽ bắt buộc phí này sẽ trừ luôn lúc giải ngân rồi và không được trả lại sau khi kết thúc khoản vay kỳ hạn  
+Agent: rồi mình đóng là trong ba mươi sáu tháng thì bất kỳ lúc nào anh đều tất toán trước hạn được hết nhưng mà sẽ có phí tính theo tỷ nghệ năm đầu tiên là năm phần trăm năm thứ hai là ba phần trăm và  
+Agent: thứ ba là một phần trăm trên dư nợ gốc và lãi của mình nhá và tối thiểu sẽ tính là hai triệu nhá em ạ nhưng mà tất toán thì bây giờ còn nợ lại của hai triệu tất toán lại cũng mất hai triệu đúng rồi trong hợp đồng  
+Agent: tất toán cái khoản mồng mười đấy vào bấm lại mất hai triệu thì tất nhiên rồi  
+Agent: tất toán làm cái gì mồng mười thanh toán luôn đi cần gì phải tất toán ừ  
+Customer: rồi  
+
+Agent: tất toán này thì trong một năm một năm một năm đầu năm thứ hai thôi thứ năm thứ ba thì windows em khuyên thật này như thế ừ và khoản vay hình như mai gì nhở nếu mà tỉnh tất cả lãi của ba sáu tháng này là hết bao tiền  
+Agent: cả gốc và lãi là tám mươi triệu anh ạ  
+Customer: chênh lên tám mấy triệu vâng được kỳ cục cao vay gì anh vào app đi em hỗ trợ anh giải ngân nhé  
+Agent: ok anh vào phần khoản vay  
+Agent: qua tài trách nhiệm  
+Agent: trách nhiệm rồi rồi anh nhìn nhìn ra là số tiền dự kiến vậy à  
+Agent: trả là bao nhiêu  
+Agent: hai triệu hai trăm ba mẩy nghìn  
+Agent: vâng em vừa đọc cho anh là hai triệu hai trăm bốn mươi nhé cái này tạm tính thôi nhé cụ thể là bên em sẽ gửi về tin nhắn hộ anh dã myself nhé  
+Agent: ngày số tại số tài khoản nhận giải ngân là ngày xuống là đúng số tài khoản quan trọng chưa  
+Agent: à họ giải ngân vào cái số kia cũng được cũng được  
+Agent: không chín năm à số đúng rồi ok anh anh anh ấy đi  
+Agent: ngày trả nợ hàng tháng nó đang để ngày mùng năm ý  
+Agent: à mùng mùng mười lăm đúng không ngày an  
+Agent: lonely mùng hai  
+Agent: mùng hai anh sửa lại được không  
+Agent: hàng tháng ghi số hai đây  
+Agent: hàng tháng vâng thế anh sửa lại được không  
+Agent: ngày trả nợ hàng tháng đi mỗi số hai không  
+Agent: không không ngày trả nợ  
+Agent: hàng tháng là ngày mùng hai á ngay từ đầu tiên ngày đầu tiên của anh là ngày bao nhiêu  
+Agent: đây ghi mỗi số hai ở dưới  
+Agent: ở bên dưới ở bên dưới  
+Agent: cứ đến ngày trả nợ cho anh ấy có việc nhá số tiền dự kiến phải trả hàng tháng à vâng xong thì cộng tiếp theo là ngày trả lương hàng tháng vâng  
+Agent: vì mỗi số hai rồi ở bên dưới cùng  
+Agent: không  
+Agent: không có gì  
+Agent: nguyễn văn dưới cùng em xin lỗi không phải không phải dưới cùng hắn đâu bên gần dưới ạ  
+Agent: ngày trả lời đầu tiên ngày mùng hai tháng bảy vâng  
+Agent: mùng hai tháng bảy tức là anh không chọn được đâu thế thì bắt buộc là ngày mùng hai nhé anh muốn để ngày mùng hai hôm nay là mồng mấy nhở hôm nay mùng  
+Agent: hai ba  
+Agent: thế là mùng hai tháng sáu nhở  
+Agent: ngày mùng hai sáu năm không  
+Agent: hai tháng bảy vâng  
+Agent: ôi dở hơi thế nhở  
+Agent: cái này vừa hoặc xe xong lại khoản này luôn thì còn trừ  
+Agent: anh không sửa được ạ anh bấm vào ngày mùng hai  
+Agent: đấy nó không sửa được cho anh không sao thế  
+Agent: dạ  
+Agent: không thì đổi sau này anh có thể chuyển ngày mùng xe đi ra chi nhánh đi anh đi ra  
+Agent: chi nhánh xong anh bảo các bản là chuyển cho anh cái ngày mùng  
+Agent: genevieve di chuyển sang ngày khác đi  
+Agent: cái cái khoản xe hả vâng chuyển  
+Agent: người khác à vâng thế  
+Agent: thế cái này là cố định à ra ngân hàng không sửa sửa được à vậy rất chi nhánh chi nhánh và quầy  
+Agent: chi nhánh vĩnh sửa được à đúng rồi  
+Agent: thì thôi anh hoàn tiền thì và bao lâu thì gì thì không sửa được bao lâu  
+Agent: thì anh cứ ra đi anh ra sớm sớm tí có gì lúc nào ra cũng chưa được ạ vâng đúng rồi  
+Agent: ừ thì thôi hoàn tiền thì vào vậy  
+Agent: nhưng mà chi nhánh nào cũng được đúng không chi nhánh thế chấp thì anh phải ra chi nhánh thị trúc của anh nhá  
+Agent: pv bank gia đình mua vật dụng gia đình  
+Agent: chương mỹ thì gia đình  
+Agent: chị ngân  
+Agent: ừ  
+Agent: ừ sao vàng bố ấy  
+Agent: đâu đâu nhỉ  
+Agent: chi nhánh nào nhỉ  
+Agent: ừ em ở làm ở số chín duy tân gần đấy luôn em không làm chi nhánh em thuộc trung tâm tín chấp à dạ được chị  
+Agent: ừ thì thôi chị  
+Agent: dở hơi thế nhở  
+Agent: bây giờ mình bảo này dạ ví dụ mình chắc toàn cái xe đấy thì wifi  
+Agent: phan này thì thế nào vậy chị  
+Agent: xe thì anh phải ra chi nhánh tất toán nhở  
+Agent: của anh là anh phải ra chi nhánh tất toán ừ nghe nó có liên quan  
+Agent: cái khoản này không không không sợ đến lúc lại bắt trả hết thì không không anh tất toán khoản nào thì người ta yêu cầu anh yêu cầu tất toán khoản nào là người ta sẽ tất toán khoản đấy anh  
+Agent: mourinho cả rồi  
+Agent: thế là xong rồi chứ anh thành công  
+Agent: chưa xác nhận đi anh xác nhận đi à lãi suất vĩnh linh hoạt bốn không tham gia đi  
+Agent: à lãi suất  
+Agent: rồi ok  
+Agent: số tham gia rồi  
+
+Agent: thôn xuyên quên thì gì kỳ vậy  
+Agent: thì dời tính theo ghi bằng nước vợ  
+Agent: xã sửa gì đấy  
+Agent: female à đúng không  
+Agent: anh cái này anh phải ra chị giải ngân sơn chắc nhầm cho anh hay sao  
+Agent: ừ lúc nãy mình mình phải nhìn lại xác nhận may rồi ghi là nữ  
+Agent: trên hệ thống em đang thấy là nữ nè  
+Agent: kỹ thuật bd  
+Agent: hồi trước cái này đồng ý chứ vâng đồng ý anh đồng ý xác nhận fpt đi trả được  
+Agent: phí gì không nguyễn văn liêm rồi  
+Agent: ừ với lại gửi tin nhắn  
+
+Agent: video tắt nhá xem tin nhắn nhá vầng vầng ok

@@ -1,0 +1,180 @@
+Customer: alo anh ơi em linh ạ anh rảnh rồi đúng không anh  
+Agent: ừ dạ vâng thế anh giúp em anh đăng nhập vào app tpbank neo anh nhá  
+Customer: rồi vâng ạ  
+Agent: anh vào giúp em cái phần khoản vay ạ chuyển tiền tiền gửi thẻ khoản vay  
+Customer: vâng  
+Agent: gửi tiền lại  
+Customer: đúng rồi khoản vay anh ạ  
+Agent: rồi rồi nó hiện cho anh vay tiêu dùng vpbank gửi tới bạn lời mời vay tiêu dùng anh bấm mở ngay ạ  
+Customer: mở ngay  
+Agent: rồi rồi nó ra hai ô đúng không anh chọn cho em cái ô là đăng ký một trăm phần trăm online đăng ký ngay ạ hạn mức lên tới một trăm triệu ạ đăng ký  
+Customer: rồi rồi ngoài ra thông tin giới thiệu sản phẩm anh đồng ý ạ  
+Agent: rồi anh đóng  
+Customer: mỹ nhé  
+Agent: rồi rồi  
+Customer: xong nó hiện cho anh cái hạn mức được duyệt là một trăm triệu đúng không  
+Agent: gia hạn mùng tám  
+Customer: alo vô đăng ký vay vốn đúng không thông tin  
+Agent: hoàng vinh khoảng vay  
+Customer: có thể được  
+Agent: số tiền tối đa là hai mươi mốt triệu  
+Customer: số tiền đề nghị bây giờ  
+Agent: dạ alo hiện hai mươi mốt triệu thôi hả anh  
+Customer: đúng rồi không thế anh chọn cho em cái ô là  
+Agent: ngõ một trăm tối thiểu là một trăm triệu mười triệu thời gian sáu tháng tối thiểu  
+Customer: mười triệu hả em  
+Agent: sao kỳ vậy nó ra  
+Customer: đây đây nhá thế anh anh chọn cho em cái ô khác đi ạ  
+Agent: cái ô mà mở ngay anh một trăm triệu ấy  
+Customer: nó ngay một trăm triệu đúng hông  
+Agent: rồi mở ngay nhá rồi  
+Customer: nó ra cho anh  
+Agent: trăm triệu  
+Customer: ok rồi giờ anh điền thông tin nó ra giới thiệu sản phẩm anh đồng ý đi ạ  
+Agent: đồng ý ạ  
+Customer: alo chi tiết tầm quan  
+Agent: cái hạn mà em em thấy a đăng ký a điền vô thông tin vô lại chứ giờ điền thông tin nhá số tiền vay đề nghị một trăm triệu anh để nguyên này  
+Customer: thời hạn vay sáu mươi tháng anh xóa đi  
+Agent: mà em em dạ trạch  
+Customer: một trăm năm mươi triệu mà em  
+Agent: rồi là một trăm triệu trước xong  
+Customer: ngon thành công thì em làm cho anh thêm năm mươi triệu nữa anh ạ sau anh ra quầy nhận tiền nhá  
+Agent: à cái loa hả không chuyển khoản vô tài khoản luôn mà một trăm triệu này là chuyển khoản luôn anh ạ còn năm mươi triệu là ngày mai anh ra quầy nhận tiền giúp em nhé  
+Customer: à vâng ạ vâng ạ  
+Agent: bây giờ anh điền giúp em thông tin số tiền vay đề nghị anh để nguyên này thời hạn  
+Customer: vay sáu mười tháng anh xóa đi anh quyết thành ba sáu ạ  
+Agent: sáu tháng ba  
+Customer: alo  
+Agent: không cho  
+Customer: à đúng rồi  
+Agent: dạ là sáu mười bảy đi anh xóa đi anh thành ba sáu ạ  
+Customer: sáu tháng đúng không vâng  
+Agent: rồi rồi  
+Customer: suốt dưới cuối cùng nhá cuối cùng luôn mùa trà nợ từ lương thu nhập việt nam đồng anh để là một trăm triệu giúp em ạ một số tám số không  
+Agent: một trăm triệu anh nhá  
+Customer: phương thức trả nợ định kỳ hàng tháng á vâng  
+Agent: khu nhà anh ở cuối cùng anh xuống cuối cùng luôn đi ạ  
+Customer: thu nhập bao nhiêu em  
+Agent: ngõ một trăm triệu anh ạ  
+Customer: rồi  
+Agent: lãi suất  
+Customer: lãi suất linh hoạt rảnh văn linh hoạt không tham gia anh tích vào không tham gia anh nhá  
+Agent: không tham gia vâng đúng rồi  
+Customer: rồi được rồi  
+Agent: anh xác nhận tranh thủ tục ạ  
+Customer: rồi alo qua trang trang tiếp theo là màn hình thông tin khách hàng nhá rồi anh điền trang web này có họ tên của anh ngày tháng năm sinh ngày cấp căn cước gần nơi cấp nơi cấp thì anh chọn giúp em là cục cảnh sát đấy nhé  
+Agent: rồi  
+Customer: nâng cấp đúng không  
+Agent: nơi cấp là nơi cấp là cục cảnh sát quản lý hành chính về trật tự xã hội ạ  
+Customer: rồi  
+Agent: dạ  
+Customer: ừ  
+Agent: tên gì hả em  
+Customer: thế giới email khách hàng anh thấy anh xem có chưa  
+Agent: mail  
+Customer: ạ  
+Agent: à có địa chỉ phải hông rồi có địa chỉ nhà phải không vâng  
+Customer: rồi địa chỉ thường trú nhé anh có rồi rồi đến địa chỉ thường trú có ba ông anh ạ bình gạch chéo thành  
+Agent: phố quận huyện phương anh chọn giúp em nhắc tỉnh thành phố anh chọn là tỉnh gia lai quận huyện là pleiku phường xã hội phú ạ  
+Customer: ạ  
+Agent: tấn  
+Customer: ừ  
+Agent: ừ  
+Customer: khu à vâng  
+Agent: phường lăm  
+Customer: phường hội phú hòa phú đúng rồi  
+Agent: rồi  
+Customer: cái địa chỉ hiện tại anh tích vào ô là địa chỉ hiện tại trùng với địa chỉ đúng không ạ  
+Agent: số nhà  
+Customer: không em không  
+Agent: cảm ơn anh ạ rồi rồi rồi  
+Customer: vâng đến  
+Agent: tình trạng hôn nhân để cho đơn giản anh chọn là độc thân đi nhé  
+Customer: rồi rồi  
+Agent: thôi thông tin liên hệ một anh huy giúp em mối quan hệ là ờ anh  
+Customer: chị em ạ  
+Agent: nói qua thẻ hả đúng rồi mối quan hệ chọn anh chọn  
+Customer: anh chị em nhé  
+Agent: à để để tên vô đúng không anh đúng rồi tên là nguyễn công ngô minh ạ  
+Customer: rồi  
+Agent: số điện thoại là  
+Customer: không chín ba bốn  
+Agent: dạ  
+Customer: ạ  
+Agent: ạ  
+Customer: không chín ba bốn ạ  
+Agent: rồi  
+Customer: bốn bốn chín ạ  
+Agent: tám không chín tám không  
+Customer: sáu ạ vâng rồi rồi  
+Agent: vâng  
+Customer: vừa liên hệ  
+Agent: hai anh  
+Customer: xê bốn quan hệ là bạn bè ạ  
+Agent: rồi  
+Customer: rồi họ tên là lê thị thanh thảo ạ rồi  
+Agent: số điện thoại là không bảy tám tám  
+Customer: ba sáu chín  
+Agent: bốn sáu chín ạ rồi  
+Customer: rồi  
+Agent: thông tin người giới thiệu đau bắt buộc anh nhập giúp em là ba tám tám năm bốn ạ  
+Customer: ba tám tám năm bốn ạ  
+Agent: năm bốn rồi  
+Customer: xê courtois ba tám tám năm bốn ạ  
+Agent: ạ  
+Customer: vâng  
+Agent: anh tích vào ô vuông trường hợp vpbank đúng cho vay yersin cam kết ạ  
+Customer: nó còn thiếu nào nữa đó anh  
+Agent: anh tích vào ô vuông chưa rồi  
+Customer: rồi  
+Agent: chưa biết được hả anh  
+Customer: nhưng mà nó chưa cho nó chia sáng đèn mà  
+Agent: anh ơi lúc nãy em báo anh là ba năm mươi ba sáu tháng nhở  
+Customer: anh anh  
+Agent: ba mươi sáu  
+Customer: anh muốn vay ba sáu ba năm  
+Agent: tối thiểu  
+Customer: ừ anh đây  
+Agent: vợ anh quay quay ở góc trên cùng bên phải bên trên cùng bên trái mũi tên nhỏ nhỏ anh bấm quay lại giúp em nhé  
+Customer: đối với cái căn cước ấy  
+Agent: một trăm ba sáu bà xã nè  
+Customer: anh sửa thành ba năm giúp em nhé  
+Agent: sao em  
+Customer: rồi  
+Agent: cẩm tiên  
+Customer: rồi rồi anh tiếp tục đi ạ  
+Agent: cái đó không cần thiết  
+Customer: kỳ hạn  
+Agent: kỳ hạn ba năm đó em  
+Customer: định kỳ hàng tháng  
+Agent: mấy cái đó chưa có  
+Customer: dạ không tham gia tiếp tục đi  
+Agent: dạ phải điền khả năng kia đúng không nó mất luôn hả anh  
+Customer: đúng rồi em quay lại làm mất luôn rồi  
+Agent: à con vợ anh nhìn cho em thôi samsung thiếu ở đâu và chưa tiếp tục đợt này nơi cấp chứng minh thư là cục cảnh sát anh điền chưa  
+Customer: à có ạ  
+Agent: à ơi là ngày mười chín tháng mười hai hai không hai hai nơi  
+Customer: nơi cấp là cục cảnh sát anh chọn chưa  
+Agent: cảnh sát quản lý à  
+Customer: qn htv đúng rồi ở bên dưới email khách hàng ạ email khách hàng có chưa anh  
+Agent: vâng thế bên với địa chỉ thường trú nhá có ô là tỉnh thành phố quận huyện phường xá ạ anh xem là có  
+Customer: fly pleiku hội phú chưa  
+Agent: rồi  
+Customer: anh điền rồi đúng không  
+Agent: rồi rồi rồi  
+Customer: được chị  
+Agent: hiện tại tích vào ô địa chỉ hiện tại trùng với địa chỉ thường trú ạ  
+Customer: rồi rồi tình trạng  
+Agent: thôn nhân độc hơn  
+Customer: thế mà nó vẫn chưa tiếp tục được anh  
+Agent: chưa chưa được em em thấy là có chị đang ngồi một bên em kết nối zalo với chị gọi video qua được không  
+Customer: anh vay màn hình xem xem ấy  
+Agent: anh cho em số zalo của chị được không  
+Customer: hỏi ngắn bảo hiểm nhân thọ đó nha  
+Agent: chị ơi  
+Customer: à rồi rồi chào chị  
+Agent: số  
+Customer: ai gọi đó  
+Agent: rồi rồi em thấy rồi  
+Customer: chị ơi chị quay về màn hình đi ạ  
+Agent: rồi rồi

@@ -1,0 +1,152 @@
+Customer: alo ạ ừ anh anh linh ạ em vụng về đưa cho anh nhá bây giờ anh tiện chưa ạ  
+Agent: à rồi rồi tí nữa anh tiện thì anh giữ máy anh đăng nhập cái app vinid giúp em nhé anh đăng nhập vào luôn giúp em ạ đăng nhập luôn à dạ vâng  
+Customer: anh đăng nhập vào luôn ạ alo anh hiện tại anh đang cân nhắc là khoảng bảy mươi sáu mươi hả anh  
+Agent: vâng  
+Customer: anh hôm qua anh cân nhắc về khoản vay sáu mươi hai bảy mươi rồi đây  
+Agent: bẩy mươi luôn đúng không  
+Customer: dạ rồi anh đăng nhập vào vào chưa  
+Agent: alo ai đấy ạ  
+Customer: dạ rồi đúng rồi anh nhìn ở trên cái thanh công cụ giúp em nhá thì nó sẽ có  
+Agent: khoản vay ạ chuyển tiền đi gửi thẻ khoản vay mục thứ tư anh thấy không ạ một khoản vay ạ  
+Customer: rồi rồi  
+Agent: rồi sau đấy là anh ấn vào cái khoản vay giúp em nhé  
+Customer: a sau khi anh ấn vào khoản vay thì nó sẽ có cái mục là mở khoản vay online ở phía dưới anh ấn vào cái khoản vay online ạ  
+Agent: rồi rồi  
+Customer: nhấn mở khoản vay online chưa ạ  
+Agent: rồi rồi sau đấy là anh chọn cái mục thứ tư nhé đăng ký à vay tiêu dùng không tài sản đảm bảo mở ngay  
+Customer: năm  
+Agent: vay tiêu dùng không tài sản đảm bảo mượn đây ạ  
+Customer: ừ đúng rồi  
+Agent: vay tiêu dùng không tài sản đảm bảo nghe  
+Customer: sau khi anh nhấn mở ngay thì nó sẽ hiện lên hai cái luồng đăng ký ạ  
+Agent: nên là đăng ký một trăm phần trăm  
+Customer: à dạ vâng  
+Agent: vâng ạ  
+Customer: alo hiện lên chưa ạ  
+Agent: diễn ra em mượn à  
+Customer: nó sẽ lên đăng ký một trăm phần trăm online đăng ký ngay đúng không anh anh ấn chữ đăng ký ngay nhé  
+Agent: anh nhấn đăng ký ngay ạ sau đấy là nó sẽ hiện lên văn bản giới thiệu sản phẩm anh đồng ý  
+Customer: rồi rồi  
+Agent: khi anh nhấn đồng ý xong thì nó sẽ hiện lên cái số tiền anh nghị đúng không ạ  
+Customer: rồi rồi rồi nó hiện lên là bảy mươi triệu này thời hạn vay thì nó đang điểm mặc định là sáu tháng anh chạm vào số sáu mươi anh sửa thành hai mươi ba tháng giúp em nhé  
+Agent: a anh chạm vào số sáu mươi ở cái đoạn thời hạn vay hai ba  
+Customer: anh sửa lại thành hai ba  
+Agent: a được chưa ạ  
+Customer: à anh sửa chữa  
+Agent: rồi rồi sau đấy anh kéo xuống luôn cái phần thu nhập giúp em nhé  
+Customer: rồi rồi  
+Agent: anh điền luôn là thu nhập là bảy mươi triệu luôn ạ điền đủ số không giúp em nhé  
+Customer: alo  
+Agent: ngô trả nợ tư lương thu nhập anh điền là bẩy mươi triệu ạ  
+Customer: a ba rồi soạn một ngàn nữa  
+Agent: dạ sao ạ hai ba  
+Customer: chọn hai ba  
+Agent: rồi anh anh kéo xuống cái phần là nguồn trả nợ đấy ạ là từ lương thu nhập anh nhìn thu nhập giúp em ạ  
+Customer: rồi thu nhập anh điền là bẩy mươi triệu nhá  
+Agent: a điện tui là bẩy mươi triệu ạ  
+Customer: rồi sau đấy là đến cái phần lãi suất linh hoạt anh chọn là không tham gia  
+Agent: sau đó tiếp tục ạ xác nhận  
+Customer: tiếp tục lãi suất linh hoạt chọn không tham gia gói xác nhận tiếp tục ạ  
+Agent: dạ vâng anh chọn không tham gia  
+Customer: rồi rồi  
+Agent: tiếp tục đi ạ  
+Customer: tiếp tục à dạ vâng anh nhấn tiếp tục ạ sau khi anh  
+Agent: tiếp tục thì nó sẽ trừ bớt cái phần là ờ  
+Customer: quý khách hàng đúng không ạ thông tin  
+Agent: alo sẽ chuyển bước đến phần thông tin khách hàng thì nó sẽ có cái căn cước công dân của anh ấy nơi cấp ngày cấp thì anh chọn nơi cấp là cục cảnh sát quản lý hành chính về trật tự xã hội  
+Customer: ừ sao em  
+Agent: nơi cấp ý ạ  
+Customer: năm tám đuôi cấp anh chọn là cục cảnh sát quản lý hành chính về trật tự xã hội  
+Agent: alo chọn được chưa ạ  
+Customer: ừ  
+Agent: có cái nơi cấp ý ạ ấn mộc tròn sau đấy là anh kéo xuống cái mục bắt đầu chữ cờ với cục cảnh sát quản lý hành chính về trật tự xã hội  
+Customer: alo  
+Agent: quản lý hành chính về trật tự xã hội viết tắt anh nhá tbxh  
+Customer: rồi rồi rồi  
+Agent: sau đấy địa chỉ email của anh có sẵn nữa rồi  
+Customer: địa chỉ email có sẵn rồi đến cái phần địa chỉ thường trú có ba  
+Agent: cuộc sống là tỉnh thành phố quận huyện vâng xã anh chọn đủ ba mục đấy nhé tỉnh thành phố anh chọn là hà nam  
+Customer: quận huyện thì anh chọn là duy tiên phường xã  
+Agent: chị chọn là hoàng đức  
+Customer: alo  
+Agent: rồi rồi  
+Customer: địa chỉ hiện tại anh chọn vào cái ô là trùng với địa chỉ thường trú luôn nhé  
+Agent: alo đến cái phần làm  
+Customer: tình trạng hôn nhân anh độc thân giúp em  
+Agent: a tình trạng hôn nhân để độc thân ạ  
+Customer: rồi thông tin và liên hệ thì anh điện cho em tên và số điện thoại hay là bất kỳ góp anh chọn hoàn về rồi  
+Agent: alo  
+Customer: anh có cần em đọc thông tin người tham chiếu cũ không ạ số điện thoại là  
+Agent: ờ anh anh chờ em xíu nha để em đọc  
+Customer: điện thoại người tham chiếu ạ alo  
+Agent: alo trước anh đều nhập mũi tên người tham chiếu number one thôi ạ dạ  
+Customer: ờ trước là em thấy anh nhịp tim tham chiếu là anh để mũi tên oanh  
+Agent: ừ anh anh có tham chiếu có thông tin người tham chiếu nào khác không  
+Customer: số số của ai cũng được anh để bạn bè là được ạ thông tin tham chiếu  
+Agent: số ai cũng được bây giờ  
+Customer: gì ấy nhỉ  
+Agent: dạ vâng đúng rồi ai cũng được số nào cũng được ạ  
+Customer: bạn bè là được  
+Agent: vâng em đây em có thấy thông tin người tham chiếu đây là văn quân đây ạ  
+Customer: rồi rồi rồi vũ quân anh chỉ cần nhập vũ quân giúp em muốn anh chọn bạn bè nhá  
+Agent: của anh rồi ấy nhỉ  
+Customer: a mua này anh chọn bạn bè  
+Agent: a số điện thoại đúng không rồi  
+Customer: thoại em đọc nha không ba năm tám  
+Agent: rồi một  
+Customer: hai không tám  
+Agent: rồi tám chín  
+Customer: alo ạ  
+Agent: rồi anh  
+Customer: mà hình như  
+Agent: số này không gọi điện thẩm định hay gì đâu anh ạ không phải lo ạ vâng  
+Customer: vâng  
+Agent: rồi đến  
+Customer: anh có thông tin người tham chiếu hai cơ anh chờ em xíu  
+Agent: số của ai cũng được anh có số của ai luôn không nhập luôn giúp em luôn ạ vâng vâng vâng  
+Customer: dù bố cháu về giúp em nhá  
+Agent: alo  
+Customer: alo  
+Agent: a anh điền được chưa ạ  
+Customer: ừ  
+Agent: em em thấy có có người là văn sang ấy anh điện lực luôn hả  
+Customer: anh đang đọc hộ em cái em đọc số luôn nhé  
+Agent: vâng anh đọc em số không chín bảy một  
+Customer: không chín bảy một  
+Agent: tám năm tám một  
+Customer: dạ  
+Agent: một sáu  
+Customer: atm để văn sang thôi để anh đem  
+Agent: nguyễn văn sang đâu biết cách ra giúp em được không cần vốn  
+Customer: mua cái này anh chọn mặt về chưa  
+Agent: rồi  
+Customer: thế giới  
+Agent: anh nhập giúp em là hai sáu không bốn ba nhé  
+Customer: hai sáu không bốn ba đúng rồi cả hai dòng nhé  
+Agent: facebook hai sáu không bốn ba  
+Customer: vâng  
+Agent: rồi dưới nữa à đúng rồi siêu cute cũng là hai sáu không bốn ba  
+Customer: a được chưa ạ rồi rồi sau đấy anh tức là trường hợp đồng ý anh đồng ý cho vay xong ấn tiếp tục ạ  
+Agent: anh nhấn tiếp tục được chưa rồi  
+Customer: rồi sau khi anh ấn tiếp tục thì nó sẽ chuyển bước đến phần bảo hiểm khoản vay thì cái này là người thụ hưởng chính là anh luôn nên anh sẽ không điền thêm thông tin người thụ hưởng thứ hai đâu anh nhớ anh chỉ có tích cam kết với mua bảo hiểm xong ấn tiếp tục đấy ạ  
+Agent: thế thì cái bảo hiểm khoản vay của anh ý thì như em có gửi cho anh cái bảng tính rồi thì bảo hiểm của anh của anh là một chấm sáu phần trăm trên một năm thì  
+Customer: phí bảo hiểm khoản vay của anh trong vòng hai mươi ba tháng thì sẽ là hai triệu một trăm bốn mươi sáu nghìn đi vay  
+Agent: một triệu tư và cái này thì nó sẽ trừ một lần duy nhất khi mà anh nhận tại ngân  
+Customer: vâng suốt quá trình anh vay chẳng may mà anh có ốm đau bệnh tật anh có sức khỏe anh hiểu rồi  
+Agent: vâng anh anh tích ở phần cam kết giúp em nhé  
+Customer: xong ấn tiếp tục ạ khi mà anh nhấn tiếp tục thì nó sẽ chuyển bước ghé phần là xác nhận thông tin khoản vay đúng không ạ thành công rồi anh  
+Agent: thành công rồi ạ em chưa thấy hồ sơ lên  
+Customer: anh ấn xác nhận chưa  
+Agent: em xác nhận báo thành công rồi  
+Customer: xác nhận đăng ký thành công rồi ạ sao  
+Agent: thấy chưa thấy hồ sơ lên nó hiện lên thành công rồi anh chụp hình gửi cho em được không  
+Customer: ừ anh nghe  
+Agent: a có cần phải ấn gửi kết quả không không không cần đâu ạ em gửi  
+Customer: rồi nhá anh nhá  
+Agent: ừ  
+Customer: rồi có kết quả thì em sẽ báo nhé  
+Agent: đấy đấy  
+Customer: alo à alo anh nhận  
+Agent: chưa  
+Customer: dạ em thấy anh đăng ký thành công rồi nhưng mà vẫn chưa thấy hồ sơ của anh trên hệ thống anh chờ em xíu có gì thì em sẽ gọi điện cho anh nhá  
+Agent: alo

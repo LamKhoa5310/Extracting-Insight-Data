@@ -1,0 +1,86 @@
+Customer: alo alo nghe được chưa  
+Agent: anh nghe thấy rồi chị ạ  
+Agent: em đăng nhập vào agribank giúp chị  
+Customer: ừ chị ơi  
+Agent: vào khoản vay ạ đúng vào khoản vay  
+Customer: vay trên app này em vừa có xem thử như lãi suất nó cao hơn hả chị  
+Agent: nó vẫn như thế chứ vẫn như khoản kia gì em ơi  
+Agent: à đấy là em nhìn đấy là cái khoản đó là lãi dư nợ giảm dần đấy  
+Agent: và lãi hay tính hà ví dụ em tất toán trước hạn thì lãi nó sẽ cao như vậy vậy là em trả đủ trong ba sáu tháng thì lãi nó thấp mà không mười chín chín phần trăm à  
+Agent: vâng em thấy là ngày hai mốt phường hai mốt phần trăm là lãi suất giảm dần  
+Agent: vâng lãi khẳng trung bình tháng cho mình năm ấn vào  
+Agent: mượn ngay à hay chị hay là mở khoản vay online em bấm vào  
+Customer: ngay đi  
+Agent: rồi nói  
+Agent: xi một cái là hạn mức vay tối đa bảy  
+Agent: tư triệu với cả một cái hạn mức tối đa lên đến một trăm triệu thì em muốn vay có hai mươi triệu thôi đúng không vâng đăng ký một trăm phần trăm online bấm đăng ký  
+Agent: một trăm phần trăm online  
+Agent: đồng ý nè  
+Agent: đây là thông tin khoản vay  
+Agent: thiên vị nhà số tiền đúng không ạ  
+Agent: mình đang là thời gian phê duyệt từ ba sáu đến sáu mươi tháng lãi suất hai mốt phần chênh lệch  
+Agent: vâng để lãi dư nợ giảm dần em xóa số tiền em điền số tiền mà em muốn vay bao nhiêu và hóa thời hạn  
+Agent: ngày ba sáu tháng à sáu tháng ba sáu tháng  
+Agent: phương án sử dụng bốn bốn sự có một triệu là cái gì chị  
+Agent: khai báo vốn tự có của mình ý và trong tài khoản vay trần lận  
+Agent: thì hàng tháng thôi lợi từ từ lương lương em điền thu nhập của em nè  
+Agent: ngày bao nhiêu tiền một tháng em điền vào  
+Agent: countdown cái tháng cao nhất đi  
+Agent: lãi suất giải ngân linh hoạt em bấm vào không tham gia  
+Customer: ừ  
+Agent: tiếp tục hả chị đúng rồi  
+Customer: ừ comment đây thì nó sẽ có là địa chỉ hiện tại và địa chỉ thường trú với cả căn cước thông tin nơi cấp thì em chọn nơi cấp căn cứ thông tin là cục cảnh sát à  
+Agent: số của em đang chứng minh thư là em  
+Agent: trần tính đi  
+Agent: vâng  
+Agent: chứng minh thư của em là tuyên quang  
+Agent: vâng  
+Agent: địa chỉ hiện tại em sợ là hà  
+Agent: thanh xuân  
+Agent: không ạ phường hoàng văn thái đúng không không  
+Agent: à em về rồi à phải theo như vậy theo cái đấy đi  
+Agent: cái này  
+Agent: thế thì nó hiện sẵn rồi mà nó hiện  
+Agent: nhưng mà vẫn phải chọn tỉnh quận xã phương  
+Agent: à  
+Agent: ạ  
+Agent: ạ  
+Agent: ạ  
+Agent: ừ tình trạng hôn nhân độc thân đúng không  
+Agent: xê một người liên hệ  
+Agent: ngày liên hệ một thì em chọn ai cũng được em nhớ số ai đấy  
+Agent: ạ  
+Agent: ạ  
+Agent: mã người giới thiệu ạ em điền giúp chị mã là hai năm chín một bảy  
+Agent: năm chín một bảy  
+Agent: à siêu thị hoài luôn  
+Agent: quốc bên dưới cũng hai năm chín một bảy  
+Agent: tick chọn vào cam kết tick chọn vào  
+Agent: hợp đồng ý vâng tích  
+Agent: cái ô vuông đấy  
+Agent: mà kích rồi mà vẫn không có chỗ tiếp tục nhở chị nhở  
+Agent: à chưa có chữ tiếp tục thì em thử xem về liên hệ một ngày liên hệ hai em chọn mối quan hệ chưa  
+Agent: vâng  
+Agent: nghe liên hệ một ngày liên hệ hai em điền đầy đủ thông tin họ tên số điện thoại mối quan hệ bạn bè anh chị em cũng được  
+Agent: ạ rồi chị ạ tiếp tục rồi  
+Agent: rồi sau đó tick chọn và mua bảo hiểm  
+Agent: vâng vâng  
+Agent: bảo hiểm à  
+Agent: buộc phải mua hả chị đúng rồi  
+Agent: cái này là smartphone  
+Agent: dạ  
+Agent: rồi nó hiện ra  
+Agent: anh sơn vay tài sản không đảm bảo với năm phần trăm ba sáu tháng  
+Agent: số điện thoại  
+Agent: tôi đã đọc hiểu rõ ràng xác nhận ạ  
+  
+Agent: vâng vâng  
+Agent: được chị ạ  
+Agent: thành công chưa  
+Agent: thành công rồi ạ  
+  
+Agent: xong rồi chờ phê duyệt hả chị  
+Agent: đúng rồi đợi bên chị phê duyệt khoảng tầm mười phút sau đó chị sẽ gọi lại hướng dẫn cho em xác nhận giải ngân nha  
+Agent: vâng vâng  
+Agent: ạ  
+Agent: ạ

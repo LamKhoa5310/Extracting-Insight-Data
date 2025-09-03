@@ -1,0 +1,41 @@
+Customer: alo ạ  
+Agent: alo em chào chị ạ chị ơi em là hường bên ngân hàng vpbank ngân hàng việt nam thịnh vượng ấy chị  
+Customer: vâng chị cho em hỏi số điện thoại của anh báo đúng không chị đúng rồi  
+Agent: à vâng chị ơi em bảo là em ở em ở chỗ bản hợp ý hiện tại vâng bạn ấy có yêu cầu là trình cho chính cho anh bảo cái bộ hồ sơ thêm khoản vay một trăm triệu nữa ạ rồi rồi vâng  
+Customer: chị chờ em một chút nhá chị là có quan hệ như nào vậy anh ạ  
+Agent: ờ ok đây để mình đưa số chưa ấy cho cho cho anh nhá  
+Customer: cô cô nghe  
+Agent: alo  
+Customer: alo ạ em chào chị  
+Agent: em ở bên ngân hàng agribank đấy ạ ở chỗ bản hợp ý thì có hỗ trợ anh báo để trình lấy thêm cái khoản vay một trăm triệu nữa chị ạ  
+Customer: vâng chị ơi bây giờ em sẽ xác nhận một số cái thông tin thông tin thì là em đã trình thì là trả theo  
+Agent: chị là vợ anh hả chị ờ tớ là vợ  
+Customer: hiện tại là bây giờ chỉ dùng ạ hay là anh dùng điện thoại này của tớ dùng khi bên em chuyển hồ sơ xong thì chắc là ví dụ như trong ngày mai trong hôm nay là hồ sơ được duyệt thì lúc nào hồ sơ được duyệt thì em sẽ báo để bên mình sẽ qua  
+Agent: trực tiếp qua phòng giao dịch của bên em đấy ạ để hồ sơ  
+Customer: giải ngân chị nhé vâng  
+Agent: có gì cứ vòng vòng xoay rơi vào cái số máy này của tớ nhá vâng sau giao dịch thì mình muốn qua phòng giao dịch nào chị ờ vĩnh yên  
+Customer: vĩnh yên đúng không ạ  
+Agent: máy giúp em nhá bên em sẽ gửi cho về điện thoại của mình cái mã xác nhận về tin nhắn điện thoại để xác nhận đồng ý cho bên em chuyển khoản vay đấy ạ  
+Customer: vâng chị giữ máy giúp em một triệu  
+Agent: cứ giữ máy đúng hông dạ vâng vâng  
+Customer: xong rồi người ta gửi mã xác nhận  
+Agent: à đúng rồi  
+Customer: zalo là số zalo là chị dùng mà em thấy zalo em dùng kết bạn với số điện thoại này  
+Agent: phải chị  
+Customer: đúng rồi  
+Agent: kết bạn chưa thấy tin nhắn cho chị  
+Customer: à thế bạn ấy thế thì tớ vì mở ra xem  
+Agent: chị thấy có tin nhắn về điện thoại của chị có thông tin nhắn của vpbank bên em luôn đấy chị ạ  
+Customer: tin nhắn ở bên agribank có về tin nhắn có không chị đọc cho em cái mã xác nhận được với chị nhá hiện tại  
+Agent: trong tài khoản của mình thì chỉ có đang có trong tài khoản là năm nghìn năm trăm ba mươi hai đồng thôi nên là không ảnh hưởng viễn tài khoản của chị đâu chị yên tâm nhé  
+Customer: à bốn một sáu sáu ba tám chị ơi  
+Agent: vâng  
+Customer: bốn một sáu sáu ba tám năm  
+Agent: có hồ sơ luôn không ạ  
+Customer: à chị phòng giao dịch ạ vâng  
+Agent: vâng ạ đây bây giờ em chuyển hồ sơ lên luôn đây thì lúc trong chiều nay lúc nào hồ sơ được duyệt em sẽ nhắn luôn chị nhá  
+Customer: thế nếu mà ấy thì  
+Agent: thì tại vì cô chú vội ý chị ạ nên là rơi vào tầm độ sớm thì tầm độ hai hai giờ ấy  
+Customer: thì bây giờ em đẩy luôn chị nhá tại vì ok ạ hệ thống tự động ấy thì em làm nhanh nhất  
+Agent: thế là xong xong rồi đúng không chị vâng vâng vâng ok ok ạ vâng vâng  
+Customer: rồi

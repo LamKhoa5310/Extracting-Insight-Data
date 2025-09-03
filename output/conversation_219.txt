@@ -1,0 +1,16 @@
+Customer: khánh ơi em hoài đây  
+Agent: à à bây giờ  
+Agent: à em tư vấn khoản vay cho anh cái này hôm trước em tư vấn hết rồi thì chỉ và đăng ký nữa thôi  
+Agent: là bây giờ lát em ghé bên bên sa đéc anh vô ngân hàng agribank  
+Agent: à đây em nói đi sao ri banh  
+Agent: yes đúng không anh cứ ra chi nhánh anh gọi cho em à  
+Customer: ừ cái app agribank của anh ấy là anh đã ở trên  
+Customer: điện thoại chưa  
+Agent: rồi có trên điện thoại rồi đúng không thế anh có đang anh xác nhận ở trên đấy thì ra ra nó sẽ nhanh hơn  
+Agent: bây giờ anh ra tới đâu nữa vậy  
+Customer: anh ra tới ngân hàng rồi anh bây giờ anh đang đi đi cũng gần gần tới chắc khoảng nửa tiếng nữa anh tới rồi có gì  
+Customer: anh điện cho em nha anh điện di động ha ok ok ok rồi rồi rồi agribank  
+Agent: trang web đúng không anh rồi  
+Agent: vâng vâng  
+Agent: vâng ok  
+Customer: ừ

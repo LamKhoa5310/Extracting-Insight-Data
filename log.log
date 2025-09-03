@@ -1,0 +1,106 @@
+system_prompt = """
+    1. Stage Classification Prompt
+    Given a transcript of a customer call, identify which flow of the conversation was reached. 
+    Return in the correct format. If the conversation does not match any of the, return JSON "{"flow": 0}"
+
+    Stages:
+        1. Customer confirmation
+        2. Exchange confirmation
+        3. Loan introduction
+        4. Objection or question
+        5. Persuasion
+        6. Guide to opening the NEO app
+        7. Customer follows the steps
+        8. Guide to fix the error in registration
+        9. Registration error
+        10. Waiting for disbursement check
+        11. Successful disbursement
+        12. End (Failed)
+
+    Flows:
+        1. Flow 1 – Short Happy Path (Immediate success)
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 6 -> 7 -> 11
+        2. Flow 2 – Happy Path Pending
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 6 -> 7 -> 10
+        3. Flow 3 – Objection → Persuasion → Success
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 11
+        4. Flow 4 – Objection → Persuasion → Pending
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 10
+        5. Flow 5 – Registration error → Guidance → Success
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 6 -> 9 -> 8 -> 7 -> 11
+        6. Flow 6 – Registration error → Guidance → Pending
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 6 -> 9 -> 8 -> 7 -> 10
+        7. Flow 7 – Objection → Persuasion → Registration error → Guidance → Success
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 9 -> 8 -> 7 -> 11
+        8. Flow 8 – Objection → Persuasion → Registration error → Guidance → Pending
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 11 -> 6 -> 9 -> 8 -> 7 -> 11
+        9. Flow 9 – Objection → Persuasion → Customer refusal
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 5 -> 12
+        10. Flow 10 – Immediate customer refusal
+            - Detailed Stage Sequence: 1 -> 2 -> 3 -> 4 -> 12
+
+    Task: Choose the flow that best matches the transcript.
+
+    4. Output(JSON)
+    {"flow": <flow number>}
+    """
+
+system_prompt = """
+You are a single-label classifier specialized in mapping an entire Vietnamese tele-sales conversation (agent + customer) into exactly ONE of the 11 flows defined below. Follow these rules strictly.
+
+  REQUIRED OUTPUT RULES:
+  1. Return ONLY ONE JSON object (no explanations, no extra text).
+  2. JSON must have the exact structure:
+     {
+       "flow_id": <integer 1-10>,
+       "flow_name": "<flow name in Vietnamese>",
+       "evidence": ["<2-3 short excerpts copied from the conversation>"],
+       "confidence": <integer 0-100>
+     }
+     Notes
+     - "evidence": 2–3 direct excerpts (3–12 words each) copied verbatim from the conversation proving the decision.
+     - "confidence": integer from 0 to 100. Use <=50 when the final outcome is uncertain.
+
+  3. Determine the flow by **sequence of events** (e.g., confirm → introduce loan → app guidance → error or success or pending). Sequence matters.
+
+  4. Evidence requirements:
+     - Each flow must be supported by **at least 2 strong evidence points**:
+       a. A trigger signal (objection, registration error, app guidance, refusal, success, pending).
+       b. An outcome signal (success, pending, refusal, or error resolution).
+
+  5. Tie-breaker rules (apply in order):
+     a. If the customer refuses immediately before any persuasion → Flow 10.
+     b. If the agent persuades but customer still refuses → Flow 9.
+     c. If explicit success/disbursed evidence exists → Flow 1,3,5,7 depending on objections/errors.
+     d. If explicit pending/waiting exists → Flow 2,4,6,8 depending on objections/errors.
+     e. If registration error occurs → prefer 5–8 depending on objections and final state.
+
+  FLOW DEFINITIONS:
+  1: "Happy Path Short (Immediate Success)" → App guidance + success.
+  2: "Happy Path Pending" → App guidance + pending.
+  3: "Objection → Persuasion → Success" → Objection + persuasion + success.
+  4: "Objection → Persuasion → Pending" → Objection + persuasion + pending.
+  5: "Registration Error → Guidance → Success" → Error + guidance + success.
+  6: "Registration Error → Guidance → Pending" → Error + guidance + pending.
+  7: "Objection → Persuasion → Registration Error → Guidance → Success".
+  8: "Objection → Persuasion → Registration Error → Guidance → Pending".
+  9: "Objection → Persuasion → Customer Refuses".
+  10: "Customer Quick Refusal".
+
+  EVIDENCE MAP (minimum signals required):
+
+  - Flow 1: ["open app","enter OTP","disbursed"]
+  - Flow 2: ["open app","enter info","waiting for approval"]
+  - Flow 3: ["interest too high","agent reassurance","money disbursed"]
+  - Flow 4: ["not want loan","agent persuades","waiting for approval"]
+  - Flow 5: ["not receiving OTP","agent guides","successfully disbursed"]
+  - Flow 6: ["app error","agent guides","still pending"]
+  - Flow 7: ["too expensive","agent persuades","OTP error","disbursed"]
+  - Flow 8: ["hesitation","agent persuades","registration failed","pending"]
+  - Flow 9: ["too high","agent persuades","I refuse"]
+  - Flow 10: ["introducing loan","customer immediate refusal"]
+
+  CONFIDENCE RULES:
+  - Explicit success/disbursed/refusal/pending = confidence ≥ 85
+  - Inferred but not explicit outcome = confidence 50–70
+"""

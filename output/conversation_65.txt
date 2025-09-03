@@ -1,0 +1,83 @@
+Customer: alo alo  
+Agent: dạ vâng em chào anh phong ạ anh ơi em là huế liên hệ ngân hàng vpbank á thì hiện tại anh đăng nhập lại giúp em vô trong app của vp em hỗ trợ mình đăng ký khoản vay đó ờ  
+Customer: vâng ạ  
+Customer: ừ được rồi đấy em  
+Agent: à anh vào được bên trong trưa rồi  
+Customer: rồi ạ anh nhắn giúp em vào cái từ là khoản vay nhá chuyển tiền tiền gửi thẻ khoản vay  
+Agent: ừ ok em đi rồi rồi anh kéo xuống cuối cùng nhé ấn vào là mở khoản vay online ạ vâng vâng vâng  
+Customer: à vâng đúng rồi ạ  
+Agent: rồi rồi ờ tìm giúp em  
+Customer: cái mục số bốn là vay tiêu dùng không tài sản đảm bảo anh ấn giúp em mở ngay  
+Agent: ừ được rồi em ơi  
+Customer: ờ hiện ra cái phần thứ nhất là một trăm phần trăm online là năm tám triệu thì anh ấn vào cái thứ nhất một trăm phần trăm online đăng ký nhanh  
+Agent: ừ rồi em ơi  
+Customer: diễn ra phần thông tin đấy thì anh ấn vào cái thu đồng ý ở góc phải giúp em ạ  
+Agent: đúng rồi  
+Customer: anh thấy cái phần thông tin khoản vay cho số tiền vay năm tám triệu  
+Agent: có anh trí rồi rồi ạ  
+Customer: dưới thời hạn vay thì đang để mặc định là sáu mươi anh nhấp tay với vợ anh điền giúp em số là ba sáu ba sáu  
+Agent: được rồi em nhớ rồi  
+Customer: ờ anh kéo xuống gần cuối sẽ có cái phần là lãi suất giải ngân linh hoạt ý anh ấn giúp em mỗi tivi phải chọn giúp em là không tham gia  
+Agent: rồi kéo xuống cuối cùng có cái phần là thu nhập việt nam đồng với anh điền giúp em là hai trăm triệu  
+Customer: hai ba tám số không  
+Agent: được rồi em ơi rồi sao anh  
+Customer: rồi tiếp tục ạ ờ sao được cái phần thông tin khách hàng chưa ạ anh xem  
+Agent: rồi ạ ờ cái phần là nơi cấp giấy tờ tùy thân ở dưới ngày cấp ý thì anh chọn giúp em là tỉnh thành phố nhé  
+Customer: đang ở trên hệ thống bên em là chứng minh thư nên sẽ chọn theo tỉnh thành phố  
+Agent: nơi cấp nơi cấp giấy tờ tùy thân anh thích  
+Customer: em em phải chọn là thái nguyên  
+Agent: vâng ạ  
+Customer: ạ  
+Agent: rồi em ơi  
+Customer: ờ về cái phần địa chỉ email anh xem giúp em là có phần email cá nhân của mình trước chưa có thì anh điện lại giúp em ạ  
+Agent: vâng đến cái phần thông tin địa chỉ thường trú thì đang để mặc định theo căn cước của anh ấy đang có sẵn rồi thì anh chọn lại giúp em về tỉnh thành phố quận huyện vào phần xã nhưng mình sẽ  
+Customer: và tỉnh thái nguyên thành phố thái nguyên và phường phường quang trung anh chọn lại  
+Agent: hai ba một đấy ạ  
+Customer: ạ rồi em ơi  
+Agent: dạ rồi địa chỉ hiện tại thì anh thích giúp em là trùng với địa chỉ thường trú tích vào cái ô nhỏ nhỏ đi ạ  
+Customer: vâng  
+Agent: ừ đợi anh tí  
+Customer: vâng  
+Agent: tình trạng ngô năm thì anh thích giúp em là độc thân á ok được rồi  
+Customer: ờ ở đây có thông tin của hai người liên hệ bất kỳ thì anh điền giúp em họ tên với cả số của hai ở bất kỳ họ tên  
+Agent: cô viết không dấu nhé mối quan hệ thì chọn mối quan hệ nào cũng được trừ vợ vợ chồng ra là được  
+Customer: ạ  
+Agent: ạ  
+Customer: ạ  
+Agent: ạ  
+Customer: kể cả hai người hả em vâng đúng rồi ạ  
+Agent: anh điền giúp em hai người  
+Customer: ạ  
+Agent: ạ  
+Customer: ạ  
+Agent: xê không dấu đúng không vâng ạ fpt không dấu có hai ký tự  
+Customer: được ví dụ như anh là anh tách tên của người ta này hoặc là ghi là  
+Agent: quảng ninh thì anh ghi chữ quan cát linh  
+Customer: ok  
+Agent: ạ  
+Customer: ạ  
+Agent: được rồi đấy  
+Customer: ở cái phần là người giới thiệu có dòng đa bắt buộc anh điền giúp em số là ba tám sáu bốn năm  
+Agent: ờ cái cái cái biên vào cái code cái xe cod gì hay là cái cái cái dòng mà có thừa là mở ra password ý yên tâm  
+Customer: kia là phải bắt buộc vâng đúng rồi ạ em đọc cho anh cái à ba tám sáu bốn năm  
+Agent: ba tám sáu bốn lăm đúng không dạ đúng rồi ạ ừ rồi xong anh tích vào ô là trường hợp đồng ví của agribank ở dưới ruột  
+Customer: rồi rồi anh biết rồi  
+Agent: trực tiếp tục xanh đậm chưa ạ rồi rồi anh nhấn tiếp tục ạ  
+Customer: sang cái trang kế tiếp thì anh kéo xuống tức giúp em là ô cam kết của bên mua bảo hiểm ấn tiếp tục ạ  
+Agent: tức là  
+Customer: số này cái phí bảo hiểm là ý là là là hơn hai triệu này là trong vòng ba sáu tháng thôi đúng không  
+Agent: nó sẽ nó sẽ tính và trong vòng thời gian vay số tiền vay là năm tám triệu thời gian vay ba sáu tháng thì hiện tại anh đang hiện là hai triệu bảy trăm tám tư nghìn đúng không ạ ừ đúng rồi vâng ngoài ra thì khi mà giải ngân được duyệt năm tám triệu thì sẽ có một cái gói bảo hiểm sức khỏe năm đầu với cả người đi vay sẽ là một triệu tư thì sau khi mà anh nhận giải ngân về hệ thống bên em trừ trước là hai triệu bảy trăm tám tư nghìn  
+Customer: tại vì trong tài khoản là năm năm triệu hai trăm mười sáu nghìn sau đó thì mình thanh toán giúp em là một triệu tư cho phía bên công ty bảo hiểm thì thực nhận sau cùng của mình sau khi rảnh đó là năm mươi ba triệu tám trăm mười sáu nghìn anh ạ  
+Agent: vâng vâng  
+Customer: chỉ một lần thôi hay là phát hàng tháng thì bác sĩ bác sĩ không  
+Agent: đây là khoản vay này thì mình chỉ duy nhất trong cái quá trình anh vay lần đầu tiên thôi còn hàng tháng thì đến ngày anh lấy tiền ở trong tài khoản để bên ngân hàng trích một phần dư nợ vay thôi anh ạ thì phí bảo hiểm của mình sẽ là bốn triệu một trăm tám tư nghìn trước duy nhất là máy thôi chứ không phải là phát sinh  
+Customer: một tháng hoặc là phát sinh từ năm à  
+Agent: vâng vâng còn cái phần này thì anh sẽ không cần phải điền thông tin gì cả anh chỉ tích cho em là ô cam kết của bên mua bảo hiểm xong ấn tiếp tục  
+Customer: ok  
+Agent: cái phần thông tin sau thì anh tích giúp em bảo là anh kiểm tra lại giúp em xem là cái số tiền cái thời hạn vay anh sửa lại là ba sáu tháng thôi nhé  
+Customer: đúng rồi chính xác rồi thì anh tích vào ô là tôi đã hiểu và xác nhận  
+Agent: sau đó anh nhập giúp em mã pin bốn số của anh vào otp ngân hàng gửi về thì sẽ hoàn tất cả đăng ký hồ sơ vay thành công  
+Customer: dạ thông báo cái hợp đồng nó sẽ  
+Agent: vào cái phần là gửi kết quả thì anh không cần đâu anh cứ thoát ra giúp em một chút thì em thấy hồ sơ trên hệ thống chờ một chút để bên em xử lý hồ sơ khoảng tầm năm phút nữa em gọi lại để báo lại với anh nhá  
+Customer: vâng vâng thế em cảm ơn anh em chào anh  
+Agent: ạ

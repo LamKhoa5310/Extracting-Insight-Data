@@ -1,0 +1,30 @@
+Customer: alo  
+Agent: alo anh ơi em gọi cho anh từ bên agribank ý  
+Agent: vâng bên em có cấp cho anh cái khoản vay này anh có nhu cầu vay á  
+Customer: đường bao tiền em à  
+Agent: trăm triệu anh ạ  
+Customer: ừ vâng trước khi nào đâu  
+Agent: em xin phép được tư vấn cho anh nhá được không ạ  
+Agent: tư vấn thế tức là cái khoản vay này của anh thứ nhất là anh đang có khoản vay bên em rồi và bên em có dựa trên cái hồ sơ cũ đấy để hỗ trợ anh duyệt cái khoản vay này nhé  
+Customer: ừ vâng cái khoản vay này của anh hiện tại thì em có kiểm tra là anh có một cái khoản thế chấp tám trăm sáu mươi triệu này cộng với khoản vay là chín ba triệu đúng không anh  
+Agent: vâng thì đợt này anh đang được hỗ trợ vay cái khoản vay một trăm triệu vòng cái khoản vay chín ba triệu cũ của anh ấy ừ  
+Agent: vâng vậy thì không biết là anh  
+Agent: có nhu cầu vay không bên em hỗ trợ anh cái hồ sơ để anh bây giờ anh anh hỏi em bây giờ nếu mà vay có ảnh hưởng risotto đó không chín ba  
+Agent: triệu ấy em ví dụ như trong quá trình vay hai khoản tính chấp ấy mà anh có nhu cầu lấy giấy tờ xe ra thì hoàn toàn  
+Agent: nói cho anh nhá không có mất gì cả anh ạ giấy tờ xe đấy rồi nhưng mà vay  
+Agent: đường cách mạng xe hay không không ảnh hưởng gì đâu anh cái xe của anh thế chấp thì anh cứ tại vì là cái tài sản thế chấp định giá số tiền vay mà anh còn đây là vay tín chấp tức là vay trên cái uy tín lịch sử trả nợ của anh ấy ạ  
+Customer: dạ vâng chị ơi  
+Customer: hỏi trước hỏi lúc mà anh xong trả xong chưa em lấy tờ giấy tờ ra được đúng rồi ảnh hưởng lãi sao anh không làm được đâu ảnh hưởng của anh hiểu mà em hiểu mà vâng đấy thì đợt này không biết là anh có nhu cầu vay không thì em làm hồ sơ cho anh rảnh hơn thì nó cũng nhanh thôi ạ em sẽ gửi hồ sơ lên hệ thống nếu mà được duyệt thì anh ra quán kiến giải ngân tốt  
+Customer: ừ cái cái cái xem là vì vay lãi suất bao nhiêu em lãi suất  
+Agent: đợt này của anh nếu mà em so sánh với các khoản vay chín ba triệu thì nó có rẻ hơn anh nhá rẻ hơn bốn phần trăm tức là cái khoản cũ của anh là hai bẩy phần trăm thì khoản này có hai ba phần trăm thôi anh ạ à vay trong ba năm ba năm chưa anh ba sáu tháng những khoản cũ mà  
+Customer: cái gì mà sáng mai điện lại  
+Agent: cho anh được không xem được  
+Agent: tức là cái này nếu mà anh đồng ý thì em sẽ lên hồ sơ cho anh nè nên hồ sơ  
+Agent: nếu mà được duyệt  
+Customer: cái gì sáng mai xem thế nào sáng mai điện lại cho anh nhá  
+Customer: vâng sáng mai  
+Customer: sửa khoảng  
+Customer: tháng chín giờ  
+Customer: vâng ok  
+Customer: ừ  
+Customer: alo

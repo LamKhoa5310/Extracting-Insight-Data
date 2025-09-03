@@ -1,0 +1,48 @@
+Customer: alo cái đây  
+Agent: dạ dạ thì anh ơi anh có bản không đang đang lên hồ sơ bị cắt ngang lại phải làm lại từ đầu ấy đồ lên đâu  
+Agent: rồi rồi dạ rồi thì em nhắc lại cái khoản vay cho mình nhá tức là khoản vay của mình là một trăm triệu thời gian góp của mình là ba mươi năm tháng đấy và tiền góp hàng tháng của mình chỉ khoảng một trăm sẽ là bốn triệu ba trăm tám mươi nghìn bao gồm cả gốc cả lãi thì em có nhắn cho mình đầy đủ rồi nhé  
+Customer: dạ rồi hiện tại anh đọc giùm em cái thông tin của mình ạ à tôi trần quang vinh nè  
+Agent: xác nhận giải ngân khoản vay này đốc đọc giúp em hiện tại mình đang có cuộc gọi ghi âm á khách hàng phải xác nhận giải ngân thì bên em mới giải ngân được nè  
+Customer: cho dầu mỡ update mà  
+Agent: vâng tức là mình vào app rồi nhưng mà trong email anh đang nói chuyện đó sẽ có cuộc gọi ghi âm nó phải xác nhận có sự đồng ý của khách hàng cho giải ngân thì em mới giải ngân cho mình được không mình đọc giùm em là tôi trần quang vinh xác nhận giải ngân khoản vay này  
+Customer: tôi trần quang vinh chấp nhận khoảng vay này rảnh rảnh ngân anh xác nhận giải ngân ạ xác nhận  
+Customer: giải ngân khoảng vay này  
+Agent: dạ rồi ạ anh vào cái app banking giúp em đi  
+Customer: ừ được em vào được rồi dạ rồi  
+Agent: anh vào anh thấy chữ xác nhận không ạ  
+Customer: đâu có thấy đâu  
+Agent: anh anh bấm vào chữ khoản vay đi xem là có chính xác nhận không  
+Customer: a còn giải ngân ấy mà  
+Agent: chọn giải ngân đấy ạ  
+Agent: xác nhận giải ngân đấy ạ  
+Customer: ừ cứ chờ giải ngân mà  
+Customer: rồi anh bấm vào chữ xác nhận đi ạ rồi rồi  
+Customer: rồi rồi  
+Agent: đúng rồi nó sẽ hiện ra cái thông tin khoản vay của anh bình đúng không rồi rồi  
+Customer: đúng rồi và cái cài  
+Agent: khoảng đề nghị giải ngân này thì anh sẽ chọn xem là tài khoản hai bốn hai hai của anh nè nó chỉ có một tài khoản đấy thôi  
+Customer: rồi ok rồi rồi cái cái  
+Agent: lãi suất linh đó thì anh chọn giúp em là không tham gia nè  
+Customer: rồi  
+Agent: rồi cái ngày thanh toán thì anh có thể chọn thời gian là ngày năm ngày mười ngày mười lăm gì đấy thì tùy anh anh thấy cái nào phù hợp thì anh chọn đây ạ  
+Customer: a mười lăm đi cũng được dạ  
+Agent: vâng mình chọn sau thì mình bấm xác nhận mail thôi  
+Customer: chỗ chỗ nào  
+Agent: anh thấy cái chỗ ngay ngày thanh toán à  
+Customer: rồi rồi rồi rồi  
+Agent: trong ngày mười lăm đấy ạ  
+Customer: đến mùng năm được à ok thì tùy anh năm mười mười lăm rồi đấy anh thấy cái nào phù hợp với mình thì anh chọn thôi rồi anh bấm tiếp tục giùm em đi ạ chào em  
+Customer: rồi anh bấm tiếp tục đi xác nhận thông báo là hoàn thành công thì nói em để em về tiền ở trên này  
+Agent: alo  
+Agent: vâng thế em xong rồi đó  
+Agent: thành rồi đúng không ạ  
+Agent: giữ máy giùm em nha giữ máy bên em nhận đủ tiền giang  
+Agent: alo  
+Agent: vui lòng trừ  
+Agent: được chứ  
+Agent: kinh doanh  
+Agent: hướng dẫn hình thức vay lắm nhưng mà là  
+Agent: rồi anh anh kiểm tra vào cái tài khoản kiểm tra giúp em đi ạ  
+Agent: số tiền đó đổ về anh kiểm tra giùm em nha anh phát  
+Agent: âp nha thoát hẳn cái app ra rồi anh vào lại cái tiền trong tài khoản đấy ạ anh tắt máy  
+Agent: dạ dạ ok anh ạ
